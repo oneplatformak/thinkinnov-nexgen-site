@@ -414,7 +414,7 @@ function renderPage() {
   const meta = document.querySelector('meta[name="description"]');
   if (meta && page.intro) meta.setAttribute("content", page.intro);
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
-  document.getElementById("page-root").innerHTML = `
+  document.getElementById("main").innerHTML = `
     <section class="page-hero">
       <div class="container" data-reveal>
         <p class="page-kicker">${page.kicker}</p>
