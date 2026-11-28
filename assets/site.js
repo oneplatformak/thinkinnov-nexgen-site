@@ -1,3 +1,18 @@
+const lazyObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    const image = entry.target;
+    const picture = image.closest("picture");
+    const source = picture?.querySelector("source[data-srcset]");
+    if (source) source.srcset = source.dataset.srcset;
+    if (image.dataset.src) image.src = image.dataset.src;
+    lazyObserver.unobserve(image);
+  });
+}, { rootMargin: "120px" });
+window.addEventListener("load", () => {
+  document.querySelectorAll("img[data-src]").forEach((image) => lazyObserver.observe(image));
+});
+
 const navToggle = document.querySelector(".nav-toggle");
 const drawer = document.querySelector(".mobile-drawer");
 const closeDrawer = document.querySelector(".drawer-close");
@@ -30,6 +45,8 @@ function setDrawer(open) {
   navToggle?.setAttribute("aria-expanded", String(open));
   drawer?.setAttribute("aria-hidden", String(!open));
   if (drawer) drawer.inert = !open;
+  document.querySelector("main")?.toggleAttribute("inert", open);
+  document.querySelector(".site-footer")?.toggleAttribute("inert", open);
   if (open) drawer?.querySelector(".drawer-close")?.focus();
   else if (wasOpen) navToggle?.focus();
 }
@@ -47,6 +64,19 @@ document.addEventListener("keydown", (event) => {
       node.classList.remove("is-open");
       node.querySelector(".more-toggle")?.setAttribute("aria-expanded", "false");
     });
+  }
+  if (event.key === "Tab" && document.body.classList.contains("drawer-open") && drawer) {
+    const focusable = [...drawer.querySelectorAll("a[href], button")];
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (!first) return;
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
   }
 });
 
@@ -134,24 +164,85 @@ document.querySelectorAll(".customer-logo img").forEach((image) => {
 
 const heroSlides = [...document.querySelectorAll(".hero-slide")];
 const heroDots = [...document.querySelectorAll(".hero-dots button")];
+const heroPause = document.querySelector(".hero-pause");
 let heroIndex = 0;
+let heroTimer = 0;
 function showHeroSlide(index) {
   if (!heroSlides.length) return;
-  heroIndex = index % heroSlides.length;
-  heroSlides.forEach((slide, itemIndex) => slide.classList.toggle("is-active", itemIndex === heroIndex));
-  heroDots.forEach((dot, itemIndex) => dot.classList.toggle("is-active", itemIndex === heroIndex));
+  heroIndex = (index + heroSlides.length) % heroSlides.length;
+  heroSlides.forEach((slide, itemIndex) => {
+    const active = itemIndex === heroIndex;
+    slide.classList.toggle("is-active", active);
+    slide.setAttribute("aria-hidden", String(!active));
+    slide.inert = !active;
+  });
+  heroDots.forEach((dot, itemIndex) => {
+    const active = itemIndex === heroIndex;
+    dot.classList.toggle("is-active", active);
+    dot.setAttribute("aria-current", active ? "true" : "false");
+  });
+}
+function stopHero() {
+  if (heroTimer) window.clearInterval(heroTimer);
+  heroTimer = 0;
+}
+function startHero() {
+  stopHero();
+  if (prefersReduced || heroSlides.length < 2 || heroPause?.getAttribute("aria-pressed") === "true") return;
+  heroTimer = window.setInterval(() => showHeroSlide(heroIndex + 1), 5600);
 }
 heroDots.forEach((dot, index) => dot.addEventListener("click", () => showHeroSlide(index)));
-if (heroSlides.length > 1 && !prefersReduced) {
-  setInterval(() => showHeroSlide(heroIndex + 1), 5600);
-}
+heroPause?.addEventListener("click", () => {
+  const paused = heroPause.getAttribute("aria-pressed") === "true";
+  heroPause.setAttribute("aria-pressed", String(!paused));
+  heroPause.textContent = paused ? "Pause slides" : "Play slides";
+  if (paused) startHero();
+  else stopHero();
+  window.applyPreferredLanguage?.();
+});
+document.querySelector(".hero-slider")?.addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+  event.preventDefault();
+  showHeroSlide(heroIndex + (event.key === "ArrowRight" ? 1 : -1));
+});
+if (drawer && !drawer.id) drawer.id = "mobile-drawer";
+navToggle?.setAttribute("aria-controls", "mobile-drawer");
+document.querySelectorAll(".more-toggle").forEach((button) => button.setAttribute("aria-haspopup", "menu"));
+document.querySelectorAll(".quote-mark").forEach((node) => node.setAttribute("aria-hidden", "true"));
+if (heroSlides.length) showHeroSlide(0);
+startHero();
+
+document.querySelectorAll("[data-motion]").forEach((button) => {
+  const target = document.querySelector(button.dataset.motion);
+  button.addEventListener("click", () => {
+    const paused = button.getAttribute("aria-pressed") === "true";
+    button.setAttribute("aria-pressed", String(!paused));
+    target?.classList.toggle("is-paused", !paused);
+    button.textContent = paused ? "Pause motion" : "Play motion";
+    window.applyPreferredLanguage?.();
+  });
+});
+
+document.querySelectorAll('a[target="_blank"]').forEach((anchor) => {
+  if (anchor.querySelector(".new-tab")) return;
+  const note = document.createElement("span");
+  note.className = "visually-hidden new-tab";
+  note.textContent = "opens in a new tab";
+  anchor.appendChild(note);
+});
+document.querySelectorAll(".footer-social a[href='#']").forEach((anchor) => {
+  anchor.addEventListener("click", (event) => event.preventDefault());
+  if (!anchor.querySelector(".placeholder-note")) {
+    const note = document.createElement("span");
+    note.className = "visually-hidden placeholder-note";
+    note.textContent = "Official URL is not published yet.";
+    anchor.appendChild(note);
+  }
+});
 
 document.querySelectorAll("input[placeholder]:not([aria-label]), textarea[placeholder]:not([aria-label])").forEach((field) => {
+  if (field.closest("label")) return;
   field.setAttribute("aria-label", field.getAttribute("placeholder").replace(/\s*\*$/, ""));
-});
-document.querySelectorAll("select:not([aria-label])").forEach((field) => {
-  const label = field.querySelector("option")?.textContent?.replace(/\s*\*$/, "").trim();
-  if (label) field.setAttribute("aria-label", label);
 });
 
 document.querySelectorAll("img[src]").forEach((image) => {
@@ -178,8 +269,9 @@ const galleryButtons = [...document.querySelectorAll("[data-gallery-index]")];
 if (galleryButtons.length) {
   const galleryItems = galleryButtons.map((button) => {
     const image = button.querySelector("img");
+    const source = image?.closest("picture")?.querySelector("source");
     return {
-      src: image?.getAttribute("src") || "",
+      src: source?.dataset.srcset || image?.dataset.src || image?.getAttribute("src") || "",
       alt: image?.getAttribute("alt") || "Gallery image"
     };
   });

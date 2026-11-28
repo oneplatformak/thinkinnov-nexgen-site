@@ -32,10 +32,10 @@ const pageContentEn = {
         "Key Value Drivers",
         [
           "Japan on-site Sales & Market Development and Customer Relationship",
-          "Bilingual PM / PMO / Bridge Engineer / Coordinators with offshore and Any onsite support",
+          "Bilingual PM / PMO / Bridge Engineer / Coordinators with offshore and on-site support",
           "Pre-Sales Support & PoC Development",
           "End-to-End Digital Thread / Digital Transformation Delivery combining the expertise of PLM, ERP and MES (Onsite & Offshore)",
-          "Expertise:- MCAD, ECAD, Teamcenter, Mendix, SAP, Web/Mobile Tech, IIOT, MES, Cloud and AI."
+          "Expertise: MCAD, ECAD, Teamcenter, Mendix, SAP, Web/Mobile Tech, IIoT, MES, Cloud and AI."
         ]
       ] },
       { id: "profile", title: "Company Profile", text: "ThinkInnov Solution NEXGEN Technology KK was established in 2026. The brand name is ThinkInnov-NexGen. The website scope is Japan.", details: [
@@ -88,7 +88,7 @@ const pageContentEn = {
     intro: "From startup to enterprise, ThinkInnov-NexGen guides teams to the right software solution, manages implementation and supports adoption.",
     sections: [
       { title: "Services", text: "Structured consulting, implementation and sustaining services grouped for easier reading.", services: [
-        ["Pre-Implementation", [["Consulting", ["Strategic business Consulting", "Bussiness process re-Engineering", "Solution evalution Consulting"]], ["Sales", ["Solution Mapping", "Service Positioning", "Proof Of Concepts"]], ["State-Of-Art", ["Cloud Transition & Upgrades", "User Enablement by Training"]]]],
+        ["Pre-Implementation", [["Consulting", ["Strategic business consulting", "Business process re-engineering", "Solution evaluation consulting"]], ["Sales", ["Solution Mapping", "Service Positioning", "Proof of concepts"]], ["State-Of-Art", ["Cloud Transition & Upgrades", "User Enablement by Training"]]]],
         ["Implementation", [["Development", ["Solution Architecting", "Technical Architecting", "Project Management", "Customization", "Configuration"]], ["Performance Optimization", ["Performance Tuning"]], ["Infrastructure Management", ["Deployment Architecture", "System Setup"]]]],
         ["Post-Implementation", [["Sustenance Support", []], ["Support", ["L1 support", "L2 support", "L3 support"]], ["Enhancements", ["Requirement Analysis", "Design", "Development", "UAT", "Production Development"]]]]
       ] }
@@ -220,8 +220,9 @@ const pageContentEn = {
 };
 
 function getPageKey() {
-  const params = new URLSearchParams(window.location.search);
-  return pageContent[params.get("page")] ? params.get("page") : "about";
+  const requested = new URLSearchParams(window.location.search).get("page");
+  if (!requested) return "about";
+  return Object.prototype.hasOwnProperty.call(pageContent, requested) ? requested : "missing";
 }
 
 const productMarks = {
@@ -261,63 +262,22 @@ const cardIcons = [
   `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18V6"/><path d="M4 18h16"/><path d="M8 15l3-4 3 2 5-7"/></svg>`
 ];
 
+const descriptionsEn = {
+  about: "ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen) is the 2026 Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation.",
+  plm: "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback.",
+  services: "Consulting, implementation and sustenance support for PLM and digital engineering, from startup to enterprise.",
+  "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov-NexGen.",
+  products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo.",
+  solutions: "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity.",
+  industries: "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery.",
+  "behind-the-brand": "The Japan joint venture behind ThinkInnov-NexGen: ThinkInnov Solution Technologies and NEX-GEN Corporation, established in 2026.",
+  careers: "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
+  events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon."
+};
+Object.entries(descriptionsEn).forEach(([key, description]) => { pageContentEn[key].description = description; });
+
 const pageContentJp = JSON.parse(JSON.stringify(pageContentEn));
-Object.assign(pageContentJp.about, {
-  title: "会社概要",
-  kicker: "ThinkInnov-NexGen (KK)",
-  intro: "2026年設立。ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる日本の合弁会社です。"
-});
-pageContentJp.about.sections[0].title = "私たちについて";
-pageContentJp.about.sections[0].paragraphs = [
-  "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社であり、デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。",
-  "ThinkInnov Solution Technologies Pvt. Ltd.は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングサービスにおいて11年以上の専門性をもたらします。",
-  "NEX-GEN Corporationは、12年以上の経験と日本での強固なプレゼンスを持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革の能力を提供します。",
-  "私たちは、製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム統合、定着まで、統合されたデジタルエンジニアリングとテクノロジーソリューションを提供します。",
-  "強い技術力と現地市場への理解により、日本企業のイノベーション加速、業務効率の向上、デジタルトランスフォーメーション目標の達成を支援します。"
-];
-pageContentJp.about.sections[1].title = "ビジョン・ミッション・価値観";
-pageContentJp.about.sections[1].cards = [
-  ["ビジョン", "企業のお客様へ、革新的で高品質なソリューションを提供します。"],
-  ["ミッション", "製品ライフサイクルで得た知識を革新的なデジタルソリューションで効果的に再活用し、お客様がより多く、より速くイノベーションできるよう支援します。"],
-  ["価値観", "Head, Heart and Hand。明確な思考、コミットメント、規律ある実行を、お客様、チーム、合弁会社の仕事に活かします。"]
-];
-pageContentJp.about.sections[2].title = "ギャラリー";
-pageContentJp.about.sections[2].text = "ThinkInnov-NexGen（KK）の空間、協業、提供の様子です。";
-pageContentJp.about.sections[3].title = "経営陣";
-pageContentJp.about.sections[3].text = "役職はRajeshとMohanの確認待ちです。個人の電話番号は掲載していません。";
-pageContentJp.about.sections[5].title = "会社概要";
-pageContentJp.about.sections[5].text = "法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。設立は2026年。ウェブサイトの範囲は日本です。";
-pageContentJp.about.sections[5].details[0] = ["法的名称", "ThinkInnov Solution NEXGEN Technology KK"];
-pageContentJp.about.sections[5].details[8] = ["本社", "〒104-0053 東京都中央区晴海2-1-40 晴海プライムスクエア15階"];
-Object.assign(pageContentJp.solutions, { title: "ソリューション", kicker: "エンジニアリング", intro: "各ソリューションは該当するSiemensのページ、またはこのページの該当箇所へ移動します。" });
-pageContentJp.solutions.sections[0].title = "ソリューション一覧";
-pageContentJp.solutions.sections[0].cards = pageContentEn.solutions.sections[0].cards.map(([title, body, href]) => [window.jpText?.[title] || title, window.jpText?.[body] || body, href]);
-Object.assign(pageContentJp.services, { title: "サービス", kicker: "コンサルティングから定着まで", intro: "スタートアップから大企業まで、最適なソフトウェア選定、導入、トレーニング、継続支援を提供します。" });
-pageContentJp.services.sections[0].title = "サービス";
-pageContentJp.services.sections[0].text = "導入前、導入、導入後の流れで整理したサービスです。継続支援は Sustenance Support です。";
-Object.assign(pageContentJp.industries, { title: "業界", kicker: "業界別PLM", intro: "イノベーションとデジタル変革を加速する、業界別PLMソリューションです。" });
-pageContentJp.industries.sections[0].title = "業界別PLMフォーカス";
-pageContentJp.industries.sections[0].cards = pageContentEn.industries.sections[0].cards.map(([title, body]) => [title, body]);
-Object.assign(pageContentJp.careers, {
-  title: "採用情報",
-  kicker: "ThinkInnov-NexGen (KK)",
-  intro: "ThinkInnov-NexGen（KK）は日本の合弁会社として採用を行います。デジタルエンジニアリング、PLM、シミュレーション、製造、ソフトウェア開発、システム統合、定着が対象です。"
-});
-pageContentJp.careers.sections[0].title = "日本の合弁会社で働く";
-pageContentJp.careers.sections[0].text = "日本企業を支援する役割です。ThinkInnov Solution TechnologiesはPLM、製品設計、シミュレーション、製造の経験を、NEX-GEN Corporationは日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、ビジネス変革の経験をもたらします。";
-pageContentJp.careers.sections[1].title = "募集";
-pageContentJp.careers.sections[1].text = "ThinkInnov-NexGen（KK）の具体的な募集は、近日中に発表します。";
-pageContentJp.careers.sections[1].cta = ["具体的な募集は近日発表します。", "興味を伝える"];
-Object.assign(pageContentJp["behind-the-brand"], {
-  title: "ブランドの裏側",
-  kicker: "ThinkInnov-NexGen (KK)",
-  intro: "ThinkInnov-NexGen（KK）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる、2026年設立の日本の合弁会社です。"
-});
-pageContentJp["behind-the-brand"].sections[0].title = "合弁会社がもたらすもの";
-pageContentJp["behind-the-brand"].sections[0].text = "日本企業向けの、製品設計から定着までの統合デジタルエンジニアリングとテクノロジーです。";
-Object.assign(pageContentJp.events, { title: "今後のイベント", kicker: "ThinkInnov-NexGen (KK)", intro: "ThinkInnov-NexGen（KK）の展示会、ウェビナー、社内イベントです。" });
-pageContentJp.events.sections[0].title = "今後のイベント";
-pageContentJp.events.sections[0].text = "今後のイベントは近日中に発表します。";
+window.localizePage?.(pageContentJp);
 
 const pageContent = window.getPreferredLanguage?.() === "jp" ? pageContentJp : pageContentEn;
 
@@ -329,17 +289,20 @@ const industryImages = [
 ];
 
 function renderProductCards(cards) {
+  const japanese = window.getPreferredLanguage?.() === "jp";
   return `<div class="product-grid page-product-grid">${cards.map(([title, body]) => {
     const [markClass, markText] = productMarks[title] || ["nx", title.slice(0, 2)];
     const href = productLinks[title] || "page.html?page=products";
     const external = href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
-    return `<a class="product-card" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${productSubtitles[title] || body}</span></h3></a>`;
+    const subtitle = japanese ? body : (productSubtitles[title] || body);
+    return `<a class="product-card" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${subtitle}</span></h3></a>`;
   }).join("")}</div>`;
 }
 
 function renderSolutionCards(cards) {
-  return `<div class="solution-grid page-solution-grid">${cards.map(([title, body, href]) => {
-    const id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  return `<div class="solution-grid page-solution-grid">${cards.map(([title, body, href], index) => {
+    const hash = (href || "").split("#")[1];
+    const id = hash || `solution-${index + 1}`;
     const external = href && href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
     const tag = href ? "a" : "article";
     const attrs = href ? ` href="${href}"${external}` : "";
@@ -347,8 +310,14 @@ function renderSolutionCards(cards) {
   }).join("")}</div>`;
 }
 
+function framedImage(src, alt, className = "") {
+  const webp = src.replace(/\.(png|jpe?g)$/i, ".webp");
+  const cls = className ? ` class="${className}"` : "";
+  return `<picture><source data-srcset="${webp}" type="image/webp"><img${cls} data-src="${src}" alt="${alt}" loading="lazy"></picture>`;
+}
+
 function renderIndustryCards(cards) {
-  return `<div class="premium-grid industry-grid">${cards.map(([title, body], index) => `<article class="premium-card industry-card" data-reveal><figure class="industry-media"><img src="${industryImages[index % industryImages.length]}" alt="${title}" loading="lazy"></figure><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>`;
+  return `<div class="premium-grid industry-grid">${cards.map(([title, body], index) => `<article class="premium-card industry-card" data-reveal><figure class="industry-media">${framedImage(industryImages[index % industryImages.length], title)}</figure><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>`;
 }
 
 function renderCards(cards, pageKey) {
@@ -362,7 +331,7 @@ function renderCards(cards, pageKey) {
 }
 
 function renderServices(groups) {
-  return `<div class="services-board">${groups.map(([title, blocks], index) => `<article class="service-column" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3>${blocks.map(([label, items]) => `<div class="service-block"><h4>${label}</h4>${items.length ? `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : ""}</div>`).join("")}</article>`).join("")}</div>`;
+  return `<div class="services-board">${groups.map(([title, blocks], index) => `<article class="service-column" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3>${blocks.map(([label, items]) => `<div class="service-block"><h4>${label}</h4>${items.length ? `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : `<p class="service-note">Ongoing support after the system is in use.</p>`}</div>`).join("")}</article>`).join("")}</div>`;
 }
 
 function renderDetails(details) {
@@ -370,20 +339,22 @@ function renderDetails(details) {
 }
 
 function renderGallery(images) {
-  return `<div class="gallery-grid premium-gallery" data-gallery data-reveal>${images.map((image, index) => `<figure class="gallery-item"><button type="button" data-gallery-index="${index}" aria-label="Open gallery image ${index + 1}"><img src="${image}" alt="ThinkInnov-NexGen gallery ${index + 1}" loading="lazy" onerror="this.src='assets/gallery-04.jpg'"></button></figure>`).join("")}</div>`;
+  return `<div class="gallery-grid premium-gallery" data-gallery data-reveal>${images.map((image, index) => `<figure class="gallery-item"><button type="button" data-gallery-index="${index}" aria-label="Open gallery image ${index + 1}">${framedImage(image, `ThinkInnov-NexGen gallery ${index + 1}`)}</button></figure>`).join("")}</div>`;
 }
 
 function renderLeaders(leaders) {
   return `<div class="leadership-grid">${leaders.map(([image, name, role, href]) => {
-    const url = href || "#";
     const external = href ? ` target="_blank" rel="noopener"` : "";
-    const todo = href ? "" : `<!-- TODO: replace href="#" with a confirmed LinkedIn URL for ${name}. -->`;
+    const todo = href ? "" : `<!-- TODO: replace with a confirmed LinkedIn URL for ${name}. -->`;
+    const photo = href
+      ? `<a class="leader-photo" href="${href}"${external}>${framedImage(image, name)}</a>`
+      : `<div class="leader-photo">${framedImage(image, name)}</div>`;
     const note = name.startsWith("Bala")
       ? "<!-- TODO: confirm designation. Shown as Co-Founder. The business card also prints Co-Founder & CEO. Pending Rajesh and Mohan. -->"
       : name.startsWith("Sindhuja")
         ? "<!-- TODO: confirm designation. Executive Director is the existing site title. No updated card was provided. -->"
         : "<!-- TODO: confirm designation with Rajesh and Mohan. -->";
-    return `<article class="leader-card" data-reveal>${note}${todo}<a class="leader-photo" href="${url}"${external}><img src="${image}" alt="${name}" loading="lazy"></a><div><h3>${name}</h3><p>${role}</p></div></article>`;
+    return `<article class="leader-card" data-reveal>${note}${todo}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
   }).join("")}</div>`;
 }
 
@@ -392,42 +363,75 @@ function renderDreamTeam([image, title, body, highlight, cta]) {
 }
 
 function renderPartnership([title, intro, label, items]) {
-  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div><img class="partner-badge" src="assets/siemens-expert-partner-plm.jpg" alt="Siemens Expert Partner, Product Lifecycle Management"><!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. --><h3>${title}</h3><p>${intro}</p><p>ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner.</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
+  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div>${framedImage("assets/siemens-expert-partner-plm.jpg", "Siemens Expert Partner, Product Lifecycle Management", "partner-badge")}<!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. --><h3>${title}</h3><p>${intro}</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
 }
 
 function renderProblems(items) {
-  return `<div class="problem-layout" data-reveal><figure><img src="assets/about-digital-engineering.png" alt="Digital product development foundation" loading="lazy"></figure><div class="problem-list">${items.map(([title, body], index) => `<details ${index === 0 ? "open" : ""}><summary>${title}</summary><p>${body}</p></details>`).join("")}</div></div>`;
+  return `<div class="problem-layout" data-reveal><figure>${framedImage("assets/about-digital-engineering.png", "Digital product development foundation")}</figure><div class="problem-list">${items.map(([title, body], index) => `<details ${index === 0 ? "open" : ""}><summary>${title}</summary><p>${body}</p></details>`).join("")}</div></div>`;
 }
 
 function renderTeam(items) {
-  return `<div class="team-grid">${items.map(([image, name, role]) => `<article class="team-card${image ? "" : " no-photo"}" data-reveal>${image ? `<img src="${image}" alt="${name}" loading="lazy">` : ""}<h3>${name}</h3><p>${role}</p></article>`).join("")}</div>`;
+  return `<div class="team-grid">${items.map(([image, name, role]) => `<article class="team-card${image ? "" : " no-photo"}" data-reveal>${image ? framedImage(image, name) : ""}<h3>${name}</h3><p>${role}</p></article>`).join("")}</div>`;
 }
 
 function renderJobs(items, cta) {
   return `<div class="job-grid">${items.map(([title, body], index) => `<a class="job-card" href="jobdetails.html?id=${index + 1}" data-reveal><span>${String(index + 1).padStart(2, "0")}</span><h3>${title}</h3><p>${body}</p></a>`).join("")}</div>${cta ? `<div class="career-cta" data-reveal><p>${cta[0]}</p><a class="btn magnetic" href="application.html">${cta[1]}</a></div>` : ""}`;
 }
 
+function renderMissingPage() {
+  document.body.dataset.titleEn = "Page not found | ThinkInnov-NexGen";
+  document.body.dataset.titleJa = "ページが見つかりません | ThinkInnov-NexGen";
+  document.body.dataset.descriptionEn = "That page is not on the ThinkInnov-NexGen site.";
+  document.body.dataset.descriptionJa = "このサイトに該当するページはありません。";
+  document.body.dataset.path = "/page.html";
+  document.body.dataset.query = JSON.stringify({ page: new URLSearchParams(location.search).get("page") || "missing" });
+  const hero = document.getElementById("page-hero");
+  if (hero) {
+    hero.querySelector(".page-kicker").textContent = "ThinkInnov-NexGen";
+    hero.querySelector("h1").textContent = "Page not found";
+    const intro = document.createElement("p");
+    intro.textContent = "That page is not on this site.";
+    const actions = document.createElement("div");
+    actions.className = "hero-actions";
+    actions.innerHTML = `<a class="btn" href="index.html">Back to home</a><a class="btn secondary" href="index.html#contact">Contact Now</a>`;
+    hero.querySelector(".container").append(intro, actions);
+  }
+  window.applyPreferredLanguage?.();
+}
+
 function renderPage() {
   const key = getPageKey();
+  if (key === "missing") {
+    renderMissingPage();
+    return;
+  }
   const page = pageContent[key];
-  document.title = `${page.title} | ThinkInnov-NexGen`;
-  const meta = document.querySelector('meta[name="description"]');
-  if (meta && page.intro) meta.setAttribute("content", page.intro);
+  const english = pageContentEn[key];
+  const japanese = pageContentJp[key];
+  document.body.dataset.titleEn = `${english.title} | ThinkInnov-NexGen`;
+  document.body.dataset.titleJa = `${japanese.title} | ThinkInnov-NexGen`;
+  document.body.dataset.descriptionEn = english.description || english.intro;
+  document.body.dataset.descriptionJa = japanese.description || japanese.intro;
+  document.body.dataset.path = "/page.html";
+  document.body.dataset.query = JSON.stringify({ page: key });
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
-  document.getElementById("main").innerHTML = `
-    <section class="page-hero">
-      <div class="container" data-reveal>
-        <p class="page-kicker">${page.kicker}</p>
-        <h1>${page.title}</h1>
-        ${page.intro ? `<p>${page.intro}</p>` : ""}
-      </div>
-    </section>
+  const hero = document.getElementById("page-hero");
+  if (hero) {
+    hero.querySelector(".page-kicker").textContent = page.kicker;
+    hero.querySelector("h1").textContent = page.title;
+    if (page.intro) {
+      const intro = document.createElement("p");
+      intro.textContent = page.intro;
+      hero.querySelector(".container").appendChild(intro);
+    }
+  }
+  document.getElementById("page-body").innerHTML = `
     ${page.sections.map((section) => `
       <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}"${section.id ? ` id="${section.id}"` : ""}>
         <div class="container">
           ${section.title || section.text ? `<div class="section-head${section.title && !section.text ? " is-title-only" : ""}" data-reveal>
             ${section.title ? `<h2>${section.title}</h2>` : ""}
-            ${section.text ? `<p>${section.text}</p>` : ""}
+            ${section.text && section.id === "upcoming" ? `<p class="events-note">${section.text}</p>` : section.text ? `<p>${section.text}</p>` : ""}
           </div>` : ""}
           ${section.paragraphs ? `<div class="about-copy" data-reveal>${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
           ${section.cards ? renderCards(section.cards, key) : ""}

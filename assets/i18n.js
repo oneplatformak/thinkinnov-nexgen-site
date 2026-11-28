@@ -159,39 +159,100 @@ Object.assign(jpText, {
 window.jpText = jpText;
 
 function getPreferredLanguage() {
+  const query = new URLSearchParams(location.search).get("lang");
+  if (query) {
+    const value = query.toLowerCase();
+    if (value === "ja" || value === "jp") return "jp";
+    if (value === "en") return "en";
+  }
   const stored = localStorage.getItem("site-lang");
   if (stored === "jp" || stored === "en") return stored;
-  return navigator.language.toLowerCase().startsWith("ja") ? "jp" : "en";
+  return navigator.language && navigator.language.toLowerCase().startsWith("ja") ? "jp" : "en";
 }
 
-function translateTextNodes(root) {
+function translateTextNodes(root, lang) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const nodes = [];
   while (walker.nextNode()) nodes.push(walker.currentNode);
   nodes.forEach((node) => {
-    const raw = node.nodeValue;
+    const parent = node.parentElement;
+    if (!parent || parent.closest("script, style, noscript, option, [data-jp]")) return;
+    if (node.__en == null) node.__en = node.nodeValue;
+    const raw = node.__en;
     const trimmed = raw.trim();
-    if (!trimmed || !jpText[trimmed]) return;
-    node.nodeValue = raw.replace(trimmed, jpText[trimmed]);
+    if (!trimmed || !Object.prototype.hasOwnProperty.call(jpText, trimmed)) {
+      node.nodeValue = raw;
+      return;
+    }
+    node.nodeValue = lang === "jp" ? raw.replace(trimmed, jpText[trimmed]) : raw;
+  });
+}
+
+function translateAttributes(lang) {
+  ["aria-label", "alt", "title", "placeholder"].forEach((name) => {
+    document.querySelectorAll(`[${name}]`).forEach((el) => {
+      const key = `data-orig-${name}`;
+      if (!el.hasAttribute(key)) el.setAttribute(key, el.getAttribute(name));
+      const original = el.getAttribute(key);
+      const trimmed = original.trim();
+      const next = lang === "jp" && Object.prototype.hasOwnProperty.call(jpText, trimmed) ? jpText[trimmed] : original;
+      if (el.getAttribute(name) !== next) el.setAttribute(name, next);
+    });
+  });
+}
+
+function applyMarkup(lang) {
+  document.querySelectorAll("[data-jp]").forEach((el) => {
+    if (!el.dataset.enHtml) el.dataset.enHtml = el.innerHTML;
+    el.innerHTML = lang === "jp" ? el.dataset.jp : el.dataset.enHtml;
+  });
+}
+
+function decorateLangLinks(lang) {
+  const code = lang === "jp" ? "ja" : "en";
+  document.querySelectorAll("a[href]").forEach((anchor) => {
+    if (!anchor.dataset.hrefOrig) anchor.dataset.hrefOrig = anchor.getAttribute("href");
+    const href = anchor.dataset.hrefOrig;
+    if (!href || /^(https?:|mailto:|tel:|#)/i.test(href)) return;
+    let url;
+    try { url = new URL(href, location.href); } catch (error) { return; }
+    if (url.origin !== location.origin) return;
+    url.searchParams.set("lang", code);
+    const file = url.pathname.split("/").pop() || "index.html";
+    anchor.setAttribute("href", `${file}?${url.searchParams.toString()}${url.hash}`);
   });
 }
 
 function applyPreferredLanguage() {
   const lang = getPreferredLanguage();
+  localStorage.setItem("site-lang", lang);
   document.documentElement.lang = lang === "jp" ? "ja" : "en";
   document.querySelectorAll(".lang-toggle").forEach((button) => {
+    const label = lang === "jp" ? "Switch to English" : "Switch to Japanese";
     button.textContent = lang === "jp" ? "JP / EN" : "EN / JP";
     button.classList.toggle("is-jp", lang === "jp");
+    button.setAttribute("aria-pressed", lang === "jp" ? "true" : "false");
+    button.setAttribute("data-orig-aria-label", label);
+    button.setAttribute("aria-label", lang === "jp" ? jpText[label] || label : label);
   });
-  if (lang === "jp") translateTextNodes(document.body);
-  if (lang === "jp") {
-    document.querySelectorAll("input[placeholder], textarea[placeholder]").forEach((field) => {
-      field.placeholder = jpText[field.placeholder] || field.placeholder;
-    });
-    document.querySelectorAll("option").forEach((option) => {
-      option.textContent = jpText[option.textContent.trim()] || option.textContent;
-    });
+  applyMarkup(lang);
+  translateTextNodes(document.body, lang);
+  translateAttributes(lang);
+  document.querySelectorAll("option").forEach((option) => {
+    if (option.__en == null) option.__en = option.textContent;
+    const trimmed = option.__en.trim();
+    option.textContent = lang === "jp" && jpText[trimmed] ? option.__en.replace(trimmed, jpText[trimmed]) : option.__en;
+  });
+  decorateLangLinks(lang);
+  document.querySelectorAll(".footer-social a[href='#']").forEach((link) => {
+    link.setAttribute("aria-disabled", "true");
+  });
+  if (!new URLSearchParams(location.search).get("lang")) {
+    const url = new URL(location.href);
+    url.searchParams.set("lang", lang === "jp" ? "ja" : "en");
+    history.replaceState(null, "", url);
   }
+  window.refreshPageMeta?.();
 }
 
 window.applyPreferredLanguage = applyPreferredLanguage;
@@ -202,7 +263,9 @@ document.addEventListener("click", (event) => {
   if (!button) return;
   const next = getPreferredLanguage() === "jp" ? "en" : "jp";
   localStorage.setItem("site-lang", next);
-  window.location.reload();
+  const url = new URL(location.href);
+  url.searchParams.set("lang", next === "jp" ? "ja" : "en");
+  location.href = url.href;
 });
 
 document.addEventListener("DOMContentLoaded", applyPreferredLanguage);
