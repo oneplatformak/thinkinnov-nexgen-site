@@ -1,32 +1,34 @@
 const pageContentEn = {
   about: {
     title: "About Us",
-    kicker: "ThinkInnov-NexGen",
-    intro: "",
+    kicker: "ThinkInnov-NexGen (KK)",
+    intro: "Established in 2026. Legal name: ThinkInnov Solution NEXGEN Technology KK. Brand name: ThinkInnov-NexGen.",
     sections: [
-      { id: "identity", title: "Who We Are", text: "ThinkInnov-NexGen is a next-generation IT services company helping businesses solve complex problems with modern cloud, IoT, AI and digital talent. The organization focuses on accelerating digital transformation with practical, human-centered technology delivery.", cards: [
-        ["What is ThinkInnov-NexGen?", "A global software development services provider serving customers since 2014."],
-        ["Operating Philosophy", "Create meaningful solutions from inspiration, with disciplined engineering and a customer-first delivery model."],
-        ["Global Presence", "Japan headquarters with India delivery presence across Chennai and Coimbatore."]
+      { id: "identity", title: "Who We Are", paragraphs: [
+        "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
+        "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
+        "NEX-GEN Corporation, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
+        "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
+        "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
       ] },
       { id: "principles", title: "Vision, Mission and Values", dark: true, cards: [
-        ["Vision", "To become a pioneer in next-generation IT services and solutions, empowering individuals and organizations to lead change."],
-        ["Mission", "To deliver effective IT services and solutions based on professional experience, best practices, global expertise and advanced technologies."],
-        ["Values", "Head, Heart and Hand: wisdom, passion and execution. ThinkInnov-NexGen believes in giving back to customers, teams and society."]
+        ["Vision", "To Provide Innovative and Quality Solutions to Enterprise Customers"],
+        ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
+        ["Values", "Head, Heart and Hand: clear thinking, commitment and disciplined execution for the customers, teams and work of the joint venture."]
       ] },
       { id: "gallery", title: "Captured Moments", text: "A closer look at the spaces, collaborations and delivery culture behind the ThinkInnov-NexGen team.", gallery: [
         "assets/gallery-01.jpg", "assets/TI_1.jpeg", "assets/TI_2.jpeg", "assets/TI_3.jpeg", "assets/gallery-04.jpg", "assets/TI_4.jpeg", "assets/gallery-06.jpg",
         "assets/gallery-07.jpg", "assets/TI_5.jpeg", "assets/gallery-12.jpg", "assets/gallery-13.jpg", "assets/gallery-14.jpg"
       ] },
-      { id: "leadership", title: "Executive Leadership", text: "ThinkInnov-NexGen is led by a hands-on leadership team focused on strategy, delivery quality and global growth.", leaders: [
-        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "CEO & Founder"],
-        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "MD & Founder"],
-        ["assets/leadership/bala.png", "Bala Sabari D", "Director - CEO"],
-        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Executive Director"]
+      { id: "leadership", title: "Executive Leadership", text: "Titles below are pending confirmation with Rajesh and Mohan. Personal phone numbers are not published.", leaders: [
+        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", ""],
+        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", ""],
+        ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-Founder", "https://www.linkedin.com/in/sabarid/"],
+        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Executive Director", ""]
       ] },
       { id: "partnership", title: "", partnership: [
-        "ThinkInnov-NexGen KK - A Strategic Partnership in Japan",
-        "A Siemens Certified \"Expert Partner - PLM\" synergizing with ThinkInnov-NexGen's extensive Project delivery Experience in Japan, to deliver High Value to Customers in Japan.",
+        "ThinkInnov-NexGen in Japan",
+        "ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner and a Siemens Expert Partner for Product Lifecycle Management, working with customers in Japan.",
         "Key Value Drivers",
         [
           "Japan on-site Sales & Market Development and Customer Relationship",
@@ -36,22 +38,26 @@ const pageContentEn = {
           "Expertise:- MCAD, ECAD, Teamcenter, Mendix, SAP, Web/Mobile Tech, IIOT, MES, Cloud and AI."
         ]
       ] },
-      { id: "profile", title: "Company Profile", text: "Key ThinkInnov-NexGen Corporation details for leadership, headquarters and branch offices.", details: [
-        ["Company Name", "ThinkInnov-NexGen Corporation"],
-        ["President/CEO", "Rajeshkumar Sankarlingam"],
-        ["Managing Director", "Mohan Govindasamy"],
-        ["Director - CEO", "Bala Sabari D"],
-        ["Executive Director", "Sindhuja Jayaprakash"],
-        ["Head Office", "104-0053, 1-40 Harumi Prime Square, 15th Floor 2-Chome, Harumi, Chuo-ku, Tokyo"],
-        ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=Harumi+Prime+Square+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
-        ["Branch Office", "Nagaoka - Japan<br>Coimbatore - India<br>Chennai - India"]
+      { id: "profile", title: "Company Profile", text: "ThinkInnov Solution NEXGEN Technology KK was established in 2026. The brand name is ThinkInnov-NexGen. The website scope is Japan.", details: [
+        ["Legal name", "ThinkInnov Solution NEXGEN Technology KK"],
+        ["Brand", "ThinkInnov-NexGen"],
+        ["Established", "2026"],
+        ["Website", `<a class="text-link inline" href="https://www.thinkinnovnexgen.co.jp/">www.thinkinnovnexgen.co.jp</a>`],
+        ["Co-Founder & CEO", "Rajeshkumar Sankarlingam<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
+        ["Co-Founder & Chairman", "Mohan Govindasamy<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
+        ["Co-Founder", "Bala Sabari Dhandapani<!-- TODO: confirm designation. The business card also prints Co-Founder & CEO. Shown as Co-Founder so it does not duplicate the CEO line. -->"],
+        ["Executive Director", "Sindhuja Jayaprakash<!-- TODO: confirm designation. No updated card was provided, so the existing site title is kept. -->"],
+        ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo 104-0053, Japan"],
+        ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
+        ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
+        ["Branch Office", "Nagaoka - Japan<br>Coimbatore - India<br>Chennai - India<!-- TODO: confirm these locations. Website scope is Japan only. India and Singapore offices from the print card are intentionally not added. -->"]
       ] },
     ]
   },
   plm: {
     title: "PLM For Everyone",
     kicker: "Smart PLM Tools",
-    intro: "PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
+    intro: "Product lifecycle management is not tied to a single stage. It connects concept, design, simulation, manufacturing, service and real-world feedback so teams can reuse knowledge across the whole lifecycle. PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
     sections: [
       { id: "benefits", title: "Benefits of PLM", text: "PLM reduces time to market, improves quality and sustainability, increases efficiency and lowers costs by helping teams make informed decisions.", cards: [
         ["Interconnect", "Bring product and process information together so knowledge is no longer siloed across disconnected systems."],
@@ -84,7 +90,7 @@ const pageContentEn = {
       { title: "Services", text: "Structured consulting, implementation and sustaining services grouped for easier reading.", services: [
         ["Pre-Implementation", [["Consulting", ["Strategic business Consulting", "Bussiness process re-Engineering", "Solution evalution Consulting"]], ["Sales", ["Solution Mapping", "Service Positioning", "Proof Of Concepts"]], ["State-Of-Art", ["Cloud Transition & Upgrades", "User Enablement by Training"]]]],
         ["Implementation", [["Development", ["Solution Architecting", "Technical Architecting", "Project Management", "Customization", "Configuration"]], ["Performance Optimization", ["Performance Tuning"]], ["Infrastructure Management", ["Deployment Architecture", "System Setup"]]]],
-        ["Post-Implementation", [["Sustaining Service", []], ["Support", ["L1 support", "L2 support", "L3 support"]], ["Enhancements", ["Requirement Analysis", "Design", "Development", "UAT", "Production Development"]]]]
+        ["Post-Implementation", [["Sustenance Support", []], ["Support", ["L1 support", "L2 support", "L3 support"]], ["Enhancements", ["Requirement Analysis", "Design", "Development", "UAT", "Production Development"]]]]
       ] }
     ]
   },
@@ -109,11 +115,12 @@ const pageContentEn = {
   products: {
     title: "Products",
     kicker: "Siemens Portfolio",
-    intro: "A catalogue of product development and digital engineering tools for design, modeling, lifecycle management and low-code delivery.",
+    intro: "Siemens products for design, simulation, lifecycle management, manufacturing and low-code delivery. Names follow current Siemens Designcenter naming.",
     sections: [
       { title: "Catalogue of Products", cards: [
-        ["NX", "Advanced design solutions for modern product engineering."],
-        ["Solid Edge", "3D modeling tools for efficient product development."],
+        ["Designcenter NX", "Advanced design solutions for modern product engineering."],
+        ["Designcenter Solid Edge", "3D modeling tools for efficient product development."],
+        ["Simcenter", "Simulation and test for predicting and verifying product performance."],
         ["Capital", "Electrical design capabilities for connected engineering workflows."],
         ["Teamcenter", "Lifecycle management for product data, collaboration and change control."],
         ["Tecnomatix", "Process automation and digital manufacturing planning."],
@@ -124,24 +131,24 @@ const pageContentEn = {
   solutions: {
     title: "Solutions",
     kicker: "Engineering Outcomes",
-    intro: "ThinkInnov-NexGen helps customers progress to the next level of product design innovation, manufacturing efficiency and performance.",
+    intro: "Each solution opens the relevant Siemens page, or a section of this page when the topic is a joint-venture capability rather than a single Siemens product.",
     sections: [
       { title: "Explore Our Solutions", cards: [
-        ["Design Data Management", "Reduce product development cycle time and rapidly search, revise and manage design data and product configurations."],
-        ["3D Shape Search", "Find similar parts and reuse knowledge to consolidate suppliers and make informed decisions."],
-        ["Quality Management Solution", "Support the full quality lifecycle from planning to production and lessons learned for the next planning cycle."],
-        ["Quality Issue Management Solution", "Integrating quality planning in the design phase is critical to competitive advantage. Engineering data provides the information needed to successfully manage quality projects and real products."],
-        ["Design Verification Management", "Manage the design verification plan as one critical activity in product development. Part designed and requirements defined by internal specification as well as external specification like regulatory authorities."],
-        ["Engineering Change Management Solution", "Continuously improve product offerings with best practice solutions for rapid change and full change management using a leading PLM digital enterprise backbone."],
-        ["Requirements Management Solution", "Requirements are the blueprint for product development, but traditional paper and document-driven approaches are not sufficient for meeting complex customer needs."],
-        ["Mendix | Low-Code Application Development Platform", "With ever-evolving technology and digital transformation pressures, modern enterprises often need flexible change without relying on legacy systems and outdated tech."],
-        ["Digital Factory/Enterprise", "Digitalization helps companies respond to rapidly changing industrial challenges, geopolitical tensions, technological change, labour markets and climate impact."],
-        ["Project Management Solution", "With schedule manager, team leaders can create project plans with work breakdown structures and schedule task hierarchy from best-practice templates."],
-        ["Active Integration Solution", "Realize your digital threads with ERP, MES and enterprise applications by using the Teamcenter connection platform."],
-        ["Teamcenter Gateway for SAP Business Suite", "Integrate Teamcenter with SAP S/4HANA or SAP ECC so teams can start or end tasks from either Teamcenter or SAP."],
-        ["Teamcenter Gateway for Oracle E-Business Suite", "Combine Teamcenter-managed engineering data and processes with product information and enterprise processes controlled by Oracle ERP."],
-        ["NX programming and customization", "NX programming and customization software tools help companies extend and tailor NX capabilities to fit specific needs."],
-        ["Simulation process and data management", "Find, share and reuse simulation and test data in a fully integrated multi-discipline PLM environment to improve engineering productivity."]
+        ["CAD - MCAD & ECAD", "Mechanical and electrical computer-aided design for product development.", "https://www.siemens.com/en-us/products/designcenter/cad-software/"],
+        ["CAM", "Computer-aided manufacturing for planning and producing parts.", "https://www.siemens.com/en-us/technology/computer-aided-manufacturing-cam/"],
+        ["CAE", "Computer-aided engineering for simulation-led product decisions.", "https://www.siemens.com/en-us/technology/computer-aided-engineering-cae/"],
+        ["PLM", "Product lifecycle management across concept, design, manufacturing, service and feedback, not a single stage.", "https://www.siemens.com/en-us/products/teamcenter/"],
+        ["ALM", "Application lifecycle management for software requirements, development and test.", "https://www.siemens.com/en-us/products/polarion/"],
+        ["Digital Twin", "A digital representation used across design, simulation and operations.", "https://www.siemens.com/en-us/campaigns/digital-twin/"],
+        ["Digital Thread", "Connected product information across the lifecycle, rather than one isolated stage.", "https://www.siemens.com/en-us/digital-thread/"],
+        ["Digital Manufacturing", "Digital manufacturing planning and validation for production.", "https://www.siemens.com/en-us/products/tecnomatix/"],
+        ["Mendix", "Low-code applications that connect product and enterprise processes.", "https://www.mendix.com/"],
+        ["Product Verification", "Simulation and test used to verify product performance.", "https://www.siemens.com/en-us/products/simcenter/simulation-test/"],
+        ["Simcenter", "Simulation and test software for predicting product performance.", "https://www.siemens.com/en-us/products/simcenter/"],
+        ["TC-SAP Integration", "Teamcenter to SAP integration (TC-ERP integration), so engineering and enterprise processes can share product information. Opens the Siemens Teamcenter page.", "https://www.siemens.com/en-us/products/teamcenter/"],
+        ["SAP", "SAP capability contributed through the joint venture, alongside PLM and enterprise integration.", "page.html?page=solutions#sap"],
+        ["Cyber Security", "Industrial cybersecurity for connected products and operations.", "https://www.siemens.com/en-us/company/digital-transformation/cybersecurity/industrial-cybersecurity/"],
+        ["Data Science & AI", "Industrial data and analytics used to improve product and operations decisions.", "https://www.siemens.com/en-us/products/insights-hub/"]
       ] }
     ]
   },
@@ -167,48 +174,47 @@ const pageContentEn = {
   },
   "behind-the-brand": {
     title: "Behind the Brand",
-    kicker: "People and Stories",
-    intro: "The people, problem-solving approach and delivery culture behind ThinkInnov-NexGen.",
+    kicker: "ThinkInnov-NexGen (KK)",
+    intro: "ThinkInnov-NexGen (KK) is the Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation, established in 2026.",
     sections: [
-      { id: "problem", title: "Problem We Solve", text: "We help companies to effectively address the critical business issues of New Product Development.", problems: [
-        ["Unlocking the Potential", "Digital & Technology disruption facilitated collecting a lot of Product Data, but making meaningful Information & Insights out of the Product Data needs a well-defined digital foundation and Vision, lack of it reduces the effective usage of existing Product Data."],
-        ["Maximizing Efficiency", "Re-using the Existing IP during the New Product Development is the biggest opportunity for the Companies to reduce New Product Development Cost & Time."],
-        ["Duplication Concerns", "System(s) / Part(s) duplication is the main concern area for the Companies in New Product Introduction."],
-        ["Navigating Uncertainty", "Predicting the performance of the New Product is not possible at the early stages of the Product Development."]
+      { id: "problem", title: "What the joint venture brings", text: "The work is integrated digital engineering and technology for Japanese enterprises, from product design through adoption.", problems: [
+        ["The joint venture", "ThinkInnov-NexGen (KK) combines ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, in digital engineering, technology and business transformation."],
+        ["ThinkInnov Solution Technologies", "11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services."],
+        ["NEX-GEN Corporation", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
+        ["What customers receive", "Integrated support from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."]
       ] },
-      { id: "team", title: "Our Team", text: "Delivery leaders and specialists helping customers adopt practical PLM and digital transformation.", team: [
+      { id: "team", title: "Our Team", text: "Photographs below were already on this website and still need confirmation for ThinkInnov-NexGen.", team: [
         ["assets/Haritha.jpeg", "Haritha CL", "Solution Architect"],
         ["assets/Muthu.jpg", "Muthukumar S", "Delivery Manager"],
         ["assets/Sri.jpeg", "Srikanth K", "Business Consultant"],
         ["assets/Javid.jpg", "K.S. Mohammed Javid Rahman", "Technical Architect"]
+      ] },
+      { id: "japan-team", title: "Japan team", text: "Names and titles only. Phone numbers and email addresses are not published.", team: [
+        ["", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions"],
+        ["", "Taku Ebuchi", "Sales Manager"],
+        ["", "Masao Hayakawa", "Business Development and Alliance Head"]
       ] }
     ]
   },
   careers: {
     title: "Careers",
-    kicker: "Join the Team",
-    intro: "Create your own journey in an environment designed to be meaningful, rewarding and enriching.",
+    kicker: "ThinkInnov-NexGen (KK)",
+    intro: "ThinkInnov-NexGen (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
     sections: [
-      { title: "Ready to create your own journey?", text: "We know that finding a meaningful and rewarding career can be a long journey. Our goal is to make that process easy for you and to create a work environment that's enriching, one that you'll look forward to every day.", jobs: [
-        ["Tech Lead - Teamcenter", "Lead end-to-end technical delivery of Teamcenter PLM projects."],
-        ["Teamcenter Developer", "ITK Server side coding experience with C & C++."],
-        ["Support Engineer - Capital", "1 Yr Experience in Mentor Graphics/Capital software (logic and Harness XC)."],
-        ["Application Engineer - Capital", "Articulate technology and product positioning to both business and technical users."],
-        ["Project Manager", "Knowledge and Experience in PLM (preferably Teamcenter)."],
-        ["PLM Teamcenter Developer", "Minimum 8 to 10 years of experience in Teamcenter implementation projects."],
-        ["Teamcenter PLM Solution Architect", "Should be able to Travel to Customer Site for Requirement Gathering, Solution Signoff and UAT Signoff Events."],
-        ["Team Lead", "Should have 8+ years of experience in PLM Domain. ITK Server side coding experience with C & C++."],
-        ["PLM Teamcenter Developer", "Minimum 2+ Years of Experience in Teamcenter PLM Customization, Configuration and Development."],
-        ["PLM Teamcenter Administrator", "Should have minimum 2+ years experience in Teamcenter Administration Role, Oracle and MS SQL environment setup."],
-        ["Technical Lead", "Minimum 5+ years of experience in Teamcenter PLM customization, configuration, development and solution mapping."],
-        ["Solution Architect - Digital Manufacturing", "Should have 10+ years of experience as Solution Architect."],
-        ["Sales Engineer", "Sales and business development for territories, working with marketing and technical support teams."],
-        ["Inside Sales Specialist", "Generating new prospects and customer leads from the database provided."],
-        ["NX Application Engineer", "Responsible for NX CAD solution demonstration and addressing customer problems with appropriate CAD features."],
-        ["PLM Analyst", "Setup and configure new PDMLink environments for validation and testing."],
-        ["CATIA Support Engineer", "Technical support, software installation and configuration."],
-        ["Mendix Developer", "Design, develop, and deploy applications using the Mendix low-code platform."]
-      ], cta: ["Can't find what you're looking for?", "REGISTER HERE"] }
+      { title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solution Technologies Pvt. Ltd. contributes PLM, product design, simulation and manufacturing experience. NEX-GEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
+        ["Digital engineering", "Product design, engineering, simulation and manufacturing solutions."],
+        ["PLM and adoption", "PLM, system integration and adoption so lifecycle knowledge can be reused."],
+        ["Technology", "Software development, cloud, AI, IoT and SAP as part of the joint venture."]
+      ] },
+      { title: "Openings", text: "Specific openings at ThinkInnov-NexGen (KK) will be announced soon. Share your interest and the team will respond when a matching role is confirmed.", jobs: [], cta: ["Specific openings will be announced soon.", "Share your interest"] }
+    ]
+  },
+  events: {
+    title: "Upcoming Events",
+    kicker: "ThinkInnov-NexGen (KK)",
+    intro: "Exhibitions, webinars and company events for ThinkInnov-NexGen (KK).",
+    sections: [
+      { id: "upcoming", title: "Upcoming events", text: "Upcoming events will be announced soon." }
     ]
   }
 };
@@ -219,8 +225,9 @@ function getPageKey() {
 }
 
 const productMarks = {
-  NX: ["nx", "NX"],
-  "Solid Edge": ["se", "SE"],
+  "Designcenter NX": ["nx", "NX"],
+  "Designcenter Solid Edge": ["se", "SE"],
+  Simcenter: ["sc", "SC"],
   Capital: ["cap", "<small>CAP</small>Elc"],
   Teamcenter: ["tc", "Tc"],
   Tecnomatix: ["tx", "Tx"],
@@ -228,12 +235,23 @@ const productMarks = {
 };
 
 const productSubtitles = {
-  NX: "Design Solutions",
-  "Solid Edge": "3D Modeling",
+  "Designcenter NX": "Design Solutions",
+  "Designcenter Solid Edge": "3D Modeling",
+  Simcenter: "Simulation",
   Capital: "Electrical Design",
   Teamcenter: "Lifecycle Management",
   Tecnomatix: "Process Automation",
   Mendix: "Low Code Development"
+};
+
+const productLinks = {
+  "Designcenter NX": "https://www.siemens.com/en-us/products/designcenter/cad-software/",
+  "Designcenter Solid Edge": "https://www.siemens.com/en-us/products/designcenter/solid-edge/",
+  Simcenter: "https://www.siemens.com/en-us/products/simcenter/",
+  Capital: "https://www.siemens.com/en-us/products/capital/",
+  Teamcenter: "https://www.siemens.com/en-us/products/teamcenter/",
+  Tecnomatix: "https://www.siemens.com/en-us/products/tecnomatix/",
+  Mendix: "https://www.mendix.com/"
 };
 
 const cardIcons = [
@@ -246,36 +264,60 @@ const cardIcons = [
 const pageContentJp = JSON.parse(JSON.stringify(pageContentEn));
 Object.assign(pageContentJp.about, {
   title: "会社概要",
-  kicker: "ThinkInnov-NexGen",
-  intro: "2014年創業のソフトウェア開発サービス企業として、着想を実用的なデジタルソリューションへ変えています。"
+  kicker: "ThinkInnov-NexGen (KK)",
+  intro: "2026年設立。ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる日本の合弁会社です。"
 });
 pageContentJp.about.sections[0].title = "私たちについて";
-pageContentJp.about.sections[0].text = "ThinkInnov-NexGenは、クラウド、IoT、AI、デジタル人材を活用し、企業の複雑な課題解決を支援する次世代ITサービス企業です。";
-pageContentJp.about.sections[0].cards = [["ThinkInnov-NexGenとは", "2014年からお客様を支援しているグローバルなソフトウェア開発サービス企業です。"], ["事業姿勢", "着想を価値あるソリューションに変え、規律あるエンジニアリングと顧客第一の提供体制で実行します。"], ["グローバル拠点", "日本本社と、チェンナイ・コインバトールのインドデリバリー拠点を持ちます。"]];
+pageContentJp.about.sections[0].paragraphs = [
+  "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社であり、デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。",
+  "ThinkInnov Solution Technologies Pvt. Ltd.は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングサービスにおいて11年以上の専門性をもたらします。",
+  "NEX-GEN Corporationは、12年以上の経験と日本での強固なプレゼンスを持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革の能力を提供します。",
+  "私たちは、製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム統合、定着まで、統合されたデジタルエンジニアリングとテクノロジーソリューションを提供します。",
+  "強い技術力と現地市場への理解により、日本企業のイノベーション加速、業務効率の向上、デジタルトランスフォーメーション目標の達成を支援します。"
+];
 pageContentJp.about.sections[1].title = "ビジョン・ミッション・価値観";
-pageContentJp.about.sections[1].cards = [["ビジョン", "次世代ITサービスとソリューションの先駆者となり、個人と組織が変革をリードできるよう支援します。"], ["ミッション", "専門経験、ベストプラクティス、グローバル知見、先進技術に基づく効果的なITサービスを提供します。"], ["価値観", "Head, Heart and Hand。知恵、情熱、実行力を大切にし、お客様、チーム、社会へ価値を還元します。"]];
-pageContentJp.about.sections[2].title = "ギャラリーメディア";
-pageContentJp.about.sections[2].text = "ThinkInnov-NexGenチームの空間、協業、デリバリー文化を感じられるギャラリーです。";
+pageContentJp.about.sections[1].cards = [
+  ["ビジョン", "企業のお客様へ、革新的で高品質なソリューションを提供します。"],
+  ["ミッション", "製品ライフサイクルで得た知識を革新的なデジタルソリューションで効果的に再活用し、お客様がより多く、より速くイノベーションできるよう支援します。"],
+  ["価値観", "Head, Heart and Hand。明確な思考、コミットメント、規律ある実行を、お客様、チーム、合弁会社の仕事に活かします。"]
+];
+pageContentJp.about.sections[2].title = "ギャラリー";
+pageContentJp.about.sections[2].text = "ThinkInnov-NexGen（KK）の空間、協業、提供の様子です。";
 pageContentJp.about.sections[3].title = "経営陣";
-pageContentJp.about.sections[3].text = "戦略、品質、グローバル成長を推進する実践型のリーダーシップチームです。";
-pageContentJp.about.sections[4].title = "会社概要";
-pageContentJp.about.sections[4].text = "ThinkInnov-NexGen Corporationのリーダー、本社、支社情報です。";
-pageContentJp.about.sections[4].details = [["会社名", "ThinkInnov-NexGen Corporation"], ["代表取締役CEO", "Rajeshkumar Sankarlingam"], ["マネージングディレクター", "Mohan Govindasamy"], ["取締役 CEO", "Bala Sabari D"], ["エグゼクティブディレクター", "Sindhuja Jayaprakash"], ["本社", "104-0053 東京都中央区晴海2丁目1-40 晴海プライムスクエア15階"], ["地図", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=Harumi+Prime+Square+Chuo-ku+Tokyo" target="_blank" rel="noopener">地図を見る</a>`], ["支社", "長岡 - 日本<br>コインバトール - インド<br>チェンナイ - インド"]];
-Object.assign(pageContentJp.solutions, { title: "ソリューション", kicker: "エンジニアリング成果", intro: "製品設計の革新、製造効率、パフォーマンスを次の段階へ進める支援をします。" });
+pageContentJp.about.sections[3].text = "役職はRajeshとMohanの確認待ちです。個人の電話番号は掲載していません。";
+pageContentJp.about.sections[5].title = "会社概要";
+pageContentJp.about.sections[5].text = "法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。設立は2026年。ウェブサイトの範囲は日本です。";
+pageContentJp.about.sections[5].details[0] = ["法的名称", "ThinkInnov Solution NEXGEN Technology KK"];
+pageContentJp.about.sections[5].details[8] = ["本社", "〒104-0053 東京都中央区晴海2-1-40 晴海プライムスクエア15階"];
+Object.assign(pageContentJp.solutions, { title: "ソリューション", kicker: "エンジニアリング", intro: "各ソリューションは該当するSiemensのページ、またはこのページの該当箇所へ移動します。" });
 pageContentJp.solutions.sections[0].title = "ソリューション一覧";
-pageContentJp.solutions.sections[0].cards = pageContentEn.solutions.sections[0].cards.map(([title, body]) => [window.jpText?.[title] || title, `${title}に関する業務課題を整理し、PLMとデジタル基盤で実用的な改善を支援します。`]);
+pageContentJp.solutions.sections[0].cards = pageContentEn.solutions.sections[0].cards.map(([title, body, href]) => [window.jpText?.[title] || title, window.jpText?.[body] || body, href]);
 Object.assign(pageContentJp.services, { title: "サービス", kicker: "コンサルティングから定着まで", intro: "スタートアップから大企業まで、最適なソフトウェア選定、導入、トレーニング、継続支援を提供します。" });
 pageContentJp.services.sections[0].title = "サービス";
-pageContentJp.services.sections[0].text = "導入前、導入、導入後の流れで読みやすく整理したサービス内容です。";
+pageContentJp.services.sections[0].text = "導入前、導入、導入後の流れで整理したサービスです。継続支援は Sustenance Support です。";
 Object.assign(pageContentJp.industries, { title: "業界", kicker: "業界別PLM", intro: "イノベーションとデジタル変革を加速する、業界別PLMソリューションです。" });
 pageContentJp.industries.sections[0].title = "業界別PLMフォーカス";
-pageContentJp.industries.sections[0].cards = pageContentEn.industries.sections[0].cards.map(([title]) => [title, "業界固有の課題に合わせて、製品データ、協業、変更管理をつなぐPLM活用を支援します。"]);
-Object.assign(pageContentJp.careers, { title: "採用情報", kicker: "チームに参加", intro: "意義と成長を感じられる環境で、あなた自身のキャリアを築きましょう。" });
-pageContentJp.careers.sections[0].title = "あなたらしいキャリアを始めませんか？";
-pageContentJp.careers.sections[0].text = "やりがいのあるキャリア探しは長い道のりです。私たちは、そのプロセスを分かりやすくし、毎日働くことが楽しみになる豊かな環境づくりを目指しています。";
-pageContentJp.careers.sections[0].jobs = pageContentEn.careers.sections[0].jobs.map(([title, body]) => [title, `この職種では、${body}`]);
-pageContentJp.careers.sections[0].cta = ["お探しの職種が見つかりませんか？", "登録する"];
-Object.assign(pageContentJp["behind-the-brand"], { title: "ブランドの裏側", kicker: "人とストーリー", intro: "ThinkInnov-NexGenの人、課題解決アプローチ、デリバリー文化を紹介します。" });
+pageContentJp.industries.sections[0].cards = pageContentEn.industries.sections[0].cards.map(([title, body]) => [title, body]);
+Object.assign(pageContentJp.careers, {
+  title: "採用情報",
+  kicker: "ThinkInnov-NexGen (KK)",
+  intro: "ThinkInnov-NexGen（KK）は日本の合弁会社として採用を行います。デジタルエンジニアリング、PLM、シミュレーション、製造、ソフトウェア開発、システム統合、定着が対象です。"
+});
+pageContentJp.careers.sections[0].title = "日本の合弁会社で働く";
+pageContentJp.careers.sections[0].text = "日本企業を支援する役割です。ThinkInnov Solution TechnologiesはPLM、製品設計、シミュレーション、製造の経験を、NEX-GEN Corporationは日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、ビジネス変革の経験をもたらします。";
+pageContentJp.careers.sections[1].title = "募集";
+pageContentJp.careers.sections[1].text = "ThinkInnov-NexGen（KK）の具体的な募集は、近日中に発表します。";
+pageContentJp.careers.sections[1].cta = ["具体的な募集は近日発表します。", "興味を伝える"];
+Object.assign(pageContentJp["behind-the-brand"], {
+  title: "ブランドの裏側",
+  kicker: "ThinkInnov-NexGen (KK)",
+  intro: "ThinkInnov-NexGen（KK）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる、2026年設立の日本の合弁会社です。"
+});
+pageContentJp["behind-the-brand"].sections[0].title = "合弁会社がもたらすもの";
+pageContentJp["behind-the-brand"].sections[0].text = "日本企業向けの、製品設計から定着までの統合デジタルエンジニアリングとテクノロジーです。";
+Object.assign(pageContentJp.events, { title: "今後のイベント", kicker: "ThinkInnov-NexGen (KK)", intro: "ThinkInnov-NexGen（KK）の展示会、ウェビナー、社内イベントです。" });
+pageContentJp.events.sections[0].title = "今後のイベント";
+pageContentJp.events.sections[0].text = "今後のイベントは近日中に発表します。";
 
 const pageContent = window.getPreferredLanguage?.() === "jp" ? pageContentJp : pageContentEn;
 
@@ -289,12 +331,20 @@ const industryImages = [
 function renderProductCards(cards) {
   return `<div class="product-grid page-product-grid">${cards.map(([title, body]) => {
     const [markClass, markText] = productMarks[title] || ["nx", title.slice(0, 2)];
-    return `<a class="product-card" href="page.html?page=products" data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${productSubtitles[title] || body}</span></h3></a>`;
+    const href = productLinks[title] || "page.html?page=products";
+    const external = href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
+    return `<a class="product-card" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${productSubtitles[title] || body}</span></h3></a>`;
   }).join("")}</div>`;
 }
 
 function renderSolutionCards(cards) {
-  return `<div class="solution-grid page-solution-grid">${cards.map(([title, body]) => `<article class="solution-card" data-reveal><span></span><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>`;
+  return `<div class="solution-grid page-solution-grid">${cards.map(([title, body, href]) => {
+    const id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+    const external = href && href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
+    const tag = href ? "a" : "article";
+    const attrs = href ? ` href="${href}"${external}` : "";
+    return `<${tag} class="solution-card" id="${id}" data-reveal${attrs}><span></span><h3>${title}</h3><p>${body}</p></${tag}>`;
+  }).join("")}</div>`;
 }
 
 function renderIndustryCards(cards) {
@@ -305,7 +355,10 @@ function renderCards(cards, pageKey) {
   if (pageKey === "products") return renderProductCards(cards);
   if (pageKey === "solutions") return renderSolutionCards(cards);
   if (pageKey === "industries") return renderIndustryCards(cards);
-  return `<div class="premium-grid${cards.length === 2 ? " two" : ""}${pageKey === "services" ? " service-grid" : ""}">${cards.map(([title, body], index) => `<article class="premium-card" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>`;
+  return `<div class="premium-grid${cards.length === 2 ? " two" : ""}${pageKey === "services" ? " service-grid" : ""}">${cards.map(([title, body], index) => {
+    const statement = title === "Vision" || title === "Mission" || title === "ビジョン" || title === "ミッション";
+    return `<article class="premium-card${statement ? " statement" : ""}" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3><p>${body}</p></article>`;
+  }).join("")}</div>`;
 }
 
 function renderServices(groups) {
@@ -321,7 +374,17 @@ function renderGallery(images) {
 }
 
 function renderLeaders(leaders) {
-  return `<div class="leadership-grid">${leaders.map(([image, name, role]) => `<article class="leader-card" data-reveal><img src="${image}" alt="${name}" loading="lazy"><div><h3>${name}</h3><p>${role}</p></div></article>`).join("")}</div>`;
+  return `<div class="leadership-grid">${leaders.map(([image, name, role, href]) => {
+    const url = href || "#";
+    const external = href ? ` target="_blank" rel="noopener"` : "";
+    const todo = href ? "" : `<!-- TODO: replace href="#" with a confirmed LinkedIn URL for ${name}. -->`;
+    const note = name.startsWith("Bala")
+      ? "<!-- TODO: confirm designation. Shown as Co-Founder. The business card also prints Co-Founder & CEO. Pending Rajesh and Mohan. -->"
+      : name.startsWith("Sindhuja")
+        ? "<!-- TODO: confirm designation. Executive Director is the existing site title. No updated card was provided. -->"
+        : "<!-- TODO: confirm designation with Rajesh and Mohan. -->";
+    return `<article class="leader-card" data-reveal>${note}${todo}<a class="leader-photo" href="${url}"${external}><img src="${image}" alt="${name}" loading="lazy"></a><div><h3>${name}</h3><p>${role}</p></div></article>`;
+  }).join("")}</div>`;
 }
 
 function renderDreamTeam([image, title, body, highlight, cta]) {
@@ -329,7 +392,7 @@ function renderDreamTeam([image, title, body, highlight, cta]) {
 }
 
 function renderPartnership([title, intro, label, items]) {
-  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div><h3>${title}</h3><p>${intro}</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
+  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div><img class="partner-badge" src="assets/siemens-expert-partner-plm.jpg" alt="Siemens Expert Partner, Product Lifecycle Management"><!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. --><h3>${title}</h3><p>${intro}</p><p>ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner.</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
 }
 
 function renderProblems(items) {
@@ -337,7 +400,7 @@ function renderProblems(items) {
 }
 
 function renderTeam(items) {
-  return `<div class="team-grid">${items.map(([image, name, role]) => `<article class="team-card" data-reveal><img src="${image}" alt="${name}" loading="lazy"><h3>${name}</h3><p>${role}</p></article>`).join("")}</div>`;
+  return `<div class="team-grid">${items.map(([image, name, role]) => `<article class="team-card${image ? "" : " no-photo"}" data-reveal>${image ? `<img src="${image}" alt="${name}" loading="lazy">` : ""}<h3>${name}</h3><p>${role}</p></article>`).join("")}</div>`;
 }
 
 function renderJobs(items, cta) {
@@ -348,6 +411,8 @@ function renderPage() {
   const key = getPageKey();
   const page = pageContent[key];
   document.title = `${page.title} | ThinkInnov-NexGen`;
+  const meta = document.querySelector('meta[name="description"]');
+  if (meta && page.intro) meta.setAttribute("content", page.intro);
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
   document.getElementById("page-root").innerHTML = `
     <section class="page-hero">
@@ -360,10 +425,11 @@ function renderPage() {
     ${page.sections.map((section) => `
       <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}"${section.id ? ` id="${section.id}"` : ""}>
         <div class="container">
-          ${section.title || section.text || (!section.partnership && page.intro) ? `<div class="section-head${section.title && !(section.text || (!section.partnership && page.intro)) ? " is-title-only" : ""}" data-reveal>
+          ${section.title || section.text ? `<div class="section-head${section.title && !section.text ? " is-title-only" : ""}" data-reveal>
             ${section.title ? `<h2>${section.title}</h2>` : ""}
-            ${section.text || (!section.partnership && page.intro) ? `<p>${section.text || page.intro}</p>` : ""}
+            ${section.text ? `<p>${section.text}</p>` : ""}
           </div>` : ""}
+          ${section.paragraphs ? `<div class="about-copy" data-reveal>${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
           ${section.cards ? renderCards(section.cards, key) : ""}
           ${section.details ? renderDetails(section.details) : ""}
           ${section.gallery ? renderGallery(section.gallery) : ""}
