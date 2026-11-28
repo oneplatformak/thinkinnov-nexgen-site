@@ -12,25 +12,33 @@
     <div class="nav-shell">
       <a class="brand" href="index.html" aria-label="ThinkInnov-NexGen home"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link" href="page.html?page=about">About Us</a>
-        <a class="nav-link" href="page.html?page=plm">PLM For Everyone</a>
-        <a class="nav-link" href="page.html?page=services">Services</a>
-        <a class="nav-link" href="page.html?page=digital-transformation">Digital Transformation</a>
-        <a class="nav-link" href="page.html?page=products">Products</a>
-        <a class="nav-link" href="page.html?page=solutions">Solutions</a>
-        <a class="nav-link" href="page.html?page=industries">Industries</a>
-        <a class="nav-link" href="page.html?page=behind-the-brand">Behind the Brand</a>
-        <a class="nav-link is-active" href="page.html?page=careers">Careers</a>
+        <a class="nav-link" data-page-link="about" href="page.html?page=about">About Us</a>
+        <a class="nav-link" data-page-link="plm" href="page.html?page=plm">PLM For Everyone</a>
+        <a class="nav-link" data-page-link="services" href="page.html?page=services">Services</a>
+        <a class="nav-link" data-page-link="digital-transformation" href="page.html?page=digital-transformation">Digital Transformation</a>
+        <a class="nav-link" data-page-link="products" href="page.html?page=products">Products</a>
+        <a class="nav-link" data-page-link="solutions" href="page.html?page=solutions">Solutions</a>
+        <div class="nav-item more-item">
+          <button class="nav-link more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
+          <div class="more-menu" id="more-menu">
+            <span class="more-rule" aria-hidden="true"></span>
+            <a data-page-link="industries" href="page.html?page=industries">Industries</a>
+            <a data-page-link="behind-the-brand" href="page.html?page=behind-the-brand">Behind the Brand</a>
+            <a data-page-link="careers" href="page.html?page=careers">Careers</a>
+            <a data-page-link="events" href="page.html?page=events">Upcoming Events</a>
+          </div>
+        </div>
       </nav>
-      <div class="nav-actions"><a class="nav-cta magnetic" href="index.html#contact">Contact us</a><button class="lang-toggle" type="button" aria-label="Switch language">EN / JP</button></div>
+      <div class="nav-actions"><a class="nav-cta magnetic" href="index.html#contact">Contact Now</a><button class="lang-toggle" type="button" aria-label="Switch language">EN / JP</button></div>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </header>
   <div class="backdrop"></div>
   <aside class="mobile-drawer" aria-hidden="true">
-    <div class="drawer-top"><span class="drawer-logo"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></span><button class="drawer-close" type="button" aria-label="Close menu">x</button></div>
+    <div class="drawer-top"><span class="drawer-logo"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></span><button class="drawer-close" type="button" aria-label="Close menu">×</button></div>
+    <span class="drawer-rule" aria-hidden="true"></span>
     <nav class="drawer-links" aria-label="Mobile navigation">
-      <a href="page.html?page=about">About Us</a><a href="page.html?page=plm">PLM For Everyone</a><a href="page.html?page=services">Services</a><a href="page.html?page=digital-transformation">Digital Transformation</a><a href="page.html?page=products">Products</a><a href="page.html?page=solutions">Solutions</a><a href="page.html?page=industries">Industries</a><a href="page.html?page=behind-the-brand">Behind the Brand</a><a href="page.html?page=careers">Careers</a>
+      <a href="page.html?page=about">About Us</a><a href="page.html?page=plm">PLM For Everyone</a><a href="page.html?page=services">Services</a><a href="page.html?page=digital-transformation">Digital Transformation</a><a href="page.html?page=products">Products</a><a href="page.html?page=solutions">Solutions</a><a href="page.html?page=industries">Industries</a><a href="page.html?page=behind-the-brand">Behind the Brand</a><a href="page.html?page=careers">Careers</a><a href="page.html?page=events">Upcoming Events</a><a href="index.html#contact">Contact Now</a>
     </nav>
   </aside>
   <main class="application-page">
@@ -46,8 +54,8 @@
         <select required name="gender"><option value="">Select your gender *</option><option>Male</option><option>Female</option><option>Prefer not to say</option></select>
         <input required placeholder="Overall Experience in Years *" name="experience">
         <input required placeholder="Current Employer *" name="employer">
-        <input required placeholder="Current CTC (in LPA) *" name="current_ctc">
-        <input required placeholder="Expected CTC (in LPA) *" name="expected_ctc">
+        <input required placeholder="Current compensation *" name="current_ctc">
+        <input required placeholder="Expected compensation *" name="expected_ctc">
         <input required placeholder="Notice Period (in Days) *" name="notice">
         <input required placeholder="Skill Set *" name="skills">
         <select required name="source"><option value="">How did you come across this vacancy? *</option><option>LinkedIn</option><option>Referral</option><option>Website</option><option>Other</option></select>
@@ -60,12 +68,21 @@
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div><span class="footer-logo-wrap"><img class="footer-logo" src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></span><p>We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions.</p></div>
+      <div>
+        <span class="footer-logo-wrap"><img class="footer-logo" src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></span>
+        <p class="footer-blurb">We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions.</p>
+        <!-- TODO: replace href="#" with official ThinkInnov-NexGen social URLs. None were provided. -->
+        <ul class="footer-social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn (placeholder URL)">LinkedIn</a></li>
+          <li><a href="#" aria-label="YouTube (placeholder URL)">YouTube</a></li>
+          <li><a href="#" aria-label="X (placeholder URL)">X</a></li>
+        </ul>
+      </div>
       <div><h3>Quick Links</h3><ul><li><a href="page.html?page=about">About Us</a></li><li><a href="page.html?page=plm">PLM For Everyone</a></li><li><a href="page.html?page=services">Services</a></li><li><a href="page.html?page=digital-transformation">Digital Transformation</a></li><li><a href="page.html?page=products">Products</a></li></ul></div>
-      <div><h3>Explore Us</h3><ul><li><a href="page.html?page=solutions">Solutions</a></li><li><a href="page.html?page=industries">Industries</a></li><li><a href="page.html?page=behind-the-brand">Behind the Brand</a></li><li><a href="page.html?page=careers">Careers</a></li><li><a href="index.html#contact">Contact Us</a></li></ul></div>
-      <div><h3>Locate Us</h3><p>ThinkInnov-NexGen Technologies Pvt Ltd<br>104-0053, 1-40 Harumi Prime Square, 15th Floor 2-Chome, Harumi, Chuo-ku, Tokyo</p><ul class="footer-contact"><li><span class="contact-icon email-icon" aria-hidden="true"></span><a href="mailto:info@thinkinnovnexgen.com">info@thinkinnovnexgen.com</a></li><li><span class="contact-icon phone-icon" aria-hidden="true"></span><a href="tel:+0335258197">+03-3525-8197</a></li></ul></div>
+      <div><h3>Explore Us</h3><ul><li><a href="page.html?page=solutions">Solutions</a></li><li><a href="page.html?page=industries">Industries</a></li><li><a href="page.html?page=behind-the-brand">Behind the Brand</a></li><li><a href="page.html?page=careers">Careers</a></li><li><a href="page.html?page=events">Upcoming Events</a></li><li><a href="index.html#contact">Contact Now</a></li></ul></div>
+      <div><h3>Locate Us</h3><p>ThinkInnov Solution NEXGEN Technology KK<br>15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo 104-0053, Japan</p><ul class="footer-contact"><li><span class="contact-icon email-icon" aria-hidden="true"></span><a href="mailto:info@thinkinnovnexgen.com">info@thinkinnovnexgen.com</a></li><!-- TODO: no official public inbox on thinkinnovnexgen.co.jp was provided. This is the address already on the site. Do not add personal emails. --><li><span class="contact-icon phone-icon" aria-hidden="true"></span><a href="tel:+81335258197">03-3525-8197</a></li><!-- TODO: add an India contact line only after an official India number is provided. Personal mobile numbers are not published. --><li><a href="https://www.thinkinnovnexgen.co.jp/">www.thinkinnovnexgen.co.jp</a></li></ul></div>
     </div>
-    <div class="container footer-bottom"><span>© 2014 - 2026 ThinkInnov-NexGen Corporation</span><span>ThinkInnov-NexGen. All Rights Reserved.</span></div>
+    <div class="container footer-bottom"><span>© 2026 ThinkInnov Solution NEXGEN Technology KK</span><span>ThinkInnov-NexGen. All Rights Reserved.</span></div>
   </footer>
   <script src="assets/i18n.js"></script>
   <script src="assets/site.js"></script>

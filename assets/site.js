@@ -37,7 +37,35 @@ document.querySelectorAll(".drawer-links a").forEach((link) => {
   link.addEventListener("click", () => setDrawer(false));
 });
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") setDrawer(false);
+  if (event.key === "Escape") {
+    setDrawer(false);
+    document.querySelectorAll(".more-item.is-open").forEach((node) => {
+      node.classList.remove("is-open");
+      node.querySelector(".more-toggle")?.setAttribute("aria-expanded", "false");
+    });
+  }
+});
+
+document.querySelectorAll(".more-toggle").forEach((button) => {
+  const item = button.closest(".more-item");
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    const open = !item.classList.contains("is-open");
+    document.querySelectorAll(".more-item.is-open").forEach((node) => {
+      node.classList.remove("is-open");
+      node.querySelector(".more-toggle")?.setAttribute("aria-expanded", "false");
+    });
+    item.classList.toggle("is-open", open);
+    button.setAttribute("aria-expanded", String(open));
+  });
+});
+document.addEventListener("click", (event) => {
+  if (event.target.closest(".more-item")) return;
+  document.querySelectorAll(".more-item.is-open").forEach((node) => {
+    node.classList.remove("is-open");
+    node.querySelector(".more-toggle")?.setAttribute("aria-expanded", "false");
+  });
 });
 
 const markHeader = () => header?.classList.toggle("is-scrolled", window.scrollY > 18);
