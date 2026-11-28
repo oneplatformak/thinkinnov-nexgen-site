@@ -1,0 +1,200 @@
+window.localizePage = function localizePage(jp) {
+  jp.about.description = "ThinkInnov Solution NEXGEN Technology KK（ThinkInnov-NexGen）は、ThinkInnov Solution TechnologiesとNEX-GEN Corporationによる2026年設立の日本合弁会社です。";
+  jp.about.title = "会社概要";
+  jp.about.intro = "2026年設立。法的名称はThinkInnov Solution NEXGEN Technology KK、ブランド名はThinkInnov-NexGenです。";
+  jp.about.sections[0].title = "私たちについて";
+  jp.about.sections[0].paragraphs = [
+    "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。",
+    "ThinkInnov Solution Technologies Pvt. Ltd.は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングで11年以上の経験をもたらします。",
+    "NEX-GEN Corporationは12年以上の経験と日本での事業基盤を持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革を担います。",
+    "製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着まで、一体で提供します。",
+    "技術力と日本市場への理解により、日本企業のイノベーション、業務効率、デジタルトランスフォーメーションを支援します。"
+  ];
+  jp.about.sections[1].title = "ビジョン・ミッション・価値観";
+  jp.about.sections[1].cards = [
+    ["ビジョン", "企業のお客様に、革新的で品質の高いソリューションを提供します。"],
+    ["ミッション", "製品ライフサイクルで得た知識を革新的なデジタルソリューションで再活用し、お客様がより多く、より速くイノベーションできるよう支援します。"],
+    ["価値観", "Head, Heart and Hand（頭・心・手）。明確な考え、誠実な姿勢、着実な実行を、お客様とチーム、合弁会社の仕事に生かします。"]
+  ];
+  jp.about.sections[2].title = "ギャラリー";
+  jp.about.sections[2].text = "ThinkInnov-NexGenの空間、協業、仕事の様子です。";
+  jp.about.sections[3].title = "経営陣";
+  jp.about.sections[3].text = "役職はRajeshとMohanの確認待ちです。個人の電話番号は掲載していません。";
+  jp.about.sections[3].leaders.forEach((leader) => {
+    leader[2] = window.jpText[leader[2]] || leader[2];
+  });
+  jp.about.sections[4].partnership = [
+    "日本におけるThinkInnov-NexGen",
+    "ThinkInnov-NexGen（TNJ）は認定Siemensライセンスパートナーであり、製品ライフサイクル管理のSiemensエキスパートパートナーとして、日本のお客様を支援します。",
+    "主な提供価値",
+    [
+      "日本国内での営業、市場開拓、顧客関係の構築",
+      "バイリンガルのPM、PMO、ブリッジエンジニア、コーディネーターによるオフショアおよびオンサイト支援",
+      "プリセールス支援と概念実証（PoC）",
+      "PLM、ERP、MESを組み合わせたデジタルスレッドとデジタルトランスフォーメーションの一気通貫の提供（オンサイトおよびオフショア）",
+      "専門領域：MCAD、ECAD、Teamcenter、Mendix、SAP、Web／モバイル、IIoT、MES、クラウド、AI"
+    ]
+  ];
+  jp.about.sections[5].title = "会社概要";
+  jp.about.sections[5].text = "法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。設立は2026年。ウェブサイトの範囲は日本です。";
+  const profileLabels = ["法的名称", "ブランド", "設立", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "支社"];
+  jp.about.sections[5].details.forEach((row, index) => { row[0] = profileLabels[index] || row[0]; });
+  jp.about.sections[5].details[8][1] = "〒104-0053 東京都中央区晴海2-1-40 晴海プライムスクエア15階";
+  jp.about.sections[5].details[11][1] = "長岡（日本）<br>コインバトール（インド）<br>チェンナイ（インド）<!-- TODO: confirm these locations. Website scope is Japan only. India and Singapore offices from the print card are intentionally not added. -->";
+
+  jp.plm.description = "スタートアップから大企業まで使えるPLMです。構想、設計、製造、サービス、フィードバックをつなぎます。";
+  jp.plm.title = "誰でも使えるPLM";
+  jp.plm.kicker = "PLMツール";
+  jp.plm.intro = "製品ライフサイクル管理は一つの工程に限りません。構想、設計、シミュレーション、製造、サービス、実使用のフィードバックをつなぎ、知識を再活用できるようにします。小規模な企業からグローバル企業まで使えるべきものです。";
+  jp.plm.sections[0].title = "PLMの利点";
+  jp.plm.sections[0].text = "PLMは、判断に必要な情報を整え、市場投入までの時間、品質、持続性、効率、コストの改善を支えます。";
+  jp.plm.sections[0].cards = [
+    ["つなぐ", "製品とプロセスの情報を集め、分断されたシステムの知識をつなぎます。"],
+    ["同期する", "関係者が製品データとプロセスを探し、共有し、再活用し、自動化できるようにします。"],
+    ["統合する", "システムとサブシステムをつなぎ、後工程の問題を減らし、早い段階で正確な定義をつくります。"],
+    ["協業する", "領域を越えた協業で、イノベーションと判断を速くします。"]
+  ];
+  jp.plm.sections[1].title = "あらゆる規模の企業へ";
+  jp.plm.sections[1].cards = [
+    ["スタートアップ", "初期から製品データを整え、協業し、品質を守り、進捗を追えます。"],
+    ["中堅企業", "データ管理を簡素化し、コミュニケーションをよくし、市場投入を速めます。"],
+    ["大企業", "全体の見える化、グローバルな協業、コンプライアンス、リスク管理、規模に応じたイノベーションを支えます。"]
+  ];
+  jp.plm.sections[2].title = "新製品開発プロセス";
+  jp.plm.sections[2].cards = [
+    ["構想を整える", "アイデアを残し、製品判断までの道筋を繰り返せる形にします。"],
+    ["一緒に設計する", "設計、レビュー、製品定義を共有できる場をつくります。"],
+    ["進捗を追う", "マイルストーン、品質管理、上市準備を追えます。"]
+  ];
+  jp.plm.sections[3].title = "PLMでThinkInnov-NexGenを選ぶ理由";
+  jp.plm.sections[3].cards = [
+    ["導入の専門性", "業界と運用の形に合わせたPLMの導入と統合です。"],
+    ["事業上の効果", "市場投入の短縮、品質、コスト、イノベーション、規制対応を支えます。"],
+    ["協業の改善", "情報共有、タスク管理、部門間のコミュニケーションを整えます。"]
+  ];
+
+  jp.services.description = "PLMとデジタルエンジニアリングのコンサルティング、導入、継続支援です。";
+  jp.services.title = "サービス";
+  jp.services.kicker = "コンサルティングから定着まで";
+  jp.services.intro = "スタートアップから大企業まで、適切なソフトウェアの選定、導入、定着を支援します。";
+  jp.services.sections[0].title = "サービス";
+  jp.services.sections[0].text = "導入前、導入、導入後の流れで整理しています。継続支援は Sustenance Support です。";
+  jp.services.sections[0].services = [
+    ["導入前", [["コンサルティング", ["戦略ビジネスコンサルティング", "業務プロセスの再設計", "ソリューション評価コンサルティング"]], ["営業", ["ソリューションマッピング", "サービスポジショニング", "概念実証"]], ["先進サービス", ["クラウド移行とアップグレード", "教育によるユーザー定着"]]]],
+    ["導入", [["開発", ["ソリューションアーキテクチャ", "技術アーキテクチャ", "プロジェクト管理", "カスタマイズ", "コンフィグレーション"]], ["性能最適化", ["性能チューニング"]], ["インフラ管理", ["展開アーキテクチャ", "システムセットアップ"]]]],
+    ["導入後", [["継続支援", []], ["サポート", ["L1サポート", "L2サポート", "L3サポート"]], ["機能強化", ["要件分析", "設計", "開発", "受入テスト", "本番環境に向けた開発"]]]]
+  ];
+
+  jp["digital-transformation"].description = "製品データ成熟度モデルと、つながる製品データによるデジタルトランスフォーメーションです。";
+  jp["digital-transformation"].title = "デジタルトランスフォーメーション";
+  jp["digital-transformation"].kicker = "デジタルを進める";
+  jp["digital-transformation"].intro = "製品データ成熟度モデルによる戦略とロードマップ、つながる製品データ基盤でデジタルトランスフォーメーションを支えます。";
+  jp["digital-transformation"].sections[0].title = "製品データ成熟度モデル";
+  jp["digital-transformation"].sections[0].text = "PDMMは、企業が管理する製品データの成熟度を定義し、PLMの戦略とロードマップづくりを助けます。";
+  jp["digital-transformation"].sections[0].cards = [
+    ["PDMM L1", "システム定義。製品のために集め、管理すべきデータと情報を定めます。"],
+    ["PDMM L2", "システムからデジタルへ。構造化され、つながったデータ管理の土台です。"],
+    ["PDMM L3", "拡張知能の基盤。既存の製品データを活かし、市場投入までの時間とコストを下げます。"],
+    ["PDMM L4", "イノベーション基盤。製品に必要な機能の組み合わせを支える、エンジニアリング起点の予測層です。"]
+  ];
+  jp["digital-transformation"].sections[1].title = "デジタルで得られること";
+  jp["digital-transformation"].sections[1].cards = [
+    ["クローズドループ設計", "製品データと品質のフィードバックを、再活用できるデジタルスレッドにつなぎます。"],
+    ["プロセスデータ", "プロセスの知識を構造化し、より速くよい判断ができるようにします。"],
+    ["予測するイノベーション", "拡張知能でパターンを見つけ、製品の選択をよくします。"]
+  ];
+
+  jp.products.description = "東京のThinkInnov-NexGenが扱うSiemens Designcenter NX、Solid Edge、Simcenter、Capital、Teamcenter、Tecnomatix、Mendixです。";
+  jp.products.title = "製品";
+  jp.products.kicker = "Siemensポートフォリオ";
+  jp.products.intro = "設計、シミュレーション、ライフサイクル管理、製造、ローコードのためのSiemens製品です。名称は現在のSiemens Designcenterの呼び方に合わせています。";
+  jp.products.sections[0].title = "製品カタログ";
+  jp.products.sections[0].cards = [
+    ["Designcenter NX", "設計ソリューション"],
+    ["Designcenter Solid Edge", "3Dモデリング"],
+    ["Simcenter", "シミュレーション"],
+    ["Capital", "電気設計"],
+    ["Teamcenter", "ライフサイクル管理"],
+    ["Tecnomatix", "プロセス自動化"],
+    ["Mendix", "ローコード開発"]
+  ];
+
+  jp.solutions.description = "CAD、CAM、CAE、PLM、ALM、デジタルツイン、デジタルスレッド、製造、Mendix、SAP、産業サイバーセキュリティです。";
+  jp.solutions.title = "ソリューション";
+  jp.solutions.kicker = "エンジニアリングの成果";
+  jp.solutions.intro = "各項目は該当するSiemensのページへ移動します。合弁会社の能力としてこのページ内で説明するテーマは、該当する節を開きます。";
+  jp.solutions.sections[0].title = "ソリューション一覧";
+  jp.solutions.sections[0].cards = jp.solutions.sections[0].cards.map(([title, body, href]) => [window.jpText[title] || title, window.jpText[body] || body, href]);
+
+  jp.industries.description = "自動車、航空宇宙、電子、船舶、消費財、バッテリー、産業機械向けのPLMです。";
+  jp.industries.title = "業界";
+  jp.industries.kicker = "業界別PLM";
+  jp.industries.intro = "イノベーションとデジタルトランスフォーメーションを支える、業界別のPLMです。";
+  jp.industries.sections[0].title = "業界別PLM";
+  const industryTitles = [
+    "部品メーカー向けPLM",
+    "PDMからPLMへ",
+    "Teamcenter X（航空宇宙・防衛）",
+    "Teamcenter X（産業機械）",
+    "Teamcenter X（自動車）",
+    "Teamcenter X（バッテリー）",
+    "Teamcenter X（バッテリー製造装置）",
+    "Teamcenter X（消費財）",
+    "Teamcenter X（電子）",
+    "Teamcenter X（船舶）",
+    "Teamcenter X、クラウドSaaS型PLMの事業価値"
+  ];
+  const industryBodies = [
+    "部品設計、再活用、取引先との協業のためのPLMの基礎です。",
+    "製品データ管理から、つながるPLMの実践への移行です。",
+    "規制の多い航空宇宙・防衛プログラム向けのクラウドPLMです。",
+    "高度な製造エンジニアリングと産業機械向けのライフサイクル管理です。",
+    "自動車の開発、協業、上市を支えるクラウドPLMです。",
+    "バッテリー製品の開発を支えるクラウドPLMです。",
+    "バッテリー製造装置と生産エコシステム向けのPLMです。",
+    "設計から上市まで、消費財の複雑さを管理します。",
+    "電子製品のライフサイクルと領域を越えた製品データです。",
+    "船舶の製品開発向けPLMです。",
+    "Teamcenter Xによる、クラウドSaaS型PLMの事業価値です。"
+  ];
+  jp.industries.sections[0].cards = industryTitles.map((title, index) => [title, industryBodies[index]]);
+
+  const brand = jp["behind-the-brand"];
+  brand.description = "ThinkInnov-NexGenの背景にある日本合弁会社です。ThinkInnov Solution TechnologiesとNEX-GEN Corporationが2026年に設立しました。";
+  brand.title = "ブランドの裏側";
+  brand.intro = "ThinkInnov-NexGen（KK）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる、2026年設立の日本合弁会社です。";
+  brand.sections[0].title = "合弁会社がもたらすもの";
+  brand.sections[0].text = "日本企業向けに、製品設計から定着までのデジタルエンジニアリングとテクノロジーを一体で提供します。";
+  brand.sections[0].problems = [
+    ["合弁会社", "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationを、デジタルエンジニアリング、テクノロジー、ビジネス変革で組み合わせます。"],
+    ["ThinkInnov Solution Technologies", "PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングで11年以上の経験があります。"],
+    ["NEX-GEN Corporation", "日本で12年以上、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革に取り組んでいます。"],
+    ["お客様が受け取るもの", "製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着までの一体支援です。"]
+  ];
+  brand.sections[1].title = "チーム";
+  brand.sections[1].text = "写真はこのウェブサイトに既にあったもので、ThinkInnov-NexGenとしての確認がまだ必要です。";
+  brand.sections[1].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
+  brand.sections[2].title = "日本チーム";
+  brand.sections[2].text = "氏名と役職のみを掲載しています。電話番号とメールアドレスは掲載していません。";
+  brand.sections[2].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
+
+  jp.careers.description = "日本のThinkInnov-NexGenの採用です。具体的な募集は近日中に発表します。興味をお寄せください。";
+  jp.careers.title = "採用情報";
+  jp.careers.intro = "ThinkInnov-NexGen（KK）は日本の合弁会社として採用します。対象は、両社の能力であるデジタルエンジニアリング、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着です。";
+  jp.careers.sections[0].title = "日本の合弁会社で働く";
+  jp.careers.sections[0].text = "日本企業を支援する役割です。ThinkInnov Solution TechnologiesはPLM、製品設計、シミュレーション、製造の経験を、NEX-GEN Corporationは日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、ビジネス変革の経験をもたらします。";
+  jp.careers.sections[0].cards = [
+    ["デジタルエンジニアリング", "製品設計、エンジニアリング、シミュレーション、製造ソリューションです。"],
+    ["PLMと定着", "PLM、システム連携、定着により、ライフサイクルの知識を再活用します。"],
+    ["テクノロジー", "合弁会社の一部として、ソフトウェア開発、クラウド、AI、IoT、SAPを扱います。"]
+  ];
+  jp.careers.sections[1].title = "募集";
+  jp.careers.sections[1].text = "ThinkInnov-NexGen（KK）の具体的な募集は、近日中に発表します。興味をお寄せいただければ、該当する役割が決まり次第ご連絡します。";
+  jp.careers.sections[1].cta = ["具体的な募集は近日中に発表します。", "興味を伝える"];
+
+  jp.events.description = "ThinkInnov-NexGenの展示会、ウェビナー、会社のイベントです。今後の予定は近日中に発表します。";
+  jp.events.title = "今後のイベント";
+  jp.events.intro = "ThinkInnov-NexGen（KK）の展示会、ウェビナー、会社のイベントです。";
+  jp.events.sections[0].title = "今後のイベント";
+  jp.events.sections[0].text = "今後のイベントは近日中に発表します。";
+};

@@ -1,17 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.thinkinnovnexgen.co.jp/</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/index.html</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=about</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=plm</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=services</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=digital-transformation</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=products</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=solutions</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=industries</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=behind-the-brand</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=careers</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/page.html?page=events</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/application.html</loc></url>
-  <url><loc>https://www.thinkinnovnexgen.co.jp/jobdetails.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=about&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=about&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=about&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=about"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=plm&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=plm&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=plm&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=plm"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=services&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=services&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=services&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=services"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=digital-transformation&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=digital-transformation&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=digital-transformation&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=digital-transformation"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=products&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=products&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=products&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=products"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=solutions&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=solutions&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=solutions&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=solutions"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=industries&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=industries&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=industries&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=industries"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=behind-the-brand&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=behind-the-brand&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=behind-the-brand&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=behind-the-brand"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=careers&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=careers&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=careers&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=careers"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=events&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=events&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=events&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=events"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/application.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/application.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/application.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/application.html"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html"/>
+  </url>
 </urlset>
