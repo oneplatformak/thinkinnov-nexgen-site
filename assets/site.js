@@ -110,7 +110,7 @@ const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").mat
 if (!prefersReduced) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
-      entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      if (entry.isIntersecting) entry.target.classList.add("is-visible");
     });
   }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
 
@@ -192,10 +192,15 @@ function startHero() {
   heroTimer = window.setInterval(() => showHeroSlide(heroIndex + 1), 5600);
 }
 heroDots.forEach((dot, index) => dot.addEventListener("click", () => showHeroSlide(index)));
+function setPauseLabel(paused) {
+  const label = paused ? "Play slides" : "Pause slides";
+  heroPause.setAttribute("aria-pressed", String(paused));
+  heroPause.setAttribute("data-orig-aria-label", label);
+  heroPause.setAttribute("aria-label", label);
+}
 heroPause?.addEventListener("click", () => {
   const paused = heroPause.getAttribute("aria-pressed") === "true";
-  heroPause.setAttribute("aria-pressed", String(!paused));
-  heroPause.textContent = paused ? "Pause slides" : "Play slides";
+  setPauseLabel(!paused);
   if (paused) startHero();
   else stopHero();
   window.applyPreferredLanguage?.();
@@ -216,9 +221,11 @@ document.querySelectorAll("[data-motion]").forEach((button) => {
   const target = document.querySelector(button.dataset.motion);
   button.addEventListener("click", () => {
     const paused = button.getAttribute("aria-pressed") === "true";
+    const label = paused ? "Pause motion" : "Play motion";
     button.setAttribute("aria-pressed", String(!paused));
+    button.setAttribute("data-orig-aria-label", label);
+    button.setAttribute("aria-label", label);
     target?.classList.toggle("is-paused", !paused);
-    button.textContent = paused ? "Pause motion" : "Play motion";
     window.applyPreferredLanguage?.();
   });
 });

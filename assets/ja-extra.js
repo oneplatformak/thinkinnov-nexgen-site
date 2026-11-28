@@ -102,6 +102,7 @@ Object.assign(window.jpText, {
   "YouTube": "YouTube",
   "X": "X",
   "Digital engineering workspace": "デジタルエンジニアリングの作業環境",
+  "ThinkInnov-NexGen team at the office": "オフィスに集うThinkInnov-NexGenのチーム",
   "Siemens Expert Partner, Product Lifecycle Management": "Siemensエキスパートパートナー（製品ライフサイクル管理）",
   "Low-code and no-code platform": "ローコード・ノーコード基盤",
   "First name *": "名 *",
