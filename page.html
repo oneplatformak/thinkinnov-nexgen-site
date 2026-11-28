@@ -2,15 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap">
   <title>ThinkInnov-NexGen | ThinkInnov Solution NEXGEN Technology KK</title>
   <meta name="description" content="ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen), established in 2026, provides PLM, digital engineering and technology for Japanese enterprises.">
   <link rel="canonical" href="https://www.thinkinnovnexgen.co.jp/page.html">
   <meta property="og:url" content="https://www.thinkinnovnexgen.co.jp/page.html">
   <link rel="icon" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/polish.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="nav-shell">
       <a class="brand" href="index.html" aria-label="ThinkInnov-NexGen home"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></a>
@@ -37,7 +42,7 @@
     </div>
   </header>
   <div class="backdrop"></div>
-  <aside class="mobile-drawer" aria-hidden="true">
+  <aside class="mobile-drawer" aria-hidden="true" inert>
     <div class="drawer-top"><span class="drawer-logo"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen"></span><button class="drawer-close" type="button" aria-label="Close menu">×</button></div>
     <span class="drawer-rule" aria-hidden="true"></span>
     <nav class="drawer-links" aria-label="Mobile navigation">
@@ -45,7 +50,7 @@
     </nav>
   </aside>
 
-  <main class="page-main" id="page-root"></main>
+  <main class="page-main" id="main" tabindex="-1"></main>
 
   <footer class="site-footer">
     <div class="container footer-grid">

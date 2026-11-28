@@ -25,9 +25,13 @@ document.querySelectorAll(revealSelectors).forEach((node) => {
 });
 
 function setDrawer(open) {
+  const wasOpen = document.body.classList.contains("drawer-open");
   document.body.classList.toggle("drawer-open", open);
   navToggle?.setAttribute("aria-expanded", String(open));
   drawer?.setAttribute("aria-hidden", String(!open));
+  if (drawer) drawer.inert = !open;
+  if (open) drawer?.querySelector(".drawer-close")?.focus();
+  else if (wasOpen) navToggle?.focus();
 }
 
 navToggle?.addEventListener("click", () => setDrawer(!document.body.classList.contains("drawer-open")));
@@ -141,6 +145,34 @@ heroDots.forEach((dot, index) => dot.addEventListener("click", () => showHeroSli
 if (heroSlides.length > 1 && !prefersReduced) {
   setInterval(() => showHeroSlide(heroIndex + 1), 5600);
 }
+
+document.querySelectorAll("input[placeholder]:not([aria-label]), textarea[placeholder]:not([aria-label])").forEach((field) => {
+  field.setAttribute("aria-label", field.getAttribute("placeholder").replace(/\s*\*$/, ""));
+});
+document.querySelectorAll("select:not([aria-label])").forEach((field) => {
+  const label = field.querySelector("option")?.textContent?.replace(/\s*\*$/, "").trim();
+  if (label) field.setAttribute("aria-label", label);
+});
+
+document.querySelectorAll("img[src]").forEach((image) => {
+  const src = image.getAttribute("src") || "";
+  if (!/\.(png|jpe?g)$/i.test(src) || image.parentElement?.tagName === "PICTURE") return;
+  const fallback = image.nextElementSibling;
+  if (fallback && fallback.tagName === "B") {
+    image.removeAttribute("onerror");
+    image.addEventListener("error", () => {
+      image.hidden = true;
+      fallback.hidden = false;
+    });
+  }
+  const picture = document.createElement("picture");
+  const source = document.createElement("source");
+  source.type = "image/webp";
+  source.srcset = src.replace(/\.(png|jpe?g)$/i, ".webp");
+  image.parentNode.insertBefore(picture, image);
+  picture.appendChild(source);
+  picture.appendChild(image);
+});
 
 const galleryButtons = [...document.querySelectorAll("[data-gallery-index]")];
 if (galleryButtons.length) {
