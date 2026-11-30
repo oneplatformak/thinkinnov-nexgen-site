@@ -78,5 +78,5 @@ rm -f "$ZIP"
   cd "$OUT"
   zip -r -X "$ZIP" . -x '*.DS_Store'
 )
-unzip -l "$ZIP" | head -n 20
+unzip -t "$ZIP" >/dev/null
 echo "zip $ZIP"
