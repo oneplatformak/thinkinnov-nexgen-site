@@ -24,6 +24,7 @@ const jpText = {
   "Engineers inspecting an electric vehicle battery pack in front of simulation screens": "シミュレーション画面の前で、電気自動車のバッテリーパックを確認するエンジニア",
   "Robotic arms welding a car body on an automotive assembly line": "自動車の組立ラインで車体を溶接するロボットアーム",
   "Explore Our Solutions": "ソリューション一覧",
+  "Explore solutions": "ソリューションを見る",
   "Executive Leadership": "経営陣",
   "Gallery Media": "ギャラリー",
   "Company Profile": "会社概要",
@@ -215,7 +216,9 @@ Object.assign(jpText, {
   "Who operates this website": "このウェブサイトの運営者",
   "Messages you send": "送信されるメッセージ",
   "Scope of this notice": "この通知の範囲",
-  "Using this website": "ご利用方法"
+  "Using this website": "ご利用方法",
+  "To Provide Innovative and Quality Solutions to Enterprise Customers": "企業のお客様に、革新的で品質の高いソリューションを提供します。",
+  "Search pages and topics on this site. Results appear after two letters.": "ページ名や話題を入力してください。2文字以上で結果が出ます。"
 });
 window.jpText = jpText;
 
