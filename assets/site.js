@@ -121,16 +121,23 @@ document.querySelectorAll(".main-nav .nav-item").forEach((item) => {
   });
   item.addEventListener("mouseleave", () => {
     item.dataset.suppress = "0";
+    item.dataset.armed = "0";
     if (item.contains(document.activeElement)) return;
     setDrop(item, false);
   });
   button?.addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();
+    // Hover opens the menu before this click. Keep that first click from closing it.
+    if (item.classList.contains("is-open") && item.dataset.armed !== "1") {
+      item.dataset.armed = "1";
+      return;
+    }
     const open = !item.classList.contains("is-open");
     closeDrops();
     closeMore();
     setDrop(item, open);
+    item.dataset.armed = open ? "1" : "0";
     if (!open) item.dataset.suppress = "1";
   });
   button?.addEventListener("keydown", (event) => {
@@ -167,7 +174,13 @@ document.querySelectorAll(".more-item").forEach((item) => {
   button?.addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();
-    setOpen(!item.classList.contains("is-open"));
+    if (item.classList.contains("is-open") && item.dataset.armed !== "1") {
+      item.dataset.armed = "1";
+      return;
+    }
+    const open = !item.classList.contains("is-open");
+    setOpen(open);
+    item.dataset.armed = open ? "1" : "0";
   });
   button?.addEventListener("keydown", (event) => {
     if (event.key !== "ArrowDown") return;
@@ -180,6 +193,7 @@ document.querySelectorAll(".more-item").forEach((item) => {
     setOpen(true);
   });
   item.addEventListener("mouseleave", () => {
+    item.dataset.armed = "0";
     if (item.contains(document.activeElement)) return;
     setOpen(false);
   });
@@ -631,7 +645,10 @@ function fillSearchList(list, query) {
   const q = query.trim().toLowerCase();
   if (q.length < 2) return;
   const lang = window.getPreferredLanguage?.() === "jp" ? "jp" : "en";
-  const hits = searchIndex.filter((item) => item.hay.includes(q)).slice(0, 8);
+  const hits = searchIndex.filter((item) => item.hay.includes(q)).sort((a, b) => {
+    const titleHit = (item) => `${item.title} ${item.titleJa}`.toLowerCase().includes(q) ? 0 : 1;
+    return titleHit(a) - titleHit(b);
+  }).slice(0, 8);
   if (!hits.length) {
     const empty = document.createElement("li");
     empty.className = "search-empty";

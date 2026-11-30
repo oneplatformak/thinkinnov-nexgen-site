@@ -3942,3 +3942,12 @@ body.search-open .back-to-top { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: none; }
 }
+@media (max-width: 1180px) {
+  html[lang="ja"] .site-header .brand img { width: 158px; }
+}
+@media (max-width: 1100px) {
+  html[lang="ja"] .site-header .brand img { width: 142px; }
+}
+@media (max-width: 1023px) {
+  html[lang="ja"] .site-header .brand img { width: min(168px, 44vw); }
+}
