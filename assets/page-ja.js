@@ -1,5 +1,5 @@
 window.localizePage = function localizePage(jp) {
-  jp.about.description = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。11年以上と12年以上の実績は親会社のものです。";
+  jp.about.description = "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。";
   jp.about.title = "会社概要";
   jp.about.intro = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。合弁会社は新しい会社です。ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。";
   jp.about.sections[0].title = "私たちについて";
@@ -7,10 +7,11 @@ window.localizePage = function localizePage(jp) {
   const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
   const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
   jp.about.sections[0].paragraphs = [
-    `ThinkInnov-NexGen（KK）は、${think}と${nex}による2026年設立の日本合弁会社です。長い実績は親会社のものです。`,
-    `${think}の登録名は${legal}です。PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングで11年以上の経験があります。`,
-    `${nex}は、日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革で12年以上の経験があります。`,
-    "親会社の経験を合わせ、製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着までを支えます。"
+    `ThinkInnov-NexGen（KK）は、インドの${legal}と、日本の${nex}による合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。`,
+    `${legal}は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングサービスで11年以上の経験があります。`,
+    `${nex}は、12年以上の経験と日本での確かなプレゼンスを持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革の能力を担います。`,
+    "私たちは、製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着まで、統合されたデジタルエンジニアリングとテクノロジーのソリューションを提供します。",
+    "確かな技術力と現地市場への理解により、日本企業のイノベーションの加速、業務効率の向上、デジタルトランスフォーメーションの目標達成を支えます。"
   ];
   jp.about.sections[1].title = "ビジョン・ミッション・価値観";
   jp.about.sections[1].cards = [
