@@ -4145,13 +4145,19 @@ html[lang="ja"] .site-header .brand img {
   flex-wrap: nowrap;
   align-items: center;
 }
-.site-header .main-nav { gap: 2px; }
+.site-header .main-nav {
+  gap: 16px;
+  justify-content: flex-end;
+}
+.site-header .main-nav .nav-item { gap: 2px; }
 .site-header .main-nav .nav-link,
 .site-header .nav-parent,
 .site-header .nav-chevron {
   min-height: 40px;
   padding-top: 0;
   padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
 }
 .site-header .nav-cta,
 .site-header .nav-cta-compact,
@@ -4161,20 +4167,30 @@ html[lang="ja"] .site-header .brand img {
   min-height: 36px;
 }
 @media (max-width: 1279px) and (min-width: 1024px) {
-  .site-header .nav-shell { gap: 4px; padding-right: 10px; padding-left: 10px; }
-  .site-header .main-nav { gap: 0; }
+  .site-header .nav-shell { gap: 8px; padding-right: 12px; padding-left: 12px; }
+  .site-header .main-nav { gap: 14px; }
   .site-header .main-nav .nav-link,
-  .site-header .nav-parent { font-size: 13px; padding-right: 2px; padding-left: 2px; }
+  .site-header .nav-parent { font-size: 13px; }
   .site-header .nav-chevron { width: 16px; }
-  .lang-seg { padding: 0 7px; font-size: 12px; }
-  .site-header .nav-cta { padding: 0 10px; font-size: 13px; }
+  .lang-seg { padding: 0 8px; font-size: 12px; }
+  .site-header .nav-cta { padding: 0 12px; font-size: 13px; }
   .site-header .brand img,
-  html[lang="ja"] .site-header .brand img { height: 40px; max-height: 40px; }
+  html[lang="ja"] .site-header .brand img { height: 44px; max-height: 44px; }
 }
 @media (max-width: 1023px) {
   .site-header .brand img,
-  html[lang="ja"] .site-header .brand img { height: 32px; max-height: 32px; }
+  html[lang="ja"] .site-header .brand img { height: 40px; max-height: 40px; }
   .site-header .nav-shell { min-height: 0; }
+}
+.hero.hero-slider,
+.hero-slider {
+  min-height: 0;
+  height: auto;
+  background: #06131b;
+}
+.hero-slide.is-active,
+.hero-slide.is-active .hero-inner {
+  min-height: clamp(460px, 46vw, 620px);
 }
 .hero-slide,
 .hero-slide-siemens,
@@ -4183,6 +4199,9 @@ html[lang="ja"] .site-header .brand img {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center top;
+}
+.hero-controls {
+  bottom: 14px;
 }
 .page-hero {
   padding-top: 64px;
