@@ -41,7 +41,7 @@ window.localizePage = function localizePage(jp) {
   ];
   jp.about.sections[5].title = "会社概要";
   jp.about.sections[5].text = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年の合弁会社です。ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。合弁会社の法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。ウェブサイトの範囲は日本です。";
-  const profileLabels = ["法的名称", "ブランド", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "グローバル拠点"];
+  const profileLabels = ["法的名称", "ブランド", "ウェブサイト", "共同創業者 兼 Chairman", "共同創業者 兼 CEO", "共同創業者 兼 CEO", "共同創業者 兼 エグゼクティブディレクター", "本社", "電話", "地図", "グローバル拠点"];
   jp.about.sections[5].details.forEach((row, index) => { row[0] = profileLabels[index] || row[0]; });
   jp.about.sections[5].details[7][1] = "東京都中央区晴海2-1-40 晴海プライムスクエア15階";
   jp.about.sections[5].details[10][1] = "インド: バンガロール、プネー、ノイダ<br>シンガポール: Lip Hing Industrial Building";
@@ -50,28 +50,35 @@ window.localizePage = function localizePage(jp) {
   jp.plm.title = "誰でも使えるPLM";
   jp.plm.kicker = "PLMツール";
   jp.plm.intro = "製品ライフサイクル管理は一つの工程に限りません。構想から設計、シミュレーション、製造、サービス、使用終了までを貫き、各段階の知識を再活用します。小規模な企業からグローバル企業まで使えるべきものです。";
-  jp.plm.sections[0].title = "PLMの利点";
-  jp.plm.sections[0].text = "PLMは、判断に必要な情報を整え、市場投入までの時間、品質、持続性、効率、コストの改善を支えます。";
+  jp.plm.sections[0].title = "PLMの導入形態";
+  jp.plm.sections[0].text = "PLMは、小さなスタートアップや小規模事業者からグローバル企業まで、あらゆる規模の企業が使えるべきものです。";
   jp.plm.sections[0].cards = [
+    ["オンプレミス", "自社ITチームでPLMソフトウェアをホスト、管理、サポートできます。"],
+    ["クラウド", "クラウドプロバイダーを選択し、自社ITチームで管理できます。"],
+    ["Siemens SaaSクラウド", "SaaSとして素早く開始でき、運用、保守、アップグレードも含まれます。"]
+  ];
+  jp.plm.sections[1].title = "PLMの利点";
+  jp.plm.sections[1].text = "PLMは、判断に必要な情報を整え、市場投入までの時間、品質、持続性、効率、コストの改善を支えます。";
+  jp.plm.sections[1].cards = [
     ["つなぐ", "製品とプロセスの情報を集め、分断されたシステムの知識をつなぎます。"],
     ["同期する", "関係者が製品データとプロセスを探し、共有し、再活用し、自動化できるようにします。"],
     ["統合する", "システムとサブシステムをつなぎ、後工程の問題を減らし、早い段階で正確な定義をつくります。"],
     ["協業する", "領域を越えた協業で、イノベーションと判断を速くします。"]
   ];
-  jp.plm.sections[1].title = "あらゆる規模の企業へ";
-  jp.plm.sections[1].cards = [
+  jp.plm.sections[2].title = "あらゆる規模の企業へ";
+  jp.plm.sections[2].cards = [
     ["スタートアップ", "初期から製品データを整え、協業し、品質を守り、進捗を追えます。"],
     ["中堅企業", "データ管理を簡素化し、コミュニケーションをよくし、市場投入を速めます。"],
     ["大企業", "全体の見える化、グローバルな協業、コンプライアンス、リスク管理、規模に応じたイノベーションを支えます。"]
   ];
-  jp.plm.sections[2].title = "新製品開発プロセス";
-  jp.plm.sections[2].cards = [
+  jp.plm.sections[3].title = "新製品開発プロセス";
+  jp.plm.sections[3].cards = [
     ["構想を整える", "アイデアを残し、製品判断までの道筋を繰り返せる形にします。"],
     ["一緒に設計する", "設計、レビュー、製品定義を共有できる場をつくります。"],
     ["進捗を追う", "マイルストーン、品質管理、上市準備を追えます。"]
   ];
-  jp.plm.sections[3].title = "PLMでThinkInnov-NexGenを選ぶ理由";
-  jp.plm.sections[3].cards = [
+  jp.plm.sections[4].title = "PLMでThinkInnov-NexGenを選ぶ理由";
+  jp.plm.sections[4].cards = [
     ["導入の専門性", "業界と運用の形に合わせたPLMの導入と統合です。"],
     ["事業上の効果", "市場投入の短縮、品質、コスト、イノベーション、規制対応を支えます。"],
     ["協業の改善", "情報共有、タスク管理、部門間のコミュニケーションを整えます。"]
@@ -246,7 +253,6 @@ window.localizePage = function localizePage(jp) {
     ["製品", "page.html?page=products"],
     ["ソリューション", "page.html?page=solutions"],
     ["業界", "page.html?page=industries"],
-    ["ブランドの裏側", "page.html?page=behind-the-brand"],
     ["採用情報", "page.html?page=careers"],
     ["今後のイベント", "page.html?page=events"],
     ["お問い合わせ", "index.html#contact"],

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 800px)" href="assets/hero/slide1-engineering-innovation-640.avif" imagesrcset="assets/hero/slide1-engineering-innovation-640.avif 640w, assets/hero/slide1-engineering-innovation-960.avif 960w" imagesizes="100vw">
-  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(min-width: 801px)" href="assets/hero/slide1-engineering-innovation-1672.avif" imagesrcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 800px)" href="assets/hero/slide1-electronics-640.avif" imagesrcset="assets/hero/slide1-electronics-640.avif 640w, assets/hero/slide1-electronics-960.avif 960w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(min-width: 801px)" href="assets/hero/slide1-electronics-1672.avif" imagesrcset="assets/hero/slide1-electronics-960.avif 960w, assets/hero/slide1-electronics-1672.avif 1672w" imagesizes="100vw">
   <title>ThinkInnov-NexGen | ThinkInnov Solution NEXGEN Technology KK</title>
   <meta name="description" content="Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture for PLM and digital engineering.">
   <link rel="canonical" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=en">
@@ -37,10 +37,10 @@
     .loader { display: none; }
     .site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: #fff; }
     .nav-shell { height: 100%; display: flex; align-items: center; padding: 0 16px; }
-    .site-header .brand img { height: 56px; width: auto; }
+    .site-header .brand img { height: 64px; width: auto; }
     @media (max-width: 1023px) {
       .site-header .main-nav, .site-header .nav-actions, .site-header .more-item { display: none; }
-      .site-header .brand img { height: 40px; }
+      .site-header .brand img { height: 46px; }
     }
     .hero.hero-slider { position: relative; height: clamp(540px, 52vw, 700px); overflow: hidden; background: #06131b; color: #fff; }
     @media (max-width: 768px) {
@@ -68,7 +68,6 @@
               <a role="menuitem" data-page-link="plm" href="page.html?page=plm">PLM For Everyone</a>
               <a role="menuitem" data-page-link="services" href="page.html?page=services">Services</a>
               <a role="menuitem" data-page-link="digital-transformation" href="page.html?page=digital-transformation">Digital Transformation</a>
-              <a role="menuitem" href="index.html#solutions">Explore Our Solutions</a>
               <a role="menuitem" href="index.html#plm-lifecycle">Product Lifecycle Management</a>
             </div>
           </div>
@@ -92,6 +91,9 @@
         <div class="nav-item">
           <a class="nav-link" data-page-link="industries" href="page.html?page=industries">Industries</a>
         </div>
+        <div class="nav-item">
+          <a class="nav-link" data-page-link="solutions" href="page.html?page=solutions">Explore our solutions</a>
+        </div>
         <div class="nav-item drop-end">
           <button class="nav-link nav-parent" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="drop-company">Company <svg class="chevron" viewBox="0 0 12 8" width="10" height="8" aria-hidden="true" focusable="false"><path d="M1 1.4 6 6.2 11 1.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="nav-drop" id="drop-company" aria-hidden="true" inert>
@@ -99,7 +101,6 @@
               <a role="menuitem" data-page-link="about" href="page.html?page=about">About Us</a>
               <a role="menuitem" href="page.html?page=about#principles">Vision &amp; Mission</a>
               <a role="menuitem" href="page.html?page=about#leadership">Leadership</a>
-              <a role="menuitem" data-page-link="behind-the-brand" href="page.html?page=behind-the-brand">Behind the Brand</a>
               <a role="menuitem" data-page-link="careers" href="page.html?page=careers">Careers</a>
               <a role="menuitem" data-page-link="events" href="page.html?page=events">Upcoming Events</a>
               <a role="menuitem" href="page.html?page=about#gallery">Gallery</a>
@@ -119,7 +120,6 @@
               <span class="more-rule" aria-hidden="true"></span>
               <a data-page-link="careers" href="page.html?page=careers">Careers</a>
               <a data-page-link="events" href="page.html?page=events">Upcoming Events</a>
-              <a data-page-link="behind-the-brand" href="page.html?page=behind-the-brand">Behind the Brand</a>
               <a href="page.html?page=about#gallery">Gallery</a>
               <a href="page.html?page=about#leadership">Leadership</a>
               <a href="index.html#contact">Contact</a>
@@ -162,7 +162,6 @@
           <a data-page-link="plm" href="page.html?page=plm">PLM For Everyone</a>
           <a data-page-link="services" href="page.html?page=services">Services</a>
           <a data-page-link="digital-transformation" href="page.html?page=digital-transformation">Digital Transformation</a>
-          <a href="index.html#solutions">Explore Our Solutions</a>
           <a href="index.html#plm-lifecycle">Product Lifecycle Management</a>
         </div>
       </div>
@@ -178,6 +177,7 @@
           <a href="page.html?page=products#mendix">Mendix</a>
         </div>
       </div>
+      <div class="drawer-group"><div class="drawer-row"><a data-page-link="solutions" href="page.html?page=solutions">Explore our solutions</a></div></div>
       <div class="drawer-group"><div class="drawer-row"><a data-page-link="industries" href="page.html?page=industries">Industries</a></div></div>
       <div class="drawer-group">
         <div class="drawer-row"><button class="drawer-label" type="button">Company</button><button class="drawer-subtoggle" type="button" aria-expanded="false" aria-controls="drawer-company" aria-label="Show Company sections"><svg class="chevron" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" focusable="false"><path d="M1 1.4 6 6.2 11 1.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
@@ -185,7 +185,6 @@
           <a data-page-link="about" href="page.html?page=about">About Us</a>
           <a href="page.html?page=about#principles">Vision &amp; Mission</a>
           <a href="page.html?page=about#leadership">Leadership</a>
-          <a data-page-link="behind-the-brand" href="page.html?page=behind-the-brand">Behind the Brand</a>
           <a data-page-link="careers" href="page.html?page=careers">Careers</a>
           <a data-page-link="events" href="page.html?page=events">Upcoming Events</a>
           <a href="page.html?page=about#gallery">Gallery</a>
@@ -211,11 +210,11 @@
       <p class="visually-hidden" id="hero-live" aria-live="polite"></p>
       <div class="hero-slide is-active" data-slide="1" aria-roledescription="slide">
         <picture class="hero-media">
-          <source media="(max-width: 800px)" type="image/avif" srcset="assets/hero/slide1-engineering-innovation-640.avif 640w, assets/hero/slide1-engineering-innovation-960.avif 960w" sizes="100vw">
-          <source media="(max-width: 800px)" type="image/webp" srcset="assets/hero/slide1-engineering-innovation-640.webp 640w, assets/hero/slide1-engineering-innovation-960.webp 960w" sizes="100vw">
-          <source type="image/avif" srcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" sizes="100vw">
-          <source type="image/webp" srcset="assets/hero/slide1-engineering-innovation-960.webp 960w, assets/hero/slide1-engineering-innovation-1672.webp 1672w" sizes="100vw">
-          <img src="assets/hero/slide1-engineering-innovation-960.jpg" srcset="assets/hero/slide1-engineering-innovation-640.jpg 640w, assets/hero/slide1-engineering-innovation-960.jpg 960w, assets/hero/slide1-engineering-innovation-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Engineers reviewing a turbine design in a Tokyo studio, with Tokyo Tower beyond the windows" width="1672" height="941" fetchpriority="high">
+          <source media="(max-width: 800px)" type="image/avif" srcset="assets/hero/slide1-electronics-640.avif 640w, assets/hero/slide1-electronics-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" srcset="assets/hero/slide1-electronics-640.webp 640w, assets/hero/slide1-electronics-960.webp 960w" sizes="100vw">
+          <source type="image/avif" srcset="assets/hero/slide1-electronics-960.avif 960w, assets/hero/slide1-electronics-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" srcset="assets/hero/slide1-electronics-960.webp 960w, assets/hero/slide1-electronics-1672.webp 1672w" sizes="100vw">
+          <img src="assets/hero/slide1-electronics-960.jpg" srcset="assets/hero/slide1-electronics-640.jpg 640w, assets/hero/slide1-electronics-960.jpg 960w, assets/hero/slide1-electronics-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Close-up of a circuit board with processors and capacitors" width="1672" height="941" fetchpriority="high">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -224,18 +223,17 @@
             <p class="hero-copy" data-jp="高度なデジタルエンジニアリング、製品ライフサイクル管理、そして知的なテクノロジーソリューションで、企業の事業を支えます。">Empowering businesses through advanced digital engineering, product lifecycle management and intelligent technology solutions.</p>
             <div class="hero-actions">
               <a class="btn" href="#contact" data-jp="お問い合わせ">Contact us</a>
-              <a class="btn secondary" href="#solutions" data-jp="ソリューションを見る">Explore solutions</a>
             </div>
           </div>
         </div>
       </div>
-      <div class="hero-slide" data-slide="2" aria-roledescription="slide">
+      <div class="hero-slide hero-split" data-slide="2" aria-roledescription="slide">
         <picture class="hero-media" data-hero-defer>
-          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide2-digital-engineering-640.avif 640w, assets/hero/slide2-digital-engineering-960.avif 960w" sizes="100vw">
-          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide2-digital-engineering-640.webp 640w, assets/hero/slide2-digital-engineering-960.webp 960w" sizes="100vw">
-          <source type="image/avif" data-srcset="assets/hero/slide2-digital-engineering-960.avif 960w, assets/hero/slide2-digital-engineering-1672.avif 1672w" sizes="100vw">
-          <source type="image/webp" data-srcset="assets/hero/slide2-digital-engineering-960.webp 960w, assets/hero/slide2-digital-engineering-1672.webp 1672w" sizes="100vw">
-          <img data-src="assets/hero/slide2-digital-engineering-960.jpg" data-srcset="assets/hero/slide2-digital-engineering-640.jpg 640w, assets/hero/slide2-digital-engineering-960.jpg 960w, assets/hero/slide2-digital-engineering-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Engineers inspecting an electric vehicle battery pack in front of simulation screens" width="1672" height="941">
+          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide2-engineering-640.avif 640w, assets/hero/slide2-engineering-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide2-engineering-640.webp 640w, assets/hero/slide2-engineering-960.webp 960w" sizes="100vw">
+          <source type="image/avif" data-srcset="assets/hero/slide2-engineering-960.avif 960w, assets/hero/slide2-engineering-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" data-srcset="assets/hero/slide2-engineering-960.webp 960w, assets/hero/slide2-engineering-1672.webp 1672w" sizes="100vw">
+          <img data-src="assets/hero/slide2-engineering-960.jpg" data-srcset="assets/hero/slide2-engineering-640.jpg 640w, assets/hero/slide2-engineering-960.jpg 960w, assets/hero/slide2-engineering-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Engineer testing a vehicle electronics harness on a factory bench" width="1672" height="941">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -244,18 +242,17 @@
             <p class="hero-copy" data-jp="製品設計、エンジニアリング、シミュレーション、製造を、知的な製品ライフサイクルのソリューションでつなぎます。">Connect product design, engineering, simulation and manufacturing through intelligent product lifecycle solutions.</p>
             <div class="hero-actions">
               <a class="btn" href="#contact" data-jp="お問い合わせ">Contact us</a>
-              <a class="btn secondary" href="#solutions" data-jp="ソリューションを見る">Explore solutions</a>
             </div>
           </div>
         </div>
       </div>
-      <div class="hero-slide" data-slide="3" aria-roledescription="slide">
+      <div class="hero-slide hero-band" data-slide="3" aria-roledescription="slide">
         <picture class="hero-media" data-hero-defer>
-          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide3-smart-manufacturing-640.avif 640w, assets/hero/slide3-smart-manufacturing-960.avif 960w" sizes="100vw">
-          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide3-smart-manufacturing-640.webp 640w, assets/hero/slide3-smart-manufacturing-960.webp 960w" sizes="100vw">
-          <source type="image/avif" data-srcset="assets/hero/slide3-smart-manufacturing-960.avif 960w, assets/hero/slide3-smart-manufacturing-1672.avif 1672w" sizes="100vw">
-          <source type="image/webp" data-srcset="assets/hero/slide3-smart-manufacturing-960.webp 960w, assets/hero/slide3-smart-manufacturing-1672.webp 1672w" sizes="100vw">
-          <img data-src="assets/hero/slide3-smart-manufacturing-960.jpg" data-srcset="assets/hero/slide3-smart-manufacturing-640.jpg 640w, assets/hero/slide3-smart-manufacturing-960.jpg 960w, assets/hero/slide3-smart-manufacturing-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Robotic arms welding a car body on an automotive assembly line" width="1672" height="941">
+          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide3-robotics-640.avif 640w, assets/hero/slide3-robotics-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide3-robotics-640.webp 640w, assets/hero/slide3-robotics-960.webp 960w" sizes="100vw">
+          <source type="image/avif" data-srcset="assets/hero/slide3-robotics-960.avif 960w, assets/hero/slide3-robotics-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" data-srcset="assets/hero/slide3-robotics-960.webp 960w, assets/hero/slide3-robotics-1672.webp 1672w" sizes="100vw">
+          <img data-src="assets/hero/slide3-robotics-960.jpg" data-srcset="assets/hero/slide3-robotics-640.jpg 640w, assets/hero/slide3-robotics-960.jpg 960w, assets/hero/slide3-robotics-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Industrial robots working on a car body in a factory" width="1672" height="941">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -264,7 +261,6 @@
             <p class="hero-copy" data-jp="つながるエンジニアリング、自動化、デジタルトランスフォーメーションにより、製造の近代化を支えます。">Helping businesses modernize manufacturing through connected engineering, automation and digital transformation.</p>
             <div class="hero-actions">
               <a class="btn" href="#contact" data-jp="お問い合わせ">Contact us</a>
-              <a class="btn secondary" href="#solutions" data-jp="ソリューションを見る">Explore solutions</a>
             </div>
           </div>
         </div>
@@ -281,13 +277,19 @@
     </section>
 
     <section class="siemens-trust" aria-labelledby="siemens-trust-title">
-      <div class="container">
-        <h2 id="siemens-trust-title" class="siemens-kicker" data-jp="認定Siemensパートナー">Authorized Siemens Partner</h2>
-        <ul class="siemens-badges siemens-badges-compact">
-          <li><picture><source srcset="assets/badges/siemens-software-partner-sell.webp" type="image/webp"><img src="assets/badges/siemens-software-partner-sell.png" alt="Siemens Software Partner Sell Authorized badge" width="473" height="473"></picture></li>
-          <li><picture><source srcset="assets/badges/siemens-wordmark.webp" type="image/webp"><img src="assets/badges/siemens-wordmark.png" alt="Siemens wordmark" width="473" height="473"></picture></li>
-          <li><picture><source srcset="assets/badges/siemens-expert-partner-plm.webp" type="image/webp"><img src="assets/badges/siemens-expert-partner-plm.png" alt="Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software" width="353" height="301"></picture></li>
-        </ul>
+      <div class="container siemens-trust-row">
+        <div class="siemens-copy">
+          <h2 id="siemens-trust-title" class="siemens-kicker" data-jp="認定Siemensパートナー">Authorized Siemens Partner</h2>
+          <p class="siemens-line" data-jp="製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーです。">Siemens Expert Partner for Product Lifecycle Management (PLM), Digital Industries Software.</p>
+        </div>
+        <div class="badge-rotator" aria-roledescription="carousel" aria-label="Siemens partner badges">
+          <div class="badge-rotator-slide is-active">
+            <picture><source srcset="assets/badges/siemens-software-partner-sell.webp" type="image/webp"><img src="assets/badges/siemens-software-partner-sell.png" alt="Siemens Software Partner Sell Authorized badge" width="473" height="473"></picture>
+          </div>
+          <div class="badge-rotator-slide">
+            <picture><source srcset="assets/badges/siemens-expert-partner-plm.webp" type="image/webp"><img src="assets/badges/siemens-expert-partner-plm.png" alt="Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software" width="353" height="301"></picture>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -295,9 +297,9 @@
       <div class="container media-band">
         <div class="media-frame" data-reveal><picture><source srcset="assets/TI_2.webp" type="image/webp"><img src="assets/TI_2.jpeg" alt="ThinkInnov-NexGen team at the office" width="1000" height="625"></picture></div>
         <div class="rich-text home-about" data-reveal>
-          <p class="eyebrow" data-jp="合弁会社">Joint venture</p>
-          <h2 data-jp="日本におけるPLMとデジタルエンジニアリングのパートナーです。">Your partner for PLM and digital engineering in Japan.</h2>
-          <p class="keyline" data-jp="2026年設立の合弁会社です。長い実績は、親会社のものです。">A 2026 joint venture. The longer record belongs to the parent companies.</p>
+          <h2 data-jp="会社概要">About us</h2>
+          <p class="keyline" data-jp="日本におけるPLMとデジタルエンジニアリングのパートナーです。">Your partner for PLM and digital engineering in Japan.</p>
+          <p data-jp="2026年設立の合弁会社です。長い実績は、親会社のものです。">A 2026 joint venture. The longer record belongs to the parent companies.</p>
           <p data-jp="ThinkInnov-NexGen（KK）は、<a class='partner-link' href='https://www.thinkinnovsolution.com/' target='_blank' rel='noopener'>ThinkInnov Solutions</a>と<a class='partner-link' href='https://www.nexgen-global.com/' target='_blank' rel='noopener'>NEX-GEN Corporation</a>の日本合弁会社です。">ThinkInnov-NexGen (KK) is the Japan joint venture of <a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a> and <a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>.</p>
           <p data-jp="ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。合弁会社自体は2026年の設立です。親会社の登録名は<a class='partner-link' href='https://www.thinkinnovsolution.com/' target='_blank' rel='noopener'>ThinkInnov Solution Technologies Pvt. Ltd.</a>です。">ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years. The joint venture itself was established in 2026. The registered parent name is <a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a></p>
           <p class="parent-links">
@@ -347,29 +349,6 @@
           <div class="lifecycle-loop" aria-hidden="true"></div>
           <p class="lifecycle-note" data-jp="継続的改善は、次のアイデアへ戻ります。">Continuous improvement leads back to the next idea.</p>
         </div>
-        <div class="siemens-credentials">
-          <h3 data-jp="認定Siemensパートナー">Authorized Siemens Partner</h3>
-          <p data-jp="製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーです。">Siemens Expert Partner for Product Lifecycle Management (PLM), Digital Industries Software.</p>
-          <ul class="siemens-badges">
-            <li><picture><source srcset="assets/badges/siemens-software-partner-sell.webp" type="image/webp"><img src="assets/badges/siemens-software-partner-sell.png" alt="Siemens Software Partner Sell Authorized badge" width="473" height="473" loading="lazy"></picture></li>
-            <li><picture><source srcset="assets/badges/siemens-wordmark.webp" type="image/webp"><img src="assets/badges/siemens-wordmark.png" alt="Siemens wordmark" width="473" height="473" loading="lazy"></picture></li>
-            <li><picture><source srcset="assets/badges/siemens-expert-partner-plm.webp" type="image/webp"><img src="assets/badges/siemens-expert-partner-plm.png" alt="Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software" width="353" height="301" loading="lazy"></picture></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="plm-for-everyone">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2>PLM For Everyone</h2>
-          <p data-jp="PLMは、小さなスタートアップや小規模事業者からグローバル企業まで、あらゆる規模の企業が使えるべきものです。">PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.</p>
-        </div>
-        <div class="grid three">
-          <article class="card" data-reveal><h3>On premises</h3><p>Host, manage and support your PLM software with your IT team.</p></article>
-          <article class="card" data-reveal><h3>On cloud</h3><p>Choose your cloud provider, managed by your IT team.</p></article>
-          <article class="card" data-reveal><h3>On cloud, SaaS by Siemens</h3><p>Get started quickly using software as a service. Operation, maintenance and upgrades are included.</p></article>
-        </div>
       </div>
     </section>
 
@@ -412,82 +391,58 @@
       </div>
     </section>
 
-    <section class="section solution-showcase" id="solutions">
-      <div class="container">
-        <div class="section-head center" data-reveal><h2>Explore Our Solutions</h2><p>CAD, simulation, lifecycle, manufacturing and enterprise topics. Each card opens the relevant Siemens page, or the solutions section for SAP.</p></div>
-        <div class="solution-grid">
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/designcenter/cad-software/workflows/electronics-cad/" target="_blank" rel="noopener" data-reveal><span></span><h3>CAD - MCAD &amp; ECAD</h3><p>Mechanical and electrical computer-aided design for product development.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/technology/computer-aided-manufacturing-cam/" target="_blank" rel="noopener" data-reveal><span></span><h3>CAM</h3><p>Computer-aided manufacturing for planning and producing parts.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/technology/computer-aided-engineering-cae/" target="_blank" rel="noopener" data-reveal><span></span><h3>CAE</h3><p>Computer-aided engineering for simulation-led product decisions.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/teamcenter/teamcenter-x-cloud-plm/" target="_blank" rel="noopener" data-reveal><span></span><h3>PLM</h3><p>Product lifecycle management across concept, design, manufacturing, service and feedback.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/polarion/" target="_blank" rel="noopener" data-reveal><span></span><h3>ALM</h3><p>Application lifecycle management for software requirements, development and test.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/campaigns/digital-twin/" target="_blank" rel="noopener" data-reveal><span></span><h3>Digital Twin</h3><p>A digital representation used across design, simulation and operations.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/digital-thread/" target="_blank" rel="noopener" data-reveal><span></span><h3>Digital Thread</h3><p>Connected product information across the lifecycle, rather than one isolated stage.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/tecnomatix/offerings/" target="_blank" rel="noopener" data-reveal><span></span><h3>Digital Manufacturing</h3><p>Digital manufacturing planning and validation for production.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/solutions/application-development-platform/" target="_blank" rel="noopener" data-reveal><span></span><h3>Mendix</h3><p>Low-code applications that connect product and enterprise processes.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/simcenter/simulation-test/" target="_blank" rel="noopener" data-reveal><span></span><h3>Product Verification</h3><p>Simulation and test used to verify product performance.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/simcenter/mechanical-simulation/simcenter-3d/" target="_blank" rel="noopener" data-reveal><span></span><h3>Simcenter</h3><p>Simulation and test software for predicting product performance.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/active-integration/teamcenter-gateway-plm-system-integration-sap/" target="_blank" rel="noopener" data-reveal><span></span><h3>TC-SAP Integration</h3><p>Teamcenter to SAP integration.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/active-integration/teamcenter-gateway-enterprise-applications/" target="_blank" rel="noopener" data-reveal><span></span><h3>TC-ERP Integration</h3><p>Teamcenter to enterprise resource planning integration (TC-ERP Integration).</p></a>
-          <a class="solution-card" href="page.html?page=solutions#sap" data-reveal><span></span><h3>SAP</h3><p>SAP capability contributed through the joint venture, alongside PLM and enterprise integration.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/company/digital-transformation/cybersecurity/industrial-cybersecurity/" target="_blank" rel="noopener" data-reveal><span></span><h3>Cyber Security</h3><p>Industrial cybersecurity for connected products and operations.</p></a>
-          <a class="solution-card" href="https://www.siemens.com/en-us/products/insights-hub/" target="_blank" rel="noopener" data-reveal><span></span><h3>Data Science &amp; AI</h3><p>Industrial data and analytics used to improve product and operations decisions.</p></a>
-        </div>
-      </div>
-    </section>
-
     <section class="section customer-showcase" id="industries">
       <div class="container">
         <div class="section-head center" data-reveal><h2>Our Key Customers</h2><p>Trusted by product-led teams across automotive, aerospace, energy, electrical and manufacturing industries.</p><button class="motion-pause" type="button" aria-pressed="false" aria-label="Pause motion" data-motion="#customer-marquee"><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></button></div>
         <div class="customer-marquee" id="customer-marquee" data-reveal aria-label="Our key customers">
           <div class="customer-track">
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"MT1.webp" alt="Mahindra" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Mahindra</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ada.webp" alt="ADA" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>ADA</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"swaraj.webp" alt="Swaraj" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Swaraj</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"agnikul.webp" alt="Agnikul" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Agnikul</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"escorts.webp" alt="Escorts" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Escorts</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sonalika.webp" alt="Sonalika International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Sonalika</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"lennox.webp" alt="Lennox International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Lennox</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"br.webp" alt="BR" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BR</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sts.webp" alt="STS" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>STS</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"honeywell.webp" alt="Honeywell" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Honeywell</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"hal.webp" alt="HAL" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>HAL</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bae.webp" alt="BAE Systems" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BAE Systems</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"suv.webp" alt="SUV" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>SUV</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ola.webp" alt="Ola" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Ola</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"vf.webp" alt="VinFast" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>VinFast</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"indpro.webp" alt="Indpro" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Indpro</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"luminous.webp" alt="Luminous" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Luminous</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"simple_energy.webp" alt="Simple Energy" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Simple Energy</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"kripya.webp" alt="Kripya" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Kripya</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"exide.webp" alt="Exide" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Exide</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bryka.webp" alt="Bryka" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Bryka</b></span>
+            <span class="customer-logo"><img src="assets/customers/MT1.webp" alt="Mahindra" width="150" height="62" loading="lazy"><b hidden>Mahindra</b></span>
+            <span class="customer-logo"><img src="assets/customers/ada.webp" alt="ADA" width="150" height="62" loading="lazy"><b hidden>ADA</b></span>
+            <span class="customer-logo"><img src="assets/customers/swaraj.webp" alt="Swaraj" width="150" height="62" loading="lazy"><b hidden>Swaraj</b></span>
+            <span class="customer-logo"><img src="assets/customers/agnikul.webp" alt="Agnikul" width="150" height="62" loading="lazy"><b hidden>Agnikul</b></span>
+            <span class="customer-logo"><img src="assets/customers/escorts.webp" alt="Escorts" width="150" height="62" loading="lazy"><b hidden>Escorts</b></span>
+            <span class="customer-logo"><img src="assets/customers/sonalika.webp" alt="Sonalika International" width="150" height="62" loading="lazy"><b hidden>Sonalika</b></span>
+            <span class="customer-logo"><img src="assets/customers/lennox.webp" alt="Lennox International" width="150" height="62" loading="lazy"><b hidden>Lennox</b></span>
+            <span class="customer-logo"><img src="assets/customers/br.webp" alt="BR" width="150" height="62" loading="lazy"><b hidden>BR</b></span>
+            <span class="customer-logo"><img src="assets/customers/sts.webp" alt="STS" width="150" height="62" loading="lazy"><b hidden>STS</b></span>
+            <span class="customer-logo"><img src="assets/customers/honeywell.webp" alt="Honeywell" width="150" height="62" loading="lazy"><b hidden>Honeywell</b></span>
+            <span class="customer-logo"><img src="assets/customers/hal.webp" alt="HAL" width="150" height="62" loading="lazy"><b hidden>HAL</b></span>
+            <span class="customer-logo"><img src="assets/customers/bae.webp" alt="BAE Systems" width="150" height="62" loading="lazy"><b hidden>BAE Systems</b></span>
+            <span class="customer-logo"><img src="assets/customers/suv.webp" alt="SUV" width="150" height="62" loading="lazy"><b hidden>SUV</b></span>
+            <span class="customer-logo"><img src="assets/customers/ola.webp" alt="Ola" width="150" height="62" loading="lazy"><b hidden>Ola</b></span>
+            <span class="customer-logo"><img src="assets/customers/vf.webp" alt="VinFast" width="150" height="62" loading="lazy"><b hidden>VinFast</b></span>
+            <span class="customer-logo"><img src="assets/customers/indpro.webp" alt="Indpro" width="150" height="62" loading="lazy"><b hidden>Indpro</b></span>
+            <span class="customer-logo"><img src="assets/customers/luminous.webp" alt="Luminous" width="150" height="62" loading="lazy"><b hidden>Luminous</b></span>
+            <span class="customer-logo"><img src="assets/customers/simple_energy.webp" alt="Simple Energy" width="150" height="62" loading="lazy"><b hidden>Simple Energy</b></span>
+            <span class="customer-logo"><img src="assets/customers/kripya.webp" alt="Kripya" width="150" height="62" loading="lazy"><b hidden>Kripya</b></span>
+            <span class="customer-logo"><img src="assets/customers/exide.webp" alt="Exide" width="150" height="62" loading="lazy"><b hidden>Exide</b></span>
+            <span class="customer-logo"><img src="assets/customers/bryka.webp" alt="Bryka" width="150" height="62" loading="lazy"><b hidden>Bryka</b></span>
             <span class="customer-logo is-text"><b>LMW</b></span>
             <span class="customer-logo is-text"><b>Bull Machines</b></span>
             <span class="customer-logo is-text"><b>SMT</b></span>
           </div>
           <div class="customer-track" aria-hidden="true">
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"MT1.webp" alt="" loading="lazy"><b hidden>Mahindra</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ada.webp" alt="" loading="lazy"><b hidden>ADA</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"swaraj.webp" alt="" loading="lazy"><b hidden>Swaraj</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"agnikul.webp" alt="" loading="lazy"><b hidden>Agnikul</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"escorts.webp" alt="" loading="lazy"><b hidden>Escorts</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sonalika.webp" alt="" loading="lazy"><b hidden>Sonalika</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"lennox.webp" alt="" loading="lazy"><b hidden>Lennox</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"br.webp" alt="" loading="lazy"><b hidden>BR</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sts.webp" alt="" loading="lazy"><b hidden>STS</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"honeywell.webp" alt="" loading="lazy"><b hidden>Honeywell</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"hal.webp" alt="" loading="lazy"><b hidden>HAL</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bae.webp" alt="" loading="lazy"><b hidden>BAE Systems</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"suv.webp" alt="" loading="lazy"><b hidden>SUV</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ola.webp" alt="" loading="lazy"><b hidden>Ola</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"vf.webp" alt="" loading="lazy"><b hidden>VinFast</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"indpro.webp" alt="" loading="lazy"><b hidden>Indpro</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"luminous.webp" alt="" loading="lazy"><b hidden>Luminous</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"simple_energy.webp" alt="" loading="lazy"><b hidden>Simple Energy</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"kripya.webp" alt="" loading="lazy"><b hidden>Kripya</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"exide.webp" alt="" loading="lazy"><b hidden>Exide</b></span>
-            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bryka.webp" alt="" loading="lazy"><b hidden>Bryka</b></span>
+            <span class="customer-logo"><img src="assets/customers/MT1.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Mahindra</b></span>
+            <span class="customer-logo"><img src="assets/customers/ada.webp" alt="" width="150" height="62" loading="lazy"><b hidden>ADA</b></span>
+            <span class="customer-logo"><img src="assets/customers/swaraj.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Swaraj</b></span>
+            <span class="customer-logo"><img src="assets/customers/agnikul.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Agnikul</b></span>
+            <span class="customer-logo"><img src="assets/customers/escorts.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Escorts</b></span>
+            <span class="customer-logo"><img src="assets/customers/sonalika.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Sonalika</b></span>
+            <span class="customer-logo"><img src="assets/customers/lennox.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Lennox</b></span>
+            <span class="customer-logo"><img src="assets/customers/br.webp" alt="" width="150" height="62" loading="lazy"><b hidden>BR</b></span>
+            <span class="customer-logo"><img src="assets/customers/sts.webp" alt="" width="150" height="62" loading="lazy"><b hidden>STS</b></span>
+            <span class="customer-logo"><img src="assets/customers/honeywell.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Honeywell</b></span>
+            <span class="customer-logo"><img src="assets/customers/hal.webp" alt="" width="150" height="62" loading="lazy"><b hidden>HAL</b></span>
+            <span class="customer-logo"><img src="assets/customers/bae.webp" alt="" width="150" height="62" loading="lazy"><b hidden>BAE Systems</b></span>
+            <span class="customer-logo"><img src="assets/customers/suv.webp" alt="" width="150" height="62" loading="lazy"><b hidden>SUV</b></span>
+            <span class="customer-logo"><img src="assets/customers/ola.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Ola</b></span>
+            <span class="customer-logo"><img src="assets/customers/vf.webp" alt="" width="150" height="62" loading="lazy"><b hidden>VinFast</b></span>
+            <span class="customer-logo"><img src="assets/customers/indpro.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Indpro</b></span>
+            <span class="customer-logo"><img src="assets/customers/luminous.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Luminous</b></span>
+            <span class="customer-logo"><img src="assets/customers/simple_energy.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Simple Energy</b></span>
+            <span class="customer-logo"><img src="assets/customers/kripya.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Kripya</b></span>
+            <span class="customer-logo"><img src="assets/customers/exide.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Exide</b></span>
+            <span class="customer-logo"><img src="assets/customers/bryka.webp" alt="" width="150" height="62" loading="lazy"><b hidden>Bryka</b></span>
             <span class="customer-logo is-text"><b>LMW</b></span>
             <span class="customer-logo is-text"><b>Bull Machines</b></span>
             <span class="customer-logo is-text"><b>SMT</b></span>
@@ -523,12 +478,7 @@
         <div data-reveal>
           <p class="eyebrow" data-jp="お問い合わせ">Contact Us</p>
           <h2>We're here to help and answer any questions you might have.</h2>
-          <p class="muted">We look forward to hearing from you!</p>
-          <ul class="contact-points">
-            <li><span>Phone</span> <a href="tel:+81335258197">03-3525-8197</a></li>
-            <li><span>Email</span> <a href="mailto:info@thinkinnovnexgen.com">info@thinkinnovnexgen.com</a></li>
-            <li><span data-jp="本社">Head Quarters</span> <span data-jp="東京都中央区晴海2-1-40 晴海プライムスクエア15階">15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan</span></li>
-          </ul>
+          <p class="muted" data-jp="お問い合わせをお待ちしています。">We look forward to hearing from you!</p>
         </div>
         <form class="contact-form" novalidate data-reveal>
           <div class="form-status span-all" role="status" tabindex="-1" hidden></div>
@@ -549,8 +499,8 @@
         <p class="footer-blurb">We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions.</p>
         <!-- TODO(confirm): company social URLs are not in this repo. Icons stay hidden until LinkedIn or other official pages are confirmed. -->
       </div>
-      <div><p class="footer-heading">Quick Links</p><ul><li><a href="page.html?page=plm">PLM For Everyone</a></li><li><a href="page.html?page=services">Services</a></li><li><a href="page.html?page=digital-transformation">Digital Transformation</a></li><li><a href="index.html#solutions">Explore Our Solutions</a></li><li><a href="page.html?page=products">Products</a></li><li><a href="page.html?page=industries">Industries</a></li></ul></div>
-      <div><p class="footer-heading">Company</p><ul><li><a href="page.html?page=about">About Us</a></li><li><a href="page.html?page=about#principles">Vision &amp; Mission</a></li><li><a href="page.html?page=about#leadership">Leadership</a></li><li><a href="page.html?page=behind-the-brand">Behind the Brand</a></li><li><a href="page.html?page=careers">Careers</a></li><li><a href="page.html?page=events">Upcoming Events</a></li><li><a href="page.html?page=about#gallery">Gallery</a></li></ul></div>
+      <div><p class="footer-heading">Quick Links</p><ul><li><a href="page.html?page=plm">PLM For Everyone</a></li><li><a href="page.html?page=services">Services</a></li><li><a href="page.html?page=digital-transformation">Digital Transformation</a></li><li><a href="page.html?page=products">Products</a></li><li><a href="page.html?page=industries">Industries</a></li></ul></div>
+      <div><p class="footer-heading">Company</p><ul><li><a href="page.html?page=about">About Us</a></li><li><a href="page.html?page=about#principles">Vision &amp; Mission</a></li><li><a href="page.html?page=about#leadership">Leadership</a></li><li><a href="page.html?page=careers">Careers</a></li><li><a href="page.html?page=events">Upcoming Events</a></li><li><a href="page.html?page=about#gallery">Gallery</a></li></ul></div>
       <div class="footer-locate">
         <p class="footer-heading">Head Office</p>
         <p class="office-kicker">HEAD QUARTERS:</p>
