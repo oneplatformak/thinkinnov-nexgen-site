@@ -144,6 +144,9 @@ Object.assign(jpText, {
   "Share Job via Email": "メールで共有",
   "Apply": "応募"
   ,
+  "Siemens Software Partner Sell Authorized badge": "Siemensソフトウェアパートナー（Sell）認定バッジ",
+  "Siemens wordmark": "Siemensロゴ",
+  "Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software": "製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーバッジ",
   "Siemens Solution Partner": "Siemensソリューションパートナー",
   "Siemens Expert Partner": "Siemensエキスパートパートナー",
   "ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner.": "ThinkInnov-NexGen（TNJ）は、認定されたSiemensライセンスパートナーです。",
