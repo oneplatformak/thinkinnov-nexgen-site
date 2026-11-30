@@ -67,6 +67,8 @@ const jpText = {
   "Managing Director": "マネージングディレクター",
   "Executive Director": "エグゼクティブディレクター",
   "Head Office": "本社",
+  "Other Offices": "その他の拠点",
+  "India: Chennai, Bangalore, Coimbatore": "インド：チェンナイ、バンガロール、コインバトール",
   "Branch Office": "支社",
   "View Map": "地図を見る",
   "Design Data Management": "設計データ管理",
