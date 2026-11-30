@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <link rel="preload" as="image" href="assets/seimens_partner.webp" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero/slide1-engineering-innovation-1672.avif" type="image/avif" imagesrcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" imagesizes="100vw" fetchpriority="high">
   <title>ThinkInnov-NexGen | ThinkInnov Solution NEXGEN Technology KK</title>
   <meta name="description" content="Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture for PLM and digital engineering.">
   <link rel="canonical" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=en">
@@ -181,51 +181,71 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <section class="hero hero-slider" id="home">
-      <div class="hero-slide hero-slide-siemens is-active">
+    <section class="hero hero-slider" id="home" aria-roledescription="carousel" aria-label="Homepage highlights">
+      <p class="visually-hidden" id="hero-live" aria-live="polite"></p>
+      <div class="hero-slide is-active" data-slide="1" aria-roledescription="slide">
+        <picture class="hero-media">
+          <source type="image/avif" srcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" srcset="assets/hero/slide1-engineering-innovation-960.webp 960w, assets/hero/slide1-engineering-innovation-1672.webp 1672w" sizes="100vw">
+          <img src="assets/hero/slide1-engineering-innovation-1672.jpg" srcset="assets/hero/slide1-engineering-innovation-960.jpg 960w, assets/hero/slide1-engineering-innovation-1672.jpg 1672w" sizes="100vw" alt="Engineers reviewing a turbine design in a Tokyo studio, with Tokyo Tower beyond the windows" width="1672" height="941" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
-          <div>
-            <p class="eyebrow" data-reveal data-jp="Siemensエキスパートパートナー">Siemens Expert Partner</p>
-            <picture>
-              <source srcset="assets/siemens-expert-partner-plm.webp" type="image/webp">
-              <img class="partner-badge" src="assets/siemens-expert-partner-plm.jpg" alt="Siemens Expert Partner, Product Lifecycle Management" width="168" height="168" data-reveal>
-            </picture>
-            <!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. Expert Partner PLM is the primary badge. -->
-            <p class="partner-note" data-reveal data-jp="ThinkInnov-NexGen（TNJ）は、<wbr>認定されたSiemensライセンスパートナーです。">ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner.</p>
-            <h1 data-reveal data-jp="イノベーションと<wbr>デジタルトランスフォーメーションの<wbr>パートナーです。">Your partners for<br> innovation and<br> digital transformation.</h1>
-            <p class="hero-copy" data-reveal data-jp="特定の業界、革新的なデジタル技術、システムの専門家として、<wbr>Siemensの製品とシステムでお客様のご要件に確実にお応えします。">As experts in specific industries, innovative digital technologies and systems,<br> we reliably meet your requirements using Siemens product and system portfolios.</p>
-            <div class="hero-actions" data-reveal><a class="btn magnetic" href="#solutions">Know More</a></div>
+          <div class="hero-copy-block">
+            <h1 data-jp="イノベーションと<wbr>デジタルトランスフォーメーションの<wbr>パートナーです。">Your Partners for Innovation and Digital Transformation.</h1>
+            <p class="hero-copy" data-jp="高度なデジタルエンジニアリング、製品ライフサイクル管理、そして知的なテクノロジーソリューションで、企業の事業を支えます。">Empowering businesses through advanced digital engineering, product lifecycle management and intelligent technology solutions.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#solutions" data-jp="ソリューションを見る">Explore Our Solutions</a>
+              <a class="btn secondary" href="#contact" data-jp="お問い合わせ">Contact Us</a>
+            </div>
           </div>
         </div>
       </div>
-      <div class="hero-slide hero-slide-plm">
+      <div class="hero-slide" data-slide="2" aria-roledescription="slide">
+        <picture class="hero-media">
+          <source type="image/avif" srcset="assets/hero/slide2-digital-engineering-960.avif 960w, assets/hero/slide2-digital-engineering-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" srcset="assets/hero/slide2-digital-engineering-960.webp 960w, assets/hero/slide2-digital-engineering-1672.webp 1672w" sizes="100vw">
+          <img src="assets/hero/slide2-digital-engineering-1672.jpg" srcset="assets/hero/slide2-digital-engineering-960.jpg 960w, assets/hero/slide2-digital-engineering-1672.jpg 1672w" sizes="100vw" alt="Engineers inspecting an electric vehicle battery pack in front of simulation screens" width="1672" height="941" decoding="async">
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
-          <div>
-            <p class="eyebrow" data-jp="未来は共創でつくられる">The future is co-created</p>
-            <h1 data-jp="お客様のイノベーションを、より多く、より速く。">Enable customers to<br> innovate more and<br> faster.</h1>
-            <p class="hero-copy" data-jp="製品ライフサイクル管理は、構想、設計、シミュレーション、製造、サービス、フィードバックまでを一つの流れでつなぎます。">Product lifecycle management runs across concept, design, simulation,<br> manufacturing, service and feedback, not a single stage.</p>
-            <div class="hero-actions"><a class="btn magnetic" href="#plm-lifecycle">Know More</a><a class="btn secondary magnetic" href="page.html?page=plm">PLM For Everyone</a></div>
+          <div class="hero-copy-block">
+            <h1 data-jp="お客様が、<wbr>より多く、より速く<wbr>イノベーションを進められるようにします。">Enable Customers to Innovate More and Faster.</h1>
+            <p class="hero-copy" data-jp="製品設計、エンジニアリング、シミュレーション、製造を、知的な製品ライフサイクルのソリューションでつなぎます。">Connect product design, engineering, simulation and manufacturing through intelligent product lifecycle solutions.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#solutions" data-jp="ソリューションを見る">Explore Our Solutions</a>
+              <a class="btn secondary" href="#contact" data-jp="お問い合わせ">Contact Us</a>
+            </div>
           </div>
         </div>
       </div>
-      <div class="hero-slide hero-slide-mendix">
+      <div class="hero-slide" data-slide="3" aria-roledescription="slide">
+        <picture class="hero-media">
+          <source type="image/avif" srcset="assets/hero/slide3-smart-manufacturing-960.avif 960w, assets/hero/slide3-smart-manufacturing-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" srcset="assets/hero/slide3-smart-manufacturing-960.webp 960w, assets/hero/slide3-smart-manufacturing-1672.webp 1672w" sizes="100vw">
+          <img src="assets/hero/slide3-smart-manufacturing-1672.jpg" srcset="assets/hero/slide3-smart-manufacturing-960.jpg 960w, assets/hero/slide3-smart-manufacturing-1672.jpg 1672w" sizes="100vw" alt="Robotic arms welding a car body on an automotive assembly line" width="1672" height="941" decoding="async">
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
-          <div>
-            <p class="eyebrow" data-jp="ローコード・ノーコード基盤">Low-code and no-code platform</p>
-            <h1 data-jp="Mendixが、<wbr>拡張性のある<wbr>業務アプリケーションを<wbr>加速します。">Mendix accelerates<br> scalable business<br> applications.</h1>
-            <p class="hero-copy" data-jp="変化の速いデジタル環境で、協業と俊敏性を高めながら、アプリケーションを迅速に構築、統合、展開します。">Build, integrate and deploy applications rapidly while improving collaboration<br> and agility in a dynamic digital landscape.</p>
-            <div class="hero-actions"><a class="btn magnetic" href="#products">Know More</a><a class="btn secondary magnetic" href="page.html?page=products">Products</a></div>
+          <div class="hero-copy-block">
+            <h1 data-jp="エンジニアリングを、<wbr>優れた製造へと変えます。">Transforming Engineering into Manufacturing Excellence.</h1>
+            <p class="hero-copy" data-jp="つながるエンジニアリング、自動化、デジタルトランスフォーメーションにより、製造の近代化を支えます。">Helping businesses modernize manufacturing through connected engineering, automation and digital transformation.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#solutions" data-jp="ソリューションを見る">Explore Our Solutions</a>
+              <a class="btn secondary" href="#contact" data-jp="お問い合わせ">Contact Us</a>
+            </div>
           </div>
         </div>
       </div>
       <div class="hero-controls">
+        <button class="hero-nav hero-prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14.5 6.5 9 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="hero-dots" aria-label="Hero slides"><button class="is-active" type="button" aria-label="Show slide 1"></button><button type="button" aria-label="Show slide 2"></button><button type="button" aria-label="Show slide 3"></button></div>
+        <button class="hero-nav hero-next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9.5 6.5 15 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <button class="hero-pause" type="button" aria-pressed="false" aria-label="Pause slides">
           <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg>
           <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg>
         </button>
       </div>
-      <div class="scroll-indicator" aria-hidden="true"></div>
     </section>
 
     <section class="section" id="about">

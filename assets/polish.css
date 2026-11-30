@@ -78,17 +78,10 @@ button,
   background: linear-gradient(135deg, #d44816, #ef5a24);
 }
 
-.hero-slide-siemens {
-  background-image: url("seimens_partner.png");
-  background-image: image-set(url("seimens_partner.webp") type("image/webp"), url("seimens_partner.png") type("image/png"));
-}
-.hero-slide-plm {
-  background-image: url("PLM_bg.png");
-  background-image: image-set(url("PLM_bg.webp") type("image/webp"), url("PLM_bg.png") type("image/png"));
-}
+.hero-slide-siemens,
+.hero-slide-plm,
 .hero-slide-mendix {
-  background-image: url("mendix-image.png");
-  background-image: image-set(url("mendix-image.webp") type("image/webp"), url("mendix-image.png") type("image/png"));
+  background-image: none;
 }
 
 .partner-badge { width: 168px; }
