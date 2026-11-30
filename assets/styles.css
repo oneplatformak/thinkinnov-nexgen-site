@@ -3282,11 +3282,14 @@ html[lang="ja"] .field.family-name { order: -1; }
   box-shadow: 0 14px 36px rgba(7, 16, 23, .06);
 }
 .vision-card h3 {
-  margin: 0 0 10px;
-  color: #9a3412;
-  font-size: 13px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  margin: 0 0 12px;
+  color: #0b2545;
+  font-family: var(--heading-font);
+  font-size: clamp(28px, 2.4vw, 32px);
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.15;
+  text-transform: none;
 }
 .vision-card p { margin: 0; color: #071017; font-size: 18px; font-weight: 680; line-height: 1.5; }
 .catalogue-follow {
@@ -5116,11 +5119,20 @@ html[lang="ja"] .siemens-kicker {
   background-image:
     linear-gradient(90deg, rgba(4, 12, 28, .84) 0%, rgba(4, 12, 28, .58) 46%, rgba(4, 12, 28, .3) 100%),
     image-set(
-      url("hero/slide2-engineering-1672.webp") type("image/webp"),
-      url("hero/slide2-engineering-1672.jpg") type("image/jpeg")
+      url("plm-for-everyone-banner.webp") type("image/webp"),
+      url("plm-for-everyone-banner.jpg") type("image/jpeg")
     );
-  background-position: center 42%;
+  background-position: right center;
   background-size: cover;
+}
+.page-hero-tagline {
+  margin: 0 0 12px;
+  max-width: 40rem;
+  color: #fff;
+  font-family: var(--heading-font);
+  font-size: clamp(18px, 2vw, 26px);
+  font-weight: 760;
+  line-height: 1.35;
 }
 .page-hero.is-plm-banner h1,
 .page-hero.is-plm-banner .page-hero-sub { color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .4); }
@@ -5646,11 +5658,12 @@ html[lang="ja"] #about {
 #about .about-copy h2 .mark { color: #ef5a24; }
 #about .about-lead {
   margin: 18px 0 0;
-  max-width: 40em;
+  max-width: 42em;
   color: #3d4c5c;
-  font-size: 18px;
-  line-height: 1.6;
+  font-size: clamp(19px, 1.35vw, 22px);
+  line-height: 1.65;
 }
+#about .about-lead + .about-lead { margin-top: 14px; }
 #about .about-parents {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -6143,7 +6156,7 @@ body.is-about-page #principles .premium-card.statement p {
     min-height: 340px;
     height: auto;
     padding: 36px 0 22px;
-    background-position: 78% 22%;
+    background-position: right center;
     background-size: cover;
   }
   .page-hero.is-icx-photo {
@@ -6169,4 +6182,27 @@ body.is-about-page #principles .premium-card.statement p {
   .premium-card,
   .section,
   .page-section { min-width: 0; }
+}
+
+html[lang="ja"] .site-footer .footer-grid {
+  gap: 32px 28px;
+}
+html[lang="ja"] .site-footer .footer-grid > div {
+  min-width: 0;
+}
+html[lang="ja"] .site-footer .footer-blurb {
+  max-width: 100%;
+  white-space: normal;
+  word-break: normal;
+  line-break: auto;
+  overflow-wrap: anywhere;
+}
+.vision-card h3,
+html[lang="ja"] .vision-card h3 {
+  letter-spacing: 0;
+  word-spacing: normal;
+  text-transform: none;
+  font-size: clamp(28px, 2.4vw, 32px);
+  font-weight: 800;
+  line-height: 1.15;
 }

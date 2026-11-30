@@ -2,7 +2,7 @@ const pageContentEn = {
   about: {
     title: "About Us",
     kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The joint venture is new. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
+    intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
         "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
@@ -31,6 +31,7 @@ const pageContentEn = {
   plm: {
     title: "PLM For Everyone",
     kicker: "",
+    tagline: "Smart PLM Tools for Small Startups to Global Enterprises!",
     heroSubtitle: "We believe that Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises.",
     intro: "Traditionally, PLM has been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
     sections: [
@@ -541,6 +542,12 @@ function renderPage() {
       picture.append(source, image);
       hero.prepend(picture);
     }
+    if (page.tagline) {
+      const tagline = document.createElement("p");
+      tagline.className = "page-hero-tagline";
+      tagline.textContent = page.tagline;
+      hero.querySelector("h1").before(tagline);
+    }
     if (page.heroSubtitle) {
       const subtitle = document.createElement("p");
       subtitle.className = "page-hero-sub";
@@ -548,7 +555,8 @@ function renderPage() {
       hero.querySelector(".container").appendChild(subtitle);
     } else if (page.intro && !page.bannerImage && !page.bannerLine) {
       const intro = document.createElement("p");
-      intro.textContent = page.intro;
+      if (String(page.intro).includes("<")) intro.innerHTML = page.intro;
+      else intro.textContent = page.intro;
       hero.querySelector(".container").appendChild(intro);
     }
     if (page.bannerBenefits && !page.bannerImage) {
