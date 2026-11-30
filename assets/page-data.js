@@ -145,7 +145,7 @@ const pageContentEn = {
         ["Simcenter", "Simulation and test software for predicting product performance.", "https://www.siemens.com/en-us/products/simcenter/mechanical-simulation/simcenter-3d/"],
         ["TC-SAP Integration", "Teamcenter to SAP integration, so engineering and enterprise processes can share product information.", "https://www.siemens.com/en-us/products/active-integration/teamcenter-gateway-plm-system-integration-sap/"],
         ["TC-ERP Integration", "Teamcenter to enterprise resource planning integration (TC-ERP Integration).", "https://www.siemens.com/en-us/products/active-integration/teamcenter-gateway-enterprise-applications/"],
-        ["SAP", "SAP capability contributed through the joint venture, alongside PLM and enterprise integration.", "page.html?page=solutions#sap"],
+        ["SAP", "SAP capability contributed through the joint venture, alongside PLM and enterprise integration.", "solutions.html#sap"],
         ["Cyber Security", "Industrial cybersecurity for connected products and operations.", "https://www.siemens.com/en-us/company/digital-transformation/cybersecurity/industrial-cybersecurity/"],
         ["Data Science & AI", "Industrial data and analytics used to improve product and operations decisions.", "https://www.siemens.com/en-us/products/insights-hub/"]
       ] }
@@ -254,21 +254,21 @@ const pageContentEn = {
     sections: [
       { id: "pages", title: "Pages", links: [
         ["Home", "index.html"],
-        ["About Us", "page.html?page=about"],
-        ["PLM For Everyone", "page.html?page=plm"],
-        ["Intelligence Center X", "page.html?page=icx"],
-        ["Services", "page.html?page=services"],
-        ["Digital Transformation", "page.html?page=digital-transformation"],
-        ["Products", "page.html?page=products"],
-        ["Solutions", "page.html?page=solutions"],
-        ["Industries", "page.html?page=industries"],
-        ["Careers", "page.html?page=careers"],
-        ["Upcoming Events", "page.html?page=events"],
+        ["About Us", "about.html"],
+        ["PLM For Everyone", "plm.html"],
+        ["Intelligence Center X", "icx.html"],
+        ["Services", "services.html"],
+        ["Digital Transformation", "digital-transformation.html"],
+        ["Products", "products.html"],
+        ["Solutions", "solutions.html"],
+        ["Industries", "industries.html"],
+        ["Careers", "careers.html"],
+        ["Upcoming Events", "events.html"],
         ["Contact", "index.html#contact"],
-        ["Privacy notice", "page.html?page=privacy"],
-        ["Accessibility", "page.html?page=accessibility"],
+        ["Privacy notice", "privacy.html"],
+        ["Accessibility", "accessibility.html"],
         ["Search", "search.html"],
-        ["Sitemap", "page.html?page=sitemap"],
+        ["Sitemap", "sitemap.html"],
         ["Job application", "application.html"],
         ["Job details", "jobdetails.html"]
       ] }
@@ -278,8 +278,10 @@ const pageContentEn = {
 
 function getPageKey() {
   const requested = new URLSearchParams(window.location.search).get("page");
-  if (!requested) return "about";
-  return Object.prototype.hasOwnProperty.call(pageContent, requested) ? requested : "missing";
+  if (requested) return Object.prototype.hasOwnProperty.call(pageContentEn, requested) ? requested : "missing";
+  const preset = document.body && document.body.dataset.pageKey;
+  if (preset && Object.prototype.hasOwnProperty.call(pageContentEn, preset)) return preset;
+  return "about";
 }
 
 const productMarks = {
@@ -385,7 +387,7 @@ function renderProductCards(cards) {
   return `<div class="product-grid page-product-grid">${cards.map(([title, body], index) => {
     const englishTitle = englishTitles[index] || title;
     const [markClass, markText] = productMarks[englishTitle] || productMarks[title] || ["nx", title.slice(0, 2)];
-    const href = productLinks[englishTitle] || productLinks[title] || "page.html?page=products";
+    const href = productLinks[englishTitle] || productLinks[title] || "products.html";
     const external = href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
     const subtitle = japanese ? body : (productSubtitles[englishTitle] || productSubtitles[title] || body);
     return `<a class="product-card" id="${anchorId(englishTitle)}" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${subtitle}</span></h3></a>`;
@@ -451,7 +453,7 @@ function renderLeaders(leaders) {
 }
 
 function renderDreamTeam([image, title, body, highlight, cta]) {
-  return `<div class="dream-team" data-reveal><figure><img src="${image}" alt="ThinkInnov-NexGen team culture" loading="lazy"></figure><div><p class="eyebrow">Careers</p><h3>${title}</h3><p>${body}</p><strong>${highlight}</strong><a class="btn dream-link magnetic" href="page.html?page=careers">${cta || "Keen to know more"}</a></div></div>`;
+  return `<div class="dream-team" data-reveal><figure><img src="${image}" alt="ThinkInnov-NexGen team culture" loading="lazy"></figure><div><p class="eyebrow">Careers</p><h3>${title}</h3><p>${body}</p><strong>${highlight}</strong><a class="btn dream-link magnetic" href="careers.html">${cta || "Keen to know more"}</a></div></div>`;
 }
 
 function renderPartnership([title, intro, label, items]) {
@@ -504,8 +506,8 @@ function renderPage() {
   document.body.dataset.titleJa = `${japanese.title} | ThinkInnov-NexGen`;
   document.body.dataset.descriptionEn = english.description || english.intro;
   document.body.dataset.descriptionJa = japanese.description || japanese.intro;
-  document.body.dataset.path = "/page.html";
-  document.body.dataset.query = JSON.stringify({ page: key });
+  document.body.dataset.path = `/${key}.html`;
+  document.body.dataset.query = "{}";
   document.body.classList.toggle("is-about-page", key === "about");
   document.querySelectorAll("[data-page-link].is-active").forEach((link) => link.classList.remove("is-active"));
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));

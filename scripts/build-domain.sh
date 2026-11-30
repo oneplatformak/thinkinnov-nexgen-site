@@ -67,10 +67,17 @@ def root_url(url):
 def root_attr(match):
     return f"{match.group(1)}={match.group(2)}{root_url(match.group(3))}{match.group(2)}"
 
-html = __import__("re").sub(r"\b(href|src|poster)=([\'\"])([^\'\"]+)\2", root_attr, html)
+import re
+html = re.sub(r"\b(href|src|poster)=([\'\"])([^\'\"]+)\2", root_attr, html)
+html = re.sub(r"\n?\s*<link rel=\"canonical\"[^>]*>", "", html)
+if 'name="robots"' not in html:
+    html = html.replace("<head>", "<head>\n  <meta name=\"robots\" content=\"noindex\">", 1)
 not_found.write_text(html, encoding="utf-8", newline="\n")
+(not_found.parent / "404.shtml").write_text(html, encoding="utf-8", newline="\n")
 if 'src="assets/' in html or 'href="assets/' in html or 'href="page.html' in html or 'href="index.html' in html:
     raise SystemExit("404.html still has relative site paths")
+if 'rel="canonical"' in html or 'name="robots"' not in html:
+    raise SystemExit("404 page is missing noindex or still has a canonical link")
 
 leftover = []
 for path in root.rglob("*"):

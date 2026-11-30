@@ -707,11 +707,11 @@ function buildSearchIndex() {
     ["Your partner for PLM and digital engineering in Japan.", "日本におけるPLMとデジタルエンジニアリングのパートナーです。", "index.html#about", ""],
     ["The future is co-created", "未来は共創でつくられる", "index.html#purpose", "Vision Mission"],
     ["Product Lifecycle Management", "製品ライフサイクル管理", "index.html#plm-lifecycle", "Idea Concept Design Simulation Manufacturing Service Continuous improvement"],
-    ["PLM For Everyone", "誰でも使えるPLM", "page.html?page=plm", "startups enterprises premises cloud"],
+    ["PLM For Everyone", "誰でも使えるPLM", "plm.html", "startups enterprises premises cloud"],
     ["Why ThinkInnov-NexGen for PLM", "PLMにThinkInnov-NexGenを選ぶ理由", "index.html#why-plm", "Implementation Expertise Business Benefits Better Collaboration"],
     ["Services", "サービス", "index.html#services", "Pre-Implementation Implementation Post-Implementation"],
     ["Our Catalogue of Products", "製品カタログ", "index.html#products", "Designcenter NX Solid Edge Simcenter Capital Teamcenter Tecnomatix Mendix"],
-    ["Explore our solutions", "ソリューションを見る", "page.html?page=solutions", ""],
+    ["Explore our solutions", "ソリューションを見る", "solutions.html", ""],
     ["Our Key Customers", "主要顧客", "index.html#industries", ""],
     ["What Our Clients Say", "お客様の声", "index.html#testimonials", ""],
     ["Contact Us", "お問い合わせ", "index.html#contact", "Head Quarters Harumi"]
@@ -720,7 +720,7 @@ function buildSearchIndex() {
     const page = en[key];
     const jpPage = jp[key] || {};
     if (key === "behind-the-brand") return;
-    const href = `page.html?page=${key}`;
+    const href = `${key}.html`;
     add(page.title, jpPage.title, href, "Page", "ページ", page.intro);
     (page.sections || []).forEach((section, index) => {
       const jpSection = (jpPage.sections || [])[index] || {};
@@ -730,7 +730,7 @@ function buildSearchIndex() {
       (section.cards || []).forEach((card, cardIndex) => {
         const jpCard = (jpSection.cards || [])[cardIndex] || [];
         let cardHref = `${href}${hash}`;
-        if (key === "products") cardHref = `page.html?page=products#${searchSlug(card[0])}`;
+        if (key === "products") cardHref = `products.html#${searchSlug(card[0])}`;
         else if (typeof card[2] === "string" && card[2]) cardHref = card[2];
         add(card[0], jpCard[0], cardHref, page.title, jpPage.title || page.title, card[1]);
       });
