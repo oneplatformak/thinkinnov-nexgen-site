@@ -96,7 +96,7 @@ window.localizePage = function localizePage(jp) {
   jp.services.kicker = "コンサルティングから定着まで";
   jp.services.intro = "スタートアップから大企業まで、適切なソフトウェアの選定、導入、定着を支援します。";
   jp.services.sections[0].title = "サービス";
-  jp.services.sections[0].text = "導入前、導入、導入後の流れで整理しています。継続支援は Sustenance Support です。";
+  jp.services.sections[0].text = "";
   jp.services.sections[0].services = [
     ["導入前", [["コンサルティング", ["戦略ビジネスコンサルティング", "業務プロセスの再設計", "ソリューション評価コンサルティング"]], ["営業", ["ソリューションマッピング", "サービスポジショニング", "概念実証"]], ["先進サービス", ["クラウド移行とアップグレード", "教育によるユーザー定着"]]]],
     ["導入", [["開発", ["ソリューションアーキテクチャ", "技術アーキテクチャ", "プロジェクト管理", "カスタマイズ", "コンフィグレーション"]], ["性能最適化", ["性能チューニング"]], ["インフラ管理", ["展開アーキテクチャ", "システムセットアップ"]]]],
@@ -124,8 +124,8 @@ window.localizePage = function localizePage(jp) {
 
   jp.products.description = "東京のThinkInnov-NexGenが扱うSiemens Designcenter NX、Solid Edge、Simcenter、Capital、Teamcenter、Tecnomatix、Mendixです。";
   jp.products.title = "製品";
-  jp.products.kicker = "Siemensポートフォリオ";
-  jp.products.intro = "設計、シミュレーション、ライフサイクル管理、製造、ローコードのためのSiemens製品です。名称は現在のSiemens Designcenterの呼び方に合わせています。";
+  jp.products.kicker = "";
+  jp.products.intro = "設計、シミュレーション、ライフサイクル管理、製造、ローコードのためのSiemens製品です。";
   jp.products.sections[0].title = "製品カタログ";
   jp.products.sections[0].cards = [
     ["Designcenter NX", "設計ソリューション"],
