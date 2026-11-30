@@ -22,6 +22,13 @@ const jpText = {
   "Show slide 4": "スライド4を表示",
   "Intelligence Center X": "Intelligence Center X",
   "Explore Intelligence Center X": "Intelligence Center Xを見る",
+  "Why Intelligence Center X matters": "Intelligence Center Xが重要な理由",
+  "AI only creates value when people, data, apps, and governance work together": "AIが価値を生むのは、人、データ、アプリ、ガバナンスが一体となって機能するときです",
+  "Explore more": "詳しく見る",
+  "Connect with us": "お問い合わせ",
+  "Visit Siemens Intelligence Center X": "Siemens Intelligence Center Xを見る",
+  "View infographic": "インフォグラフィックを見る",
+  "Smart PLM Tools for Small Startups to Global Enterprises!": "小規模スタートアップからグローバル企業まで、スマートなPLMツールを",
   "Why Intelligence Center X Matters?": "Intelligence Center Xが重要な理由",
   "Turn Data into Decisions. Drive Innovation. Create Impact.": "データを判断に変える。イノベーションを進める。成果を生む。",
   "Smarter Decisions": "より賢い判断",
@@ -299,8 +306,10 @@ function decorateLangLinks(lang) {
     try { url = new URL(href, location.href); } catch (error) { return; }
     if (url.origin !== location.origin) return;
     url.searchParams.set("lang", code);
-    const file = url.pathname.split("/").pop() || "index.html";
-    anchor.setAttribute("href", `${file}?${url.searchParams.toString()}${url.hash}`);
+    const base = location.pathname.replace(/[^/]*$/, "");
+    let path = url.pathname.startsWith(base) ? url.pathname.slice(base.length) : url.pathname;
+    path = path.replace(/^\/+/, "") || "index.html";
+    anchor.setAttribute("href", `${path}?${url.searchParams.toString()}${url.hash}`);
   });
 }
 

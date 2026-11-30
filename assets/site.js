@@ -339,6 +339,7 @@ function showHeroSlide(index) {
     slide.setAttribute("aria-roledescription", "slide");
     slide.setAttribute("aria-label", jp ? `${heroSlides.length}枚中${itemIndex + 1}枚` : `${itemIndex + 1} of ${heroSlides.length}`);
   });
+  heroSlider?.classList.toggle("is-light-slide", heroSlides[heroIndex]?.classList.contains("hero-icx"));
   heroDots.forEach((dot, itemIndex) => {
     const active = itemIndex === heroIndex;
     dot.classList.toggle("is-active", active);
