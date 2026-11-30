@@ -5950,3 +5950,223 @@ body.is-about-page #principles .premium-card.statement p {
   font-weight: 650;
   line-height: 1.55;
 }
+
+/* Phone banners. Desktop rules above stay as they are. */
+@media (max-width: 430px) {
+  html[lang="ja"] body {
+    word-break: normal;
+    overflow-wrap: anywhere;
+    line-break: strict;
+  }
+  .hero.hero-slider,
+  .hero-slider {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    overflow: hidden;
+  }
+  .hero-slider .hero-slide {
+    position: absolute;
+    inset: 0;
+    min-height: 0;
+  }
+  .hero-slider .hero-slide.is-active {
+    position: relative;
+  }
+  .hero-slider .hero-slide:not(.is-active) {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .hero-slider .hero-slide:not(.hero-icx).is-active {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: #07131c;
+  }
+  .hero-slider .hero-slide:not(.hero-icx) .hero-media {
+    position: relative;
+    inset: auto;
+    order: 0;
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+  .hero-slide[data-slide="1"] .hero-media img,
+  .hero-slide[data-slide="2"] .hero-media img,
+  .hero-slide[data-slide="3"] .hero-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    transform: none;
+  }
+  .hero-slider .hero-slide:not(.hero-icx) .hero-scrim { display: none; }
+  .hero-media { overflow: hidden; }
+  .hero-slider .hero-slide:not(.hero-icx) .hero-inner {
+    position: relative;
+    order: 1;
+    align-items: flex-start;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 16px 16px 72px;
+    background: #07131c;
+  }
+  .hero-copy-block,
+  .hero-split .hero-copy-block,
+  .hero-band .hero-copy-block {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .hero-slider h1,
+  .hero-slider .hero-copy,
+  .hero-kicker,
+  html[lang="ja"] .hero-slider h1,
+  html[lang="ja"] .hero-slider .hero-copy {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .hero-slider .hero-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .hero-slider .hero-actions .btn {
+    min-height: 44px;
+    height: auto;
+    max-height: none;
+  }
+  .hero-slider .hero-slide.hero-icx.is-active {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: #f4fbff;
+  }
+  .hero-slide.hero-icx .hero-slide-hit { z-index: 1; }
+  .hero-slide.hero-icx .hero-icx-stack {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 2;
+    order: 0;
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+    padding: 16px 16px 4px;
+  }
+  .hero-slide.hero-icx .hero-media {
+    position: relative;
+    inset: auto;
+    order: 1;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 8px;
+    padding-bottom: 60px;
+    background: #f4fbff;
+  }
+  .hero-slide.hero-icx .hero-media img {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center center;
+    transform: none;
+  }
+  .hero-slide.hero-icx h1,
+  html[lang="ja"] .hero-slide.hero-icx h1 {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    font-size: clamp(22px, 6.2vw, 28px);
+    line-height: 1.25;
+  }
+  .hero-slide.hero-icx .hero-copy {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .hero-slide.hero-icx .hero-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .hero-slide.hero-icx .hero-actions .btn {
+    flex: 1 1 140px;
+    width: auto;
+    max-width: 100%;
+    min-height: 44px;
+    height: auto;
+    max-height: none;
+  }
+  .hero-controls { bottom: 8px; gap: 0; }
+  .hero-nav,
+  .hero-controls .hero-pause {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .page-hero {
+    overflow: hidden;
+    padding-top: 36px;
+    padding-bottom: 32px;
+  }
+  .page-hero .container {
+    width: min(100% - 32px, 720px);
+    min-width: 0;
+  }
+  .page-hero h1,
+  .page-hero p,
+  .page-hero .page-banner-line,
+  .page-hero .page-hero-sub,
+  html[lang="ja"] .page-hero h1,
+  html[lang="ja"] .page-hero p {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .page-hero.is-plm-banner {
+    min-height: 340px;
+    height: auto;
+    padding: 36px 0 22px;
+    background-position: 78% 22%;
+    background-size: cover;
+  }
+  .page-hero.is-icx-photo {
+    padding: 0;
+  }
+  .page-hero.is-icx-photo .page-hero-photo,
+  .page-hero.is-icx-photo .page-hero-photo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center center;
+  }
+  .siemens-trust { overflow: hidden; }
+  .siemens-kicker,
+  .siemens-line {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .vision-card,
+  .premium-card,
+  .section,
+  .page-section { min-width: 0; }
+}
