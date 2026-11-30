@@ -724,15 +724,24 @@ document.getElementById("search-results")?.addEventListener("click", (event) => 
 const toTop = document.querySelector(".back-to-top");
 function placeToTop() {
   if (!toTop) return;
-  const show = window.scrollY > 480;
-  toTop.hidden = !show;
-  const bar = document.querySelector(".footer-bottom");
-  let lift = 16;
-  if (bar) {
-    const cover = window.innerHeight - bar.getBoundingClientRect().top;
-    if (cover > 0) lift = cover + 12;
+  const scrolled = window.scrollY > 480;
+  const footer = document.querySelector(".site-footer");
+  const margin = 16;
+  const height = toTop.offsetHeight || 48;
+  let bottom = margin;
+  let visible = scrolled;
+  if (footer && scrolled) {
+    const footerTop = footer.getBoundingClientRect().top;
+    const restingTop = window.innerHeight - margin - height;
+    if (footerTop < restingTop + margin) {
+      const needed = window.innerHeight - footerTop + margin;
+      const limit = window.innerHeight - height - margin;
+      if (needed > limit) visible = false;
+      else bottom = needed;
+    }
   }
-  toTop.style.bottom = `calc(${lift}px + env(safe-area-inset-bottom, 0px))`;
+  toTop.hidden = !visible;
+  if (visible) toTop.style.bottom = `calc(${Math.round(bottom)}px + env(safe-area-inset-bottom, 0px))`;
 }
 placeToTop();
 window.addEventListener("scroll", placeToTop, { passive: true });
