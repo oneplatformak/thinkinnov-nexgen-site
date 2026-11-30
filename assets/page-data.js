@@ -21,11 +21,10 @@ const pageContentEn = {
         "assets/gallery-07.jpg", "assets/TI_5.jpeg", "assets/gallery-12.jpg", "assets/gallery-13.jpg", "assets/gallery-14.jpg"
       ] },
       { id: "leadership", title: "Executive Leadership", text: "", leaders: [
-        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", ""],
-        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", ""],
-        ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-Founder", "https://www.linkedin.com/in/sabarid/"],
-        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Executive Director", ""],
-        ["", "Taku Ebuchi (江渕 拓)", "Sales Manager", "", "TE"]
+        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-founder & Chairman", ""],
+        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-founder & CEO", ""],
+        ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-founder & CEO", "https://www.linkedin.com/in/sabarid/"],
+        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Co-founder & Executive Director", ""]
       ] },
       { id: "partnership", title: "", partnership: [
         "ThinkInnov-NexGen in Japan",
@@ -43,10 +42,10 @@ const pageContentEn = {
         ["Legal name", "ThinkInnov Solution NEXGEN Technology KK"],
         ["Brand", "ThinkInnov-NexGen"],
         ["Website", `<a class="text-link inline" href="https://www.thinkinnovnexgen.co.jp/">www.thinkinnovnexgen.co.jp</a>`],
-        ["Co-Founder & CEO", "Rajeshkumar Sankarlingam<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
-        ["Co-Founder & Chairman", "Mohan Govindasamy<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
-        ["Co-Founder", "Bala Sabari Dhandapani<!-- TODO: confirm designation. The business card also prints Co-Founder & CEO. Shown as Co-Founder so it does not duplicate the CEO line. -->"],
-        ["Executive Director", "Sindhuja Jayaprakash<!-- TODO: confirm designation. No updated card was provided, so the existing site title is kept. -->"],
+        ["Co-founder & Chairman", "Mohan Govindasamy"],
+        ["Co-founder & CEO", "Rajeshkumar Sankarlingam"],
+        ["Co-founder & CEO", "Bala Sabari Dhandapani"],
+        ["Co-founder & Executive Director", "Sindhuja Jayaprakash"],
         ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan"],
         ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
         ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
@@ -59,6 +58,11 @@ const pageContentEn = {
     kicker: "Smart PLM Tools",
     intro: "Product lifecycle management is not tied to a single stage. It runs across the whole lifecycle, from concept to design, simulation, manufacturing, service and end of life, so teams can reuse knowledge at every stage. PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
     sections: [
+      { id: "delivery", title: "How PLM can be delivered", text: "PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.", cards: [
+        ["On premises", "Host, manage and support your PLM software with your IT team."],
+        ["On cloud", "Choose your cloud provider, managed by your IT team."],
+        ["On cloud, SaaS by Siemens", "Get started quickly using software as a service. Operation, maintenance and upgrades are included."]
+      ] },
       { id: "benefits", title: "Benefits of PLM", text: "PLM reduces time to market, improves quality and sustainability, increases efficiency and lowers costs by helping teams make informed decisions.", cards: [
         ["Interconnect", "Bring product and process information together so knowledge is no longer siloed across disconnected systems."],
         ["Synchronize", "Help stakeholders find, share, reuse and automate product data and processes."],
@@ -262,7 +266,6 @@ const pageContentEn = {
         ["Products", "page.html?page=products"],
         ["Solutions", "page.html?page=solutions"],
         ["Industries", "page.html?page=industries"],
-        ["Behind the Brand", "page.html?page=behind-the-brand"],
         ["Careers", "page.html?page=careers"],
         ["Upcoming Events", "page.html?page=events"],
         ["Contact", "index.html#contact"],
@@ -436,14 +439,7 @@ function renderLeaders(leaders) {
     const photo = href
       ? `<a class="leader-photo" href="${href}"${external}>${photoInner}</a>`
       : `<div class="leader-photo${image ? "" : " is-initials"}">${photoInner}</div>`;
-    const note = name.startsWith("Bala")
-      ? "<!-- TODO: confirm designation. Shown as Co-Founder. The business card also prints Co-Founder & CEO. Pending Rajesh and Mohan. -->"
-      : name.startsWith("Sindhuja")
-        ? "<!-- TODO: confirm designation. Executive Director is the existing site title. No updated card was provided. -->"
-        : name.startsWith("Taku") || name.startsWith("江渕")
-          ? "<!-- No photo was provided. Initials avatar only. No LinkedIn link. -->"
-          : "<!-- TODO: confirm designation with Rajesh and Mohan. -->";
-    return `<article class="leader-card" data-reveal>${note}${image ? linkedinNote : ""}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
+    return `<article class="leader-card" data-reveal>${image ? linkedinNote : ""}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
   }).join("")}</div>`;
 }
 
@@ -506,6 +502,7 @@ function renderPage() {
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
   const hero = document.getElementById("page-hero");
   if (hero) {
+    hero.classList.toggle("is-compact", key === "plm");
     hero.querySelector(".page-kicker").textContent = page.kicker;
     hero.querySelector("h1").textContent = page.title;
     if (page.intro) {

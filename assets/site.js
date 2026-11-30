@@ -356,7 +356,7 @@ function stopHero() {
 function startHero() {
   stopHero();
   if (prefersReduced || heroUserPaused || heroHoverPaused || heroSlides.length < 2) return;
-  heroTimer = window.setInterval(() => showHeroSlide(heroIndex + 1), 6500);
+  heroTimer = window.setInterval(() => showHeroSlide(heroIndex + 1), 3000);
 }
 heroDots.forEach((dot, index) => dot.addEventListener("click", () => showHeroSlide(index)));
 function setPauseLabel(paused) {
@@ -411,6 +411,41 @@ window.addEventListener("load", () => {
   }, 9000);
 }, { once: true });
 startHero();
+
+const badgeSlides = [...document.querySelectorAll(".badge-rotator-slide")];
+const badgeRotator = document.querySelector(".badge-rotator");
+let badgeIndex = 0;
+let badgeTimer = 0;
+let badgePaused = false;
+function showBadge(index) {
+  if (!badgeSlides.length) return;
+  badgeIndex = (index + badgeSlides.length) % badgeSlides.length;
+  badgeSlides.forEach((slide, itemIndex) => {
+    const active = itemIndex === badgeIndex;
+    slide.classList.toggle("is-active", active);
+    slide.setAttribute("aria-hidden", String(!active));
+  });
+}
+function stopBadges() {
+  if (badgeTimer) window.clearInterval(badgeTimer);
+  badgeTimer = 0;
+}
+function startBadges() {
+  stopBadges();
+  if (prefersReduced || badgePaused || badgeSlides.length < 2) return;
+  badgeTimer = window.setInterval(() => showBadge(badgeIndex + 1), 5000);
+}
+badgeRotator?.addEventListener("mouseenter", () => { badgePaused = true; stopBadges(); });
+badgeRotator?.addEventListener("mouseleave", () => { badgePaused = false; startBadges(); });
+badgeRotator?.addEventListener("focusin", () => { badgePaused = true; stopBadges(); });
+badgeRotator?.addEventListener("focusout", (event) => {
+  if (badgeRotator.contains(event.relatedTarget)) return;
+  badgePaused = false;
+  startBadges();
+});
+if (prefersReduced) badgeRotator?.classList.add("is-static");
+if (badgeSlides.length) showBadge(0);
+startBadges();
 
 const quoteCarousel = document.querySelector(".quote-carousel");
 if (quoteCarousel) {
@@ -659,11 +694,11 @@ function buildSearchIndex() {
     ["Your partner for PLM and digital engineering in Japan.", "日本におけるPLMとデジタルエンジニアリングのパートナーです。", "index.html#about", ""],
     ["The future is co-created", "未来は共創でつくられる", "index.html#purpose", "Vision Mission"],
     ["Product Lifecycle Management", "製品ライフサイクル管理", "index.html#plm-lifecycle", "Idea Concept Design Simulation Manufacturing Service Continuous improvement"],
-    ["PLM For Everyone", "誰でも使えるPLM", "index.html#plm-for-everyone", "startups enterprises premises cloud"],
+    ["PLM For Everyone", "誰でも使えるPLM", "page.html?page=plm", "startups enterprises premises cloud"],
     ["Why ThinkInnov-NexGen for PLM", "PLMにThinkInnov-NexGenを選ぶ理由", "index.html#why-plm", "Implementation Expertise Business Benefits Better Collaboration"],
     ["Services", "サービス", "index.html#services", "Pre-Implementation Implementation Post-Implementation"],
     ["Our Catalogue of Products", "製品カタログ", "index.html#products", "Designcenter NX Solid Edge Simcenter Capital Teamcenter Tecnomatix Mendix"],
-    ["Explore Our Solutions", "ソリューション一覧", "index.html#solutions", ""],
+    ["Explore our solutions", "ソリューションを見る", "page.html?page=solutions", ""],
     ["Our Key Customers", "主要顧客", "index.html#industries", ""],
     ["What Our Clients Say", "お客様の声", "index.html#testimonials", ""],
     ["Contact Us", "お問い合わせ", "index.html#contact", "Head Quarters Harumi"]
@@ -671,6 +706,7 @@ function buildSearchIndex() {
   Object.keys(en).forEach((key) => {
     const page = en[key];
     const jpPage = jp[key] || {};
+    if (key === "behind-the-brand") return;
     const href = `page.html?page=${key}`;
     add(page.title, jpPage.title, href, "Page", "ページ", page.intro);
     (page.sections || []).forEach((section, index) => {
