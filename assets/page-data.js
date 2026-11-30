@@ -55,7 +55,8 @@ const pageContentEn = {
   },
   plm: {
     title: "PLM For Everyone",
-    kicker: "Smart PLM Tools",
+    kicker: "",
+    heroSubtitle: "Smart PLM Tools for Small Startups to Global Enterprises!",
     intro: "Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises. PLM has often been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
     sections: [
       { id: "delivery", title: "How PLM can be delivered", text: "Choose the operating model that fits the team.", cards: [
@@ -90,16 +91,17 @@ const pageContentEn = {
     ]
   },
   icx: {
-    title: "Why Intelligence Center X Matters?",
-    kicker: "Intelligence Center X",
-    intro: "Turn Data into Decisions. Drive Innovation. Create Impact.",
+    title: "Why Intelligence Center X matters",
+    kicker: "",
+    bannerImage: "assets/icx-banner-why-matters.jpg",
+    bannerImageWebp: "assets/icx-banner-why-matters.webp",
     description: "Intelligence Center X connects engineering, operations and business data so people and AI agents can act on the same picture of the product and the plant.",
-    bannerBenefits: ["Smarter Decisions", "Higher Productivity", "Greater Agility", "Sustainable Growth"],
     sections: [
       { id: "intro", title: "One picture of the work", paragraphs: [
+        "AI only creates value when people, data, apps, and governance work together",
         "Intelligence Center X, from Siemens, links the engineering, operations and business records a manufacturer already keeps. People and AI agents then work from that shared picture, instead of guessing from disconnected files.",
         "The point is to notice problems earlier and turn existing information into action, without building another separate store of data."
-      ] },
+      ], outLink: ["Visit Siemens Intelligence Center X", "https://www.siemens.com/en-us/products/intelligence-center-x/"] },
       { id: "benefits", title: "What changes", alt: true, cards: [
         ["Smarter Decisions", "Connected product, plant and business context so a decision is based on the whole picture."],
         ["Higher Productivity", "Less time spent hunting for the same facts across separate systems."],
@@ -387,9 +389,20 @@ window.pageContentJp = pageContentJp;
 
 const industryImages = [
   "assets/I1.png", "assets/I2.png", "assets/I3.png", "assets/I4.png", "assets/I5.png",
-  "assets/I6.png","assets/I7.png", "assets/I8.png", "assets/I9.png","assets/I10.png","assets/I11.png"
-
-
+  "assets/I6.png", "assets/I7.png", "assets/I8.png", "assets/I9.png", "assets/I10.png", "assets/I11.png"
+];
+const industryPdfs = [
+  "assets/industries/component-manufacturers.pdf",
+  "assets/industries/sw-pdm-to-plm.pdf",
+  "assets/industries/aerospace-defense.pdf",
+  "assets/industries/ame-industrial-machinery.pdf",
+  "assets/industries/automotive.pdf",
+  "assets/industries/battery.pdf",
+  "assets/industries/battery-machine-builders.pdf",
+  "assets/industries/consumer-products.pdf",
+  "assets/industries/electronics.pdf",
+  "assets/industries/marine.pdf",
+  "assets/industries/saas-plm-business-value.pdf"
 ];
 
 function anchorId(title) {
@@ -427,7 +440,7 @@ function framedImage(src, alt, className = "") {
 }
 
 function renderIndustryCards(cards) {
-  return `<div class="premium-grid industry-grid">${cards.map(([title, body], index) => `<article class="premium-card industry-card" data-reveal><figure class="industry-media">${framedImage(industryImages[index % industryImages.length], title)}</figure><h3>${title}</h3><p>${body}</p></article>`).join("")}</div>`;
+  return `<div class="premium-grid industry-grid">${cards.map(([title, body], index) => `<article class="premium-card industry-card" data-reveal><figure class="industry-media">${framedImage(industryImages[index % industryImages.length], title)}</figure><h3>${title}</h3><p>${body}</p><a class="infographic-link" href="${industryPdfs[index]}" target="_blank" rel="noopener">View infographic</a></article>`).join("")}</div>`;
 }
 
 function renderCards(cards, pageKey) {
@@ -526,18 +539,39 @@ function renderPage() {
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
   const hero = document.getElementById("page-hero");
   if (hero) {
-    hero.classList.toggle("is-compact", key === "plm");
-    hero.classList.toggle("is-icx", key === "icx");
+    hero.classList.toggle("is-plm-banner", key === "plm");
+    hero.classList.toggle("is-icx-photo", Boolean(page.bannerImage));
     const kicker = hero.querySelector(".page-kicker");
+    const heading = hero.querySelector("h1");
     kicker.textContent = page.kicker || "";
     kicker.hidden = !page.kicker;
-    hero.querySelector("h1").textContent = page.title;
-    if (page.intro) {
+    heading.textContent = page.title;
+    heading.classList.toggle("visually-hidden", Boolean(page.bannerImage));
+    if (page.bannerImage) {
+      const picture = document.createElement("picture");
+      picture.className = "page-hero-photo";
+      const source = document.createElement("source");
+      source.type = "image/webp";
+      source.srcset = page.bannerImageWebp || page.bannerImage;
+      const image = document.createElement("img");
+      image.src = page.bannerImage;
+      image.alt = "";
+      image.width = 1600;
+      image.height = 900;
+      picture.append(source, image);
+      hero.prepend(picture);
+    }
+    if (page.heroSubtitle) {
+      const subtitle = document.createElement("p");
+      subtitle.className = "page-hero-sub";
+      subtitle.textContent = page.heroSubtitle;
+      hero.querySelector(".container").appendChild(subtitle);
+    } else if (page.intro && !page.bannerImage) {
       const intro = document.createElement("p");
       intro.textContent = page.intro;
       hero.querySelector(".container").appendChild(intro);
     }
-    if (page.bannerBenefits) {
+    if (page.bannerBenefits && !page.bannerImage) {
       const scene = document.createElement("div");
       scene.className = "icx-scene";
       scene.setAttribute("aria-hidden", "true");
@@ -562,7 +596,11 @@ function renderPage() {
       hero.querySelector(".container").append(row);
     }
   }
+  const lead = page.heroSubtitle && page.intro
+    ? `<section class="page-section"><div class="container"><div class="about-copy" data-reveal><p>${page.intro}</p></div></div></section>`
+    : "";
   document.getElementById("page-body").innerHTML = `
+    ${lead}
     ${page.sections.map((section) => `
       <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}${section.id === "workforce" ? " icx-workforce" : ""}"${section.id ? ` id="${section.id}"` : ""}>
         <div class="container">
@@ -572,6 +610,7 @@ function renderPage() {
           </div>` : ""}
           ${section.id === "workforce" ? `<div class="icx-equation"><span>People</span><b>+</b><span>AI Intelligence</span><b>=</b><span class="result">Smarter Workforce</span></div>` : ""}
           ${section.paragraphs ? `<div class="about-copy" data-reveal>${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
+          ${section.outLink ? `<p class="out-link" data-reveal><a href="${section.outLink[1]}" target="_blank" rel="noopener">${section.outLink[0]}</a></p>` : ""}
           ${section.links ? `<ul class="sitemap-list" data-reveal>${section.links.map(([label, href]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>` : ""}
           ${section.cards ? renderCards(section.cards, key) : ""}
           ${section.details ? renderDetails(section.details) : ""}

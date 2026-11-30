@@ -48,7 +48,8 @@ window.localizePage = function localizePage(jp) {
 
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。既存の工程を理解し、小さい企業にも実用的にします。";
   jp.plm.title = "誰でも使えるPLM";
-  jp.plm.kicker = "スマートPLMツール";
+  jp.plm.kicker = "";
+  jp.plm.heroSubtitle = "小規模スタートアップからグローバル企業まで、スマートなPLMツールを";
   jp.plm.intro = "製品ライフサイクル管理（PLM）は、中小企業、小規模事業者、大企業を含む、あらゆる規模の企業が使えるべきものです。PLMは大企業向けと見られがちです。ThinkInnov-NexGenは、既存の工程を理解したうえで、より小さい企業にも手の届く実用的なものにします。";
   jp.plm.sections[0].title = "PLMの導入形態";
   jp.plm.sections[0].text = "チームに合う運用の形を選べます。";
@@ -92,15 +93,16 @@ window.localizePage = function localizePage(jp) {
   ];
 
   jp.icx.title = "Intelligence Center Xが重要な理由";
-  jp.icx.kicker = "Intelligence Center X";
-  jp.icx.intro = "データを判断に変える。イノベーションを進める。成果を生む。";
+  jp.icx.kicker = "";
   jp.icx.description = "Intelligence Center Xは、エンジニアリング、オペレーション、事業のデータをつなぎ、人とAIエージェントが同じ製品と工場の姿を見て動けるようにします。";
   jp.icx.bannerBenefits = ["より賢い判断", "より高い生産性", "より大きな俊敏性", "持続可能な成長"];
   jp.icx.sections[0].title = "仕事の全体像";
   jp.icx.sections[0].paragraphs = [
+    "AIが価値を生むのは、人、データ、アプリ、ガバナンスが一体となって機能するときです",
     "SiemensのIntelligence Center Xは、メーカーがすでに持っているエンジニアリング、オペレーション、事業の記録をつなぎます。人とAIエージェントは、分断されたファイルから推測するのではなく、その共有された姿に基づいて動きます。",
     "狙いは、問題をより早く見つけ、既存の情報を行動に変えることです。別のデータ置き場を新たに作る必要はありません。"
   ];
+  jp.icx.sections[0].outLink[0] = "Siemens Intelligence Center Xを見る";
   jp.icx.sections[1].title = "何が変わるか";
   jp.icx.sections[1].cards = [
     ["より賢い判断", "製品、工場、事業の文脈がつながるので、判断は全体像に基づきます。"],
