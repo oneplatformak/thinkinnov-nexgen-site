@@ -118,6 +118,12 @@ const jpText = {
   "Navigating Uncertainty": "不確実性への対応",
   "Meet Our Team": "チーム紹介",
   "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture.": "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられた日本の合弁会社です。",
+  "Est. 2026 · Tokyo": "2026年設立 · 東京",
+  "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation.": "ThinkInnov-NexGen（KK）は、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。",
+  "PLM, digital engineering and manufacturing solutions.": "PLM、デジタルエンジニアリング、製造ソリューション。",
+  "IT consulting, software development and business transformation in Japan.": "日本でのITコンサルティング、ソフトウェア開発、ビジネス変革。",
+  "The registered parent name is ThinkInnov Solution Technologies Pvt. Ltd.": "親会社の登録名はThinkInnov Solution Technologies Pvt. Ltd.です。",
+  "Japan · India · Singapore": "日本 · インド · シンガポール",
   "ThinkInnov-NexGen helps customers progress to the next level of product design innovation, manufacturing efficiency and performance.": "ThinkInnov-NexGenは、製品設計の革新、製造効率、パフォーマンスを次の段階へ進める支援をします。",
   "Industry-specific PLM solutions tailored to accelerate innovation and digital transformation.": "イノベーションとデジタル変革を加速する、業界別PLMソリューションです。",
   "Create your own journey in an environment designed to be meaningful, rewarding and enriching.": "意義と成長を感じられる環境で、あなた自身のキャリアを築きましょう。"
