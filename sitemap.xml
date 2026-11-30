@@ -73,6 +73,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/application.html"/>
   </url>
   <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=privacy&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=privacy&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=privacy&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=privacy"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=accessibility&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=accessibility&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=accessibility&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=accessibility"/>
+  </url>
+  <url>
+    <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=sitemap&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=sitemap&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=sitemap&amp;lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/page.html?page=sitemap"/>
+  </url>
+  <url>
     <loc>https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/jobdetails.html?lang=ja"/>

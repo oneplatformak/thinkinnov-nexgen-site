@@ -56,7 +56,9 @@ function closeMore() {
 function setDrop(item, open) {
   if (!item) return;
   item.classList.toggle("is-open", open);
-  item.querySelector(".nav-chevron")?.setAttribute("aria-expanded", String(open));
+  item.querySelectorAll(".nav-chevron, .nav-parent").forEach((button) => {
+    button.setAttribute("aria-expanded", String(open));
+  });
   setPanel(item.querySelector(".nav-drop"), open);
 }
 
@@ -80,6 +82,7 @@ function setDrawer(open) {
   document.querySelector("main")?.toggleAttribute("inert", open);
   document.querySelector(".site-footer")?.toggleAttribute("inert", open);
   if (open) {
+    closeSearch();
     closeMore();
     closeDrops();
     drawer?.querySelector(".drawer-close")?.focus();
@@ -100,11 +103,15 @@ document.querySelectorAll(".drawer-subtoggle").forEach((button) => {
     if (panel) panel.hidden = !open;
   });
 });
+document.querySelectorAll(".drawer-label").forEach((label) => {
+  label.addEventListener("click", () => label.parentElement?.querySelector(".drawer-subtoggle")?.click());
+});
 
 const desktopNav = window.matchMedia("(min-width: 1024px)");
 document.querySelectorAll(".main-nav .nav-item").forEach((item) => {
-  const button = item.querySelector(".nav-chevron");
+  const button = item.querySelector(".nav-chevron, .nav-parent");
   const panel = item.querySelector(".nav-drop");
+  if (!panel) return;
   setPanel(panel, false);
   item.addEventListener("mouseenter", () => {
     if (!desktopNav.matches || item.dataset.suppress === "1") return;
@@ -193,6 +200,10 @@ document.addEventListener("click", (event) => {
 });
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
+    if (document.body.classList.contains("search-open")) {
+      closeSearch();
+      return;
+    }
     if (document.body.classList.contains("drawer-open")) {
       setDrawer(false);
       return;
@@ -537,3 +548,179 @@ if (galleryButtons.length) {
     if (event.key === "ArrowRight") renderLightbox(activeGalleryIndex + 1);
   });
 }
+
+var searchOpener = null;
+
+function stripSearchTags(value) {
+  return String(value || "").replace(/<[^>]+>/g, " ");
+}
+
+function searchSlug(title) {
+  return String(title || "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+function withLang(href) {
+  if (/^(https?:|mailto:|tel:)/i.test(href)) return href;
+  const lang = window.getPreferredLanguage?.() === "jp" ? "ja" : "en";
+  const hashAt = href.indexOf("#");
+  const hash = hashAt >= 0 ? href.slice(hashAt) : "";
+  const before = hashAt >= 0 ? href.slice(0, hashAt) : href;
+  let url;
+  try { url = new URL(before || "index.html", location.href); } catch (error) { return href; }
+  url.searchParams.set("lang", lang);
+  const file = url.pathname.split("/").pop() || "index.html";
+  return `${file}?${url.searchParams.toString()}${hash}`;
+}
+
+function buildSearchIndex() {
+  const en = window.pageContentEn || {};
+  const jp = window.pageContentJp || {};
+  const items = [];
+  const seen = new Set();
+  const add = (title, titleJa, href, where, whereJa, extra) => {
+    const clean = stripSearchTags(title).replace(/\s+/g, " ").trim();
+    const cleanJa = stripSearchTags(titleJa).replace(/\s+/g, " ").trim() || clean;
+    if (!clean || !href) return;
+    const key = `${clean}|${href}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    const hay = [clean, cleanJa, where, whereJa, extra].map(stripSearchTags).join(" ").toLowerCase();
+    items.push({ title: clean, titleJa: cleanJa, href, where: where || "", whereJa: whereJa || where || "", hay });
+  };
+  [
+    ["Home", "ホーム", "index.html", "ThinkInnov-NexGen"],
+    ["Your partner for PLM and digital engineering in Japan.", "日本におけるPLMとデジタルエンジニアリングのパートナーです。", "index.html#about", ""],
+    ["The future is co-created", "未来は共創でつくられる", "index.html#purpose", "Vision Mission"],
+    ["Product Lifecycle Management", "製品ライフサイクル管理", "index.html#plm-lifecycle", "Idea Concept Design Simulation Manufacturing Service Continuous improvement"],
+    ["PLM For Everyone", "誰でも使えるPLM", "index.html#plm-for-everyone", "startups enterprises premises cloud"],
+    ["Why ThinkInnov-NexGen for PLM", "PLMにThinkInnov-NexGenを選ぶ理由", "index.html#why-plm", "Implementation Expertise Business Benefits Better Collaboration"],
+    ["Services", "サービス", "index.html#services", "Pre-Implementation Implementation Post-Implementation"],
+    ["Our Catalogue of Products", "製品カタログ", "index.html#products", "Designcenter NX Solid Edge Simcenter Capital Teamcenter Tecnomatix Mendix"],
+    ["Explore Our Solutions", "ソリューション一覧", "index.html#solutions", ""],
+    ["Our Key Customers", "主要顧客", "index.html#industries", ""],
+    ["What Our Clients Say", "お客様の声", "index.html#testimonials", ""],
+    ["Contact Us", "お問い合わせ", "index.html#contact", "Head Quarters Harumi"]
+  ].forEach(([title, titleJa, href, extra]) => add(title, titleJa, href, "Home", "ホーム", extra));
+  Object.keys(en).forEach((key) => {
+    const page = en[key];
+    const jpPage = jp[key] || {};
+    const href = `page.html?page=${key}`;
+    add(page.title, jpPage.title, href, "Page", "ページ", page.intro);
+    (page.sections || []).forEach((section, index) => {
+      const jpSection = (jpPage.sections || [])[index] || {};
+      const hash = section.id ? `#${section.id}` : "";
+      const blob = [section.text, ...(section.paragraphs || []), ...((section.cards || []).flat()), ...((section.links || []).map((link) => link[0]))].join(" ");
+      if (section.title) add(section.title, jpSection.title, `${href}${hash}`, page.title, jpPage.title || page.title, blob);
+      (section.cards || []).forEach((card, cardIndex) => {
+        const jpCard = (jpSection.cards || [])[cardIndex] || [];
+        let cardHref = `${href}${hash}`;
+        if (key === "products") cardHref = `page.html?page=products#${searchSlug(card[0])}`;
+        else if (typeof card[2] === "string" && card[2]) cardHref = card[2];
+        add(card[0], jpCard[0], cardHref, page.title, jpPage.title || page.title, card[1]);
+      });
+    });
+  });
+  return items;
+}
+
+const searchIndex = buildSearchIndex();
+
+function fillSearchList(list, query) {
+  if (!list) return;
+  list.replaceChildren();
+  const q = query.trim().toLowerCase();
+  if (q.length < 2) return;
+  const lang = window.getPreferredLanguage?.() === "jp" ? "jp" : "en";
+  const hits = searchIndex.filter((item) => item.hay.includes(q)).slice(0, 8);
+  if (!hits.length) {
+    const empty = document.createElement("li");
+    empty.className = "search-empty";
+    empty.textContent = lang === "jp" ? "該当するページはありません。" : "No matching pages.";
+    list.append(empty);
+    return;
+  }
+  hits.forEach((item) => {
+    const li = document.createElement("li");
+    const anchor = document.createElement("a");
+    anchor.href = withLang(item.href);
+    const name = document.createElement("span");
+    name.textContent = lang === "jp" ? item.titleJa : item.title;
+    anchor.append(name);
+    const where = lang === "jp" ? item.whereJa : item.where;
+    if (where && where !== name.textContent) {
+      const note = document.createElement("small");
+      note.textContent = where;
+      anchor.append(note);
+    }
+    li.append(anchor);
+    list.append(li);
+  });
+}
+
+function closeSearch() {
+  const overlay = document.getElementById("site-search");
+  if (!overlay || overlay.hidden) return;
+  overlay.hidden = true;
+  document.body.classList.remove("search-open");
+  document.querySelectorAll(".search-toggle").forEach((button) => button.setAttribute("aria-expanded", "false"));
+  const returnTo = searchOpener;
+  searchOpener = null;
+  returnTo?.focus();
+}
+
+function openSearch(opener) {
+  const overlay = document.getElementById("site-search");
+  const input = document.getElementById("site-search-input");
+  if (!overlay || !input) return;
+  if (document.body.classList.contains("drawer-open")) setDrawer(false);
+  closeMore();
+  closeDrops();
+  searchOpener = opener || document.activeElement;
+  overlay.hidden = false;
+  document.body.classList.add("search-open");
+  document.querySelectorAll(".search-toggle").forEach((button) => button.setAttribute("aria-expanded", "true"));
+  input.focus();
+  fillSearchList(document.getElementById("search-results"), input.value);
+}
+
+document.querySelectorAll(".search-toggle, .search-open").forEach((button) => {
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    openSearch(button);
+  });
+});
+document.querySelector(".search-close")?.addEventListener("click", () => closeSearch());
+document.getElementById("site-search")?.addEventListener("click", (event) => {
+  if (event.target.id === "site-search") closeSearch();
+});
+document.querySelector(".search-form")?.addEventListener("submit", (event) => event.preventDefault());
+document.getElementById("site-search-input")?.addEventListener("input", (event) => {
+  fillSearchList(document.getElementById("search-results"), event.target.value);
+});
+document.querySelector(".drawer-search-input")?.addEventListener("input", (event) => {
+  fillSearchList(document.querySelector(".drawer-search-results"), event.target.value);
+});
+document.getElementById("search-results")?.addEventListener("click", (event) => {
+  if (event.target.closest("a")) closeSearch();
+});
+
+const toTop = document.querySelector(".back-to-top");
+function placeToTop() {
+  if (!toTop) return;
+  const show = window.scrollY > 480;
+  toTop.hidden = !show;
+  const bar = document.querySelector(".footer-bottom");
+  let lift = 16;
+  if (bar) {
+    const cover = window.innerHeight - bar.getBoundingClientRect().top;
+    if (cover > 0) lift = cover + 12;
+  }
+  toTop.style.bottom = `calc(${lift}px + env(safe-area-inset-bottom, 0px))`;
+}
+placeToTop();
+window.addEventListener("scroll", placeToTop, { passive: true });
+window.addEventListener("resize", placeToTop);
+toTop?.addEventListener("click", () => {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+});

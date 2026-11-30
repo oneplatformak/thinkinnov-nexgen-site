@@ -47,10 +47,10 @@ const pageContentEn = {
         ["Co-Founder & Chairman", "Mohan Govindasamy<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
         ["Co-Founder", "Bala Sabari Dhandapani<!-- TODO: confirm designation. The business card also prints Co-Founder & CEO. Shown as Co-Founder so it does not duplicate the CEO line. -->"],
         ["Executive Director", "Sindhuja Jayaprakash<!-- TODO: confirm designation. No updated card was provided, so the existing site title is kept. -->"],
-        ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo 104-0053, Japan"],
+        ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan"],
         ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
         ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
-        ["Branch Office", "Nagaoka - Japan<br>Coimbatore - India<br>Chennai - India<!-- TODO(confirm): branch offices are Nagaoka, Coimbatore and Chennai until the client confirms the official list. -->"]
+        ["Global Presence", "India: Bangalore, Pune & Noida<br>Japan: Harumi Prime Square, Tokyo<br>Singapore: Lip Hing Industrial Building"]
       ] },
     ]
   },
@@ -217,6 +217,62 @@ const pageContentEn = {
     sections: [
       { id: "upcoming", title: "Upcoming events", text: "Upcoming events will be announced soon." }
     ]
+  },
+  privacy: {
+    title: "Privacy notice",
+    kicker: "ThinkInnov-NexGen",
+    intro: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
+    sections: [
+      { id: "operator", title: "Who operates this website", paragraphs: [
+        "This website is operated by ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen), 15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan.",
+        "Questions about this notice: info@thinkinnovnexgen.com or 03-3525-8197."
+      ] },
+      { id: "messages", title: "Messages you send", paragraphs: [
+        "The contact form and the job application form do not save your message on this website. Submitting a form opens your email application with the message addressed to info@thinkinnovnexgen.com. You send the email yourself.",
+        "This site stores your language choice, English or Japanese, in this browser so the next visit can use the same language."
+      ] },
+      { id: "scope", title: "Scope of this notice", paragraphs: [
+        "This notice covers this website only. It does not describe every record the company may hold outside the website."
+      ] }
+    ]
+  },
+  accessibility: {
+    title: "Accessibility",
+    kicker: "ThinkInnov-NexGen",
+    intro: "ThinkInnov-NexGen wants this website to be usable with a keyboard, a screen reader and a phone.",
+    sections: [
+      { id: "using", title: "Using this website", paragraphs: [
+        "You can read the site in English or Japanese. The language control is in the header, and on a smaller screen it is inside the menu.",
+        "Menus, search and forms work from the keyboard. A focus ring shows the selected control. Escape closes an open menu or the search.",
+        "If a page is difficult to use, email info@thinkinnovnexgen.com with the page address and what you were trying to do. ThinkInnov Solution NEXGEN Technology KK, 15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan."
+      ] }
+    ]
+  },
+  sitemap: {
+    title: "Sitemap",
+    kicker: "ThinkInnov-NexGen",
+    intro: "Pages on the ThinkInnov-NexGen website.",
+    sections: [
+      { id: "pages", title: "Pages", links: [
+        ["Home", "index.html"],
+        ["About Us", "page.html?page=about"],
+        ["PLM For Everyone", "page.html?page=plm"],
+        ["Services", "page.html?page=services"],
+        ["Digital Transformation", "page.html?page=digital-transformation"],
+        ["Products", "page.html?page=products"],
+        ["Solutions", "page.html?page=solutions"],
+        ["Industries", "page.html?page=industries"],
+        ["Behind the Brand", "page.html?page=behind-the-brand"],
+        ["Careers", "page.html?page=careers"],
+        ["Upcoming Events", "page.html?page=events"],
+        ["Contact", "index.html#contact"],
+        ["Privacy notice", "page.html?page=privacy"],
+        ["Accessibility", "page.html?page=accessibility"],
+        ["Sitemap", "page.html?page=sitemap"],
+        ["Job application", "application.html"],
+        ["Job details", "jobdetails.html"]
+      ] }
+    ]
   }
 };
 
@@ -273,14 +329,26 @@ const descriptionsEn = {
   industries: "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery.",
   "behind-the-brand": "The Japan joint venture behind ThinkInnov-NexGen: ThinkInnov Solution Technologies and NEX-GEN Corporation, established in 2026.",
   careers: "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
-  events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon."
+  events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon.",
+  privacy: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
+  accessibility: "How to use the ThinkInnov-NexGen website with a keyboard, and how to tell us if a page is difficult to use.",
+  sitemap: "Pages on the ThinkInnov-NexGen website."
 };
 Object.entries(descriptionsEn).forEach(([key, description]) => { pageContentEn[key].description = description; });
+
+function linkPartnerNames(text) {
+  const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
+  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
+  return text.replaceAll("ThinkInnov Solution Technologies Pvt. Ltd.", think).replaceAll("NEX-GEN Corporation", nex);
+}
+pageContentEn.about.sections[0].paragraphs = pageContentEn.about.sections[0].paragraphs.map(linkPartnerNames);
 
 const pageContentJp = JSON.parse(JSON.stringify(pageContentEn));
 window.localizePage?.(pageContentJp);
 
 const pageContent = window.getPreferredLanguage?.() === "jp" ? pageContentJp : pageContentEn;
+window.pageContentEn = pageContentEn;
+window.pageContentJp = pageContentJp;
 
 const industryImages = [
   "assets/I1.png", "assets/I2.png", "assets/I3.png", "assets/I4.png", "assets/I5.png",
@@ -401,7 +469,7 @@ function renderMissingPage() {
     intro.textContent = "That page is not on this site.";
     const actions = document.createElement("div");
     actions.className = "hero-actions";
-    actions.innerHTML = `<a class="btn" href="index.html">Back to home</a><a class="btn secondary" href="index.html#contact">Contact Now</a>`;
+    actions.innerHTML = `<a class="btn" href="index.html">Back to home</a>`;
     hero.querySelector(".container").append(intro, actions);
   }
   window.applyPreferredLanguage?.();
@@ -442,6 +510,7 @@ function renderPage() {
             ${section.text && section.id === "upcoming" ? `<p class="events-note">${section.text}</p>` : section.text ? `<p>${section.text}</p>` : ""}
           </div>` : ""}
           ${section.paragraphs ? `<div class="about-copy" data-reveal>${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
+          ${section.links ? `<ul class="sitemap-list" data-reveal>${section.links.map(([label, href]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>` : ""}
           ${section.cards ? renderCards(section.cards, key) : ""}
           ${section.details ? renderDetails(section.details) : ""}
           ${section.gallery ? renderGallery(section.gallery) : ""}
@@ -462,4 +531,4 @@ function renderPage() {
   }
 }
 
-renderPage();
+if (document.getElementById("page-body")) renderPage();

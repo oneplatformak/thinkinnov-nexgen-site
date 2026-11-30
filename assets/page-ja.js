@@ -3,10 +3,12 @@ window.localizePage = function localizePage(jp) {
   jp.about.title = "会社概要";
   jp.about.intro = "2026年設立。法的名称はThinkInnov Solution NEXGEN Technology KK、ブランド名はThinkInnov-NexGenです。";
   jp.about.sections[0].title = "私たちについて";
+  const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
+  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
   jp.about.sections[0].paragraphs = [
-    "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。",
-    "ThinkInnov Solution Technologies Pvt. Ltd.は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングで11年以上の経験をもたらします。",
-    "NEX-GEN Corporationは12年以上の経験と日本での事業基盤を持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革を担います。",
+    `ThinkInnov-NexGen（KK）は、インドの${think}と日本の${nex}による合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。`,
+    `${think}は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングで11年以上の経験をもたらします。`,
+    `${nex}は12年以上の経験と日本での事業基盤を持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革を担います。`,
     "製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着まで、一体で提供します。",
     "技術力と日本市場への理解により、日本企業のイノベーション、業務効率、デジタルトランスフォーメーションを支援します。"
   ];
@@ -37,10 +39,10 @@ window.localizePage = function localizePage(jp) {
   ];
   jp.about.sections[5].title = "会社概要";
   jp.about.sections[5].text = "法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。設立は2026年。ウェブサイトの範囲は日本です。";
-  const profileLabels = ["法的名称", "ブランド", "設立", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "支社"];
+  const profileLabels = ["法的名称", "ブランド", "設立", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "グローバル拠点"];
   jp.about.sections[5].details.forEach((row, index) => { row[0] = profileLabels[index] || row[0]; });
-  jp.about.sections[5].details[8][1] = "〒104-0053 東京都中央区晴海2-1-40 晴海プライムスクエア15階";
-  jp.about.sections[5].details[11][1] = "長岡（日本）<br>コインバトール（インド）<br>チェンナイ（インド）<!-- TODO(confirm): branch offices are Nagaoka, Coimbatore and Chennai until the client confirms the official list. -->";
+  jp.about.sections[5].details[8][1] = "東京都中央区晴海2-1-40 晴海プライムスクエア15階";
+  jp.about.sections[5].details[11][1] = "インド: バンガロール、プネー、ノイダ<br>日本: 晴海プライムスクエア（東京）<br>シンガポール: Lip Hing Industrial Building";
 
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。構想、設計、製造、サービス、フィードバックをつなぎます。";
   jp.plm.title = "誰でも使えるPLM";
@@ -197,4 +199,59 @@ window.localizePage = function localizePage(jp) {
   jp.events.intro = "ThinkInnov-NexGen（KK）の展示会、ウェビナー、会社のイベントです。";
   jp.events.sections[0].title = "今後のイベント";
   jp.events.sections[0].text = "今後のイベントは近日中に発表します。";
+
+  jp.privacy.title = "プライバシーに関する通知";
+  jp.privacy.kicker = "ThinkInnov-NexGen";
+  jp.privacy.description = "このウェブサイトが ThinkInnov Solution NEXGEN Technology KK に送られる情報をどのように扱うかの説明です。";
+  jp.privacy.intro = "このウェブサイトが、ThinkInnov Solution NEXGEN Technology KK に送られる情報をどのように扱うかを説明します。";
+  jp.privacy.sections[0].title = "このウェブサイトの運営者";
+  jp.privacy.sections[0].paragraphs = [
+    "このウェブサイトは、ThinkInnov Solution NEXGEN Technology KK（ThinkInnov-NexGen）が運営しています。所在地は東京都中央区晴海2-1-40 晴海プライムスクエア15階です。",
+    "この通知についてのご質問は、info@thinkinnovnexgen.com または 03-3525-8197 までご連絡ください。"
+  ];
+  jp.privacy.sections[1].title = "送信されるメッセージ";
+  jp.privacy.sections[1].paragraphs = [
+    "お問い合わせフォームと採用応募フォームは、このウェブサイト上にメッセージを保存しません。送信するとメールソフトが開き、宛先は info@thinkinnovnexgen.com です。送信はご自身で行います。",
+    "このサイトは、次に同じ言語で表示できるよう、英語か日本語かの選択をこのブラウザに保存します。"
+  ];
+  jp.privacy.sections[2].title = "この通知の範囲";
+  jp.privacy.sections[2].paragraphs = [
+    "この通知は、このウェブサイトについてのみです。ウェブサイト以外で会社が保有する記録のすべてを説明するものではありません。"
+  ];
+
+  jp.accessibility.title = "アクセシビリティ";
+  jp.accessibility.kicker = "ThinkInnov-NexGen";
+  jp.accessibility.description = "ThinkInnov-NexGenのウェブサイトをキーボードで使う方法と、使いにくいページの連絡先です。";
+  jp.accessibility.intro = "ThinkInnov-NexGenは、このウェブサイトをキーボード、スクリーンリーダー、スマートフォンから使えるようにしたいと考えています。";
+  jp.accessibility.sections[0].title = "ご利用方法";
+  jp.accessibility.sections[0].paragraphs = [
+    "英語と日本語で読めます。言語の切り替えはヘッダーにあり、小さい画面ではメニューの中にあります。",
+    "メニュー、検索、フォームはキーボードで操作できます。選択中の項目にはフォーカスリングが表示されます。Escapeキーで、開いているメニューや検索を閉じます。",
+    "使いにくいページがある場合は、ページのアドレスと、行おうとしていたことを info@thinkinnovnexgen.com までお知らせください。ThinkInnov Solution NEXGEN Technology KK、東京都中央区晴海2-1-40 晴海プライムスクエア15階。"
+  ];
+
+  jp.sitemap.title = "サイトマップ";
+  jp.sitemap.kicker = "ThinkInnov-NexGen";
+  jp.sitemap.description = "ThinkInnov-NexGenのウェブサイトにあるページです。";
+  jp.sitemap.intro = "ThinkInnov-NexGenのウェブサイトにあるページです。";
+  jp.sitemap.sections[0].title = "ページ";
+  jp.sitemap.sections[0].links = [
+    ["ホーム", "index.html"],
+    ["会社概要", "page.html?page=about"],
+    ["誰でも使えるPLM", "page.html?page=plm"],
+    ["サービス", "page.html?page=services"],
+    ["デジタルトランスフォーメーション", "page.html?page=digital-transformation"],
+    ["製品", "page.html?page=products"],
+    ["ソリューション", "page.html?page=solutions"],
+    ["業界", "page.html?page=industries"],
+    ["ブランドの裏側", "page.html?page=behind-the-brand"],
+    ["採用情報", "page.html?page=careers"],
+    ["今後のイベント", "page.html?page=events"],
+    ["お問い合わせ", "index.html#contact"],
+    ["プライバシーに関する通知", "page.html?page=privacy"],
+    ["アクセシビリティ", "page.html?page=accessibility"],
+    ["サイトマップ", "page.html?page=sitemap"],
+    ["採用応募", "application.html"],
+    ["求人詳細", "jobdetails.html"]
+  ];
 };

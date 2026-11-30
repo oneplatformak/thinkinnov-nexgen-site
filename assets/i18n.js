@@ -154,7 +154,53 @@ Object.assign(jpText, {
   "EXIDE ENERGY": "EXIDE ENERGY",
   "Ohmium": "Ohmium",
   "KISLAY PANKAJ": "KISLAY PANKAJ",
-  "CEO - LECTRIX": "CEO - LECTRIX"
+  "CEO - LECTRIX": "CEO - LECTRIX",
+  "What we do": "事業内容",
+  "Company": "会社情報",
+  "Vision & Mission": "ビジョンとミッション",
+  "Search": "検索",
+  "Close search": "検索を閉じる",
+  "Back to top": "ページ上部へ",
+  "Language": "言語",
+  "Search results": "検索結果",
+  "No matching pages.": "該当するページはありません。",
+  "Show What we do sections": "事業内容の項目を表示",
+  "Show Products sections": "製品の項目を表示",
+  "Show Company sections": "会社情報の項目を表示",
+  "HEAD QUARTERS:": "本社:",
+  "GLOBAL PRESENCE:": "グローバル拠点:",
+  "Head Quarters": "本社",
+  "Global Presence": "グローバル拠点",
+  "India: Bangalore, Pune & Noida": "インド: バンガロール、プネー、ノイダ",
+  "Japan: Harumi Prime Square, Tokyo": "日本: 晴海プライムスクエア（東京）",
+  "Singapore: Lip Hing Industrial Building": "シンガポール: Lip Hing Industrial Building",
+  "Idea/Concept": "アイデア／構想",
+  "Design": "設計",
+  "Simulation": "シミュレーション",
+  "Manufacturing": "製造",
+  "Service": "サービス",
+  "Continuous improvement": "継続的改善",
+  "Continuous improvement leads back to the next idea.": "継続的改善は、次のアイデアへ戻ります。",
+  "One connected lifecycle, from idea to continuous improvement.": "アイデアから継続的改善まで、一つにつながったライフサイクルです。",
+  "PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.": "PLMは、小さなスタートアップや小規模事業者からグローバル企業まで、あらゆる規模の企業が使えるべきものです。",
+  "Why ThinkInnov-NexGen for PLM": "PLMにThinkInnov-NexGenを選ぶ理由",
+  "Implementation Expertise": "導入の専門性",
+  "Tailored PLM implementation and integration for your industry and operating model.": "お客様の業界と業務の形に合わせた、PLMの導入とシステム連携です。",
+  "Business Benefits": "事業上の効果",
+  "Faster time to market, improved quality, cost reduction, innovation and regulatory compliance.": "市場投入までの期間短縮、品質向上、コスト削減、イノベーション、法規制への対応です。",
+  "Better Collaboration": "より良い協業",
+  "Real-time information sharing, task management and streamlined communication across functions.": "部門を越えたリアルタイムの情報共有、タスク管理、円滑なコミュニケーションです。",
+  "Product lifecycle from idea to continuous improvement, looping back": "アイデアから継続的改善へ進み、再びアイデアへ戻る製品ライフサイクル",
+  "Privacy notice": "プライバシーに関する通知",
+  "Accessibility": "アクセシビリティ",
+  "Sitemap": "サイトマップ",
+  "Pages": "ページ",
+  "Job application": "採用応募",
+  "Job details": "求人詳細",
+  "Who operates this website": "このウェブサイトの運営者",
+  "Messages you send": "送信されるメッセージ",
+  "Scope of this notice": "この通知の範囲",
+  "Using this website": "ご利用方法"
 });
 window.jpText = jpText;
 
@@ -227,13 +273,10 @@ function applyPreferredLanguage() {
   const lang = getPreferredLanguage();
   localStorage.setItem("site-lang", lang);
   document.documentElement.lang = lang === "jp" ? "ja" : "en";
-  document.querySelectorAll(".lang-toggle").forEach((button) => {
-    const label = lang === "jp" ? "Switch to English" : "Switch to Japanese";
-    button.textContent = lang === "jp" ? "JP / EN" : "EN / JP";
-    button.classList.toggle("is-jp", lang === "jp");
-    button.setAttribute("aria-pressed", lang === "jp" ? "true" : "false");
-    button.setAttribute("data-orig-aria-label", label);
-    button.setAttribute("aria-label", lang === "jp" ? jpText[label] || label : label);
+  document.querySelectorAll(".lang-seg").forEach((button) => {
+    const active = button.dataset.setLang === lang;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
   });
   applyMarkup(lang);
   translateTextNodes(document.body, lang);
@@ -259,9 +302,10 @@ window.applyPreferredLanguage = applyPreferredLanguage;
 window.getPreferredLanguage = getPreferredLanguage;
 
 document.addEventListener("click", (event) => {
-  const button = event.target.closest(".lang-toggle");
+  const button = event.target.closest(".lang-seg");
   if (!button) return;
-  const next = getPreferredLanguage() === "jp" ? "en" : "jp";
+  const next = button.dataset.setLang;
+  if (!next || next === getPreferredLanguage()) return;
   localStorage.setItem("site-lang", next);
   const url = new URL(location.href);
   url.searchParams.set("lang", next === "jp" ? "ja" : "en");
