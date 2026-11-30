@@ -4518,71 +4518,131 @@ main > .section h2,
   main > .section { padding-top: 48px; padding-bottom: 48px; }
 }
 
-/* Siemens partner badges. Official artwork, equal height, no recoloured tiles. */
+/* Siemens partner band. Official artwork, equal height, pair kept together. */
 .siemens-trust {
-  padding: 8px 0 18px;
-  background: #f7f4ef;
+  padding: 48px 0 52px;
+  background: #fff;
+  border-top: 1px solid rgba(7, 16, 23, .08);
+  border-bottom: 1px solid rgba(7, 16, 23, .08);
 }
 .siemens-kicker {
-  margin: 0 0 14px;
+  margin: 0 0 24px;
   text-align: center;
-  font-size: 15px;
-  font-weight: 750;
-  letter-spacing: 0.01em;
+  font-family: var(--heading-font);
+  font-size: clamp(26px, 2.2vw, 32px);
+  font-weight: 760;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
 }
 .siemens-badges {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 28px;
+  gap: 20px 0;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.siemens-badges li { margin: 0; flex: 0 0 auto; }
-.siemens-badges picture { display: block; }
-.siemens-badges img {
+.siemens-badges li {
+  margin: 0;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+.siemens-badges picture { display: block; line-height: 0; }
+.siemens-badges img,
+.siemens-badges-compact img {
   display: block;
-  height: 120px;
+  height: 124px;
   width: auto;
   max-width: none;
+  object-fit: contain;
 }
-.siemens-badges-compact img { height: 84px; }
+.siemens-badge-plm { margin-left: 28px; }
+.siemens-badge-plm::before {
+  content: "";
+  width: 1px;
+  align-self: stretch;
+  margin: 16px 28px 16px 0;
+  background: rgba(7, 16, 23, .28);
+}
 .siemens-credentials {
-  margin-top: 42px;
-  padding: 28px 24px 26px;
+  margin-top: 48px;
+  padding: 36px 32px 32px;
   border-radius: 8px;
-  background: #f7f4ef;
+  background: #fff;
   color: #071017;
   text-align: center;
 }
 .siemens-credentials h3 {
-  margin: 0 0 8px;
-  font-size: clamp(22px, 2vw, 28px);
+  margin: 0 0 10px;
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: 760;
   line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 .siemens-credentials p {
   max-width: 40rem;
-  margin: 0 auto 20px;
+  margin: 0 auto 24px;
   color: #24303a;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 html[lang="ja"] .siemens-kicker,
 html[lang="ja"] .siemens-credentials h3,
 html[lang="ja"] .siemens-credentials p {
+  letter-spacing: 0;
   line-break: strict;
   overflow-wrap: anywhere;
 }
-@media (max-width: 800px) {
-  .siemens-trust { padding: 4px 0 12px; }
-  .siemens-badges { gap: 12px; }
+@media (max-width: 1100px) {
+  .siemens-trust { padding: 40px 0 44px; }
+  .siemens-badges img,
+  .siemens-badges-compact img { height: 96px; }
+  .siemens-badge-plm { margin-left: 20px; }
+  .siemens-badge-plm::before { margin: 12px 20px 12px 0; }
+}
+@media (max-width: 700px) {
+  .siemens-trust { padding: 32px 0 36px; }
+  .siemens-kicker { margin-bottom: 18px; font-size: 24px; }
   .siemens-badges img,
   .siemens-badges-compact img { height: 84px; }
-  .siemens-credentials { margin-top: 28px; padding: 20px 14px 16px; }
+  .siemens-badge-plm { margin-left: 14px; }
+  .siemens-badge-plm::before { margin: 10px 14px 10px 0; }
+  .siemens-credentials { margin-top: 32px; padding: 24px 16px 20px; }
+  .siemens-credentials p { margin-bottom: 18px; }
 }
-@media (max-width: 420px) {
-  .siemens-badges { gap: 8px; }
-  .siemens-badges img,
-  .siemens-badges-compact img { height: 76px; }
+
+/* One content column: header, hero, sections and footer share the same edges. */
+h1, h2, h3, .section-head p { text-wrap: balance; }
+.grid,
+.product-grid,
+.solution-grid,
+.vision-grid { align-items: stretch; }
+.grid > .card,
+.product-grid > .product-card,
+.solution-grid > .solution-card,
+.vision-grid > .vision-card { height: 100%; }
+#about.section { padding-top: 72px; padding-bottom: 72px; }
+@media (min-width: 1024px) {
+  .site-header .nav-shell {
+    width: var(--container);
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .hero-slider .hero-inner,
+  .site-footer .container { width: var(--container); }
+}
+@media (max-width: 1023px) {
+  :root { --container: min(100%, calc(100vw - 40px)); }
+  .site-header .nav-shell { padding-left: 20px; padding-right: 20px; }
+  .hero-slider .hero-inner { padding-left: 20px; padding-right: 20px; }
+  .site-footer .container { width: var(--container); }
+}
+@media (max-width: 800px) {
+  #about.section,
+  #contact.section { padding-top: 48px; padding-bottom: 48px; }
 }
