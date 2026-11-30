@@ -4099,3 +4099,133 @@ html[lang="ja"] .partner-note {
     background: rgba(255, 255, 255, .08);
   }
 }
+
+/* Slim sticky header. Heroes and anchors clear it. */
+:root {
+  --header-h: 68px;
+  --anchor-offset: calc(var(--header-h) + 16px);
+}
+@media (max-width: 1023px) {
+  :root { --header-h: 60px; }
+}
+.site-header,
+.site-header.is-scrolled {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  min-height: var(--header-h);
+  max-height: var(--header-h);
+}
+.site-header .nav-shell {
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  padding: 0 clamp(12px, 1.5vw, 28px);
+  gap: 10px;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0;
+  min-height: 0;
+}
+.site-header .brand img,
+html[lang="ja"] .site-header .brand img {
+  width: auto;
+  height: 44px;
+  max-height: 44px;
+  max-width: none;
+}
+.site-header .main-nav,
+.site-header .nav-actions {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.site-header .main-nav { gap: 2px; }
+.site-header .main-nav .nav-link,
+.site-header .nav-parent,
+.site-header .nav-chevron {
+  min-height: 40px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.site-header .nav-cta,
+.site-header .nav-cta-compact,
+.site-header .search-toggle,
+.site-header .more-toggle,
+.lang-seg {
+  min-height: 36px;
+}
+@media (max-width: 1279px) and (min-width: 1024px) {
+  .site-header .nav-shell { gap: 4px; padding-right: 10px; padding-left: 10px; }
+  .site-header .main-nav { gap: 0; }
+  .site-header .main-nav .nav-link,
+  .site-header .nav-parent { font-size: 13px; padding-right: 2px; padding-left: 2px; }
+  .site-header .nav-chevron { width: 16px; }
+  .lang-seg { padding: 0 7px; font-size: 12px; }
+  .site-header .nav-cta { padding: 0 10px; font-size: 13px; }
+  .site-header .brand img,
+  html[lang="ja"] .site-header .brand img { height: 40px; max-height: 40px; }
+}
+@media (max-width: 1023px) {
+  .site-header .brand img,
+  html[lang="ja"] .site-header .brand img { height: 32px; max-height: 32px; }
+  .site-header .nav-shell { min-height: 0; }
+}
+.hero-slide,
+.hero-slide-siemens,
+.hero-slide-plm,
+.hero-slide-mendix {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+}
+.page-hero {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  background-position: center top;
+  background-size: cover;
+}
+@media (max-width: 900px) {
+  .hero-slide,
+  .hero-slide.is-active,
+  .hero-slide .hero-inner,
+  .hero-inner {
+    min-height: calc(100dvh - var(--header-h));
+  }
+  .hero-slide-mendix { background-position: 78% center; }
+  .hero-slide-siemens,
+  .hero-slide-plm { background-position: center center; }
+  html[lang="ja"] .hero-slide h1 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+html { scroll-padding-top: var(--anchor-offset); }
+section[id],
+.page-section[id],
+.anchor-alias,
+#home,
+#about,
+#purpose,
+#plm,
+#plm-lifecycle,
+#plm-for-everyone,
+#why-plm,
+#services,
+#products,
+#solutions,
+#industries,
+#testimonials,
+#contact,
+#page-hero,
+#leadership,
+#identity,
+#principles,
+#gallery {
+  scroll-margin-top: 0;
+}
