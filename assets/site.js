@@ -315,6 +315,8 @@ let heroIndex = 0;
 let heroTimer = 0;
 let heroUserPaused = false;
 let heroHoverPaused = false;
+let heroHiddenPaused = false;
+const heroDelay = 6000;
 function hydrateHeroPicture(picture) {
   if (!picture || picture.dataset.heroReady === "1") return;
   picture.dataset.heroReady = "1";
@@ -326,10 +328,20 @@ function hydrateHeroPicture(picture) {
   if (image.dataset.srcset) image.srcset = image.dataset.srcset;
   image.src = image.dataset.src;
 }
+function preloadHeroPictures() {
+  document.querySelectorAll(".hero-slide picture").forEach((picture) => {
+    hydrateHeroPicture(picture);
+    picture.querySelectorAll("img[src], source[srcset]").forEach((node) => {
+      const src = node.getAttribute("src") || node.getAttribute("srcset")?.split(" ")[0];
+      if (!src) return;
+      const preload = new Image();
+      preload.src = src;
+    });
+  });
+}
 function showHeroSlide(index) {
   if (!heroSlides.length) return;
   heroIndex = (index + heroSlides.length) % heroSlides.length;
-  hydrateHeroPicture(heroSlides[heroIndex]?.querySelector("picture[data-hero-defer]"));
   const jp = window.getPreferredLanguage?.() === "jp";
   heroSlides.forEach((slide, itemIndex) => {
     const active = itemIndex === heroIndex;
@@ -351,15 +363,22 @@ function showHeroSlide(index) {
   }
 }
 function stopHero() {
-  if (heroTimer) window.clearInterval(heroTimer);
+  if (heroTimer) window.clearTimeout(heroTimer);
   heroTimer = 0;
 }
 function startHero() {
   stopHero();
-  if (prefersReduced || heroUserPaused || heroHoverPaused || heroSlides.length < 2) return;
-  heroTimer = window.setInterval(() => showHeroSlide(heroIndex + 1), 3000);
+  if (prefersReduced || heroUserPaused || heroHoverPaused || heroHiddenPaused || heroSlides.length < 2) return;
+  heroTimer = window.setTimeout(() => {
+    showHeroSlide(heroIndex + 1);
+    startHero();
+  }, heroDelay);
 }
-heroDots.forEach((dot, index) => dot.addEventListener("click", () => showHeroSlide(index)));
+function moveHero(index) {
+  showHeroSlide(index);
+  startHero();
+}
+heroDots.forEach((dot, index) => dot.addEventListener("click", () => moveHero(index)));
 function setPauseLabel(paused) {
   const label = paused ? "Play slides" : "Pause slides";
   heroPause.setAttribute("aria-pressed", String(paused));
@@ -373,23 +392,22 @@ heroPause?.addEventListener("click", () => {
   else startHero();
   window.applyPreferredLanguage?.();
 });
-document.querySelector(".hero-prev")?.addEventListener("click", () => showHeroSlide(heroIndex - 1));
-document.querySelector(".hero-next")?.addEventListener("click", () => showHeroSlide(heroIndex + 1));
+document.querySelector(".hero-prev")?.addEventListener("click", () => moveHero(heroIndex - 1));
+document.querySelector(".hero-next")?.addEventListener("click", () => moveHero(heroIndex + 1));
 heroSlider?.addEventListener("keydown", (event) => {
-  if (event.key === "ArrowRight") { event.preventDefault(); showHeroSlide(heroIndex + 1); }
-  else if (event.key === "ArrowLeft") { event.preventDefault(); showHeroSlide(heroIndex - 1); }
+  if (event.key === "ArrowRight") { event.preventDefault(); moveHero(heroIndex + 1); }
+  else if (event.key === "ArrowLeft") { event.preventDefault(); moveHero(heroIndex - 1); }
 });
 heroSlider?.addEventListener("mouseenter", () => { heroHoverPaused = true; stopHero(); });
 heroSlider?.addEventListener("mouseleave", () => { heroHoverPaused = false; startHero(); });
-heroSlider?.addEventListener("focusin", () => { heroHoverPaused = true; stopHero(); });
-heroSlider?.addEventListener("focusout", (event) => {
-  if (heroSlider.contains(event.relatedTarget)) return;
-  heroHoverPaused = false;
-  startHero();
+document.addEventListener("visibilitychange", () => {
+  heroHiddenPaused = document.hidden;
+  if (heroHiddenPaused) stopHero();
+  else startHero();
 });
 let heroSwipeX = null;
 heroSlider?.addEventListener("pointerdown", (event) => {
-  if (event.target.closest("a, button")) return;
+  if (event.pointerType === "mouse" || event.target.closest("a, button")) return;
   heroSwipeX = event.clientX;
 });
 heroSlider?.addEventListener("pointerup", (event) => {
@@ -397,56 +415,17 @@ heroSlider?.addEventListener("pointerup", (event) => {
   const delta = event.clientX - heroSwipeX;
   heroSwipeX = null;
   if (Math.abs(delta) < 48) return;
-  showHeroSlide(heroIndex + (delta < 0 ? 1 : -1));
+  moveHero(heroIndex + (delta < 0 ? 1 : -1));
 });
 heroSlider?.addEventListener("pointercancel", () => { heroSwipeX = null; });
 if (drawer && !drawer.id) drawer.id = "mobile-drawer";
 navToggle?.setAttribute("aria-controls", "mobile-drawer");
 document.querySelectorAll(".more-toggle").forEach((button) => button.setAttribute("aria-haspopup", "menu"));
 document.querySelectorAll(".quote-mark").forEach((node) => node.setAttribute("aria-hidden", "true"));
+preloadHeroPictures();
 if (heroSlides.length) showHeroSlide(0);
 requestAnimationFrame(() => heroSlider?.classList.add("is-live"));
-window.addEventListener("load", () => {
-  window.setTimeout(() => {
-    document.querySelectorAll("picture[data-hero-defer]").forEach(hydrateHeroPicture);
-  }, 9000);
-}, { once: true });
 startHero();
-
-const badgeSlides = [...document.querySelectorAll(".badge-rotator-slide")];
-const badgeRotator = document.querySelector(".badge-rotator");
-let badgeIndex = 0;
-let badgeTimer = 0;
-let badgePaused = false;
-function showBadge(index) {
-  if (!badgeSlides.length) return;
-  badgeIndex = (index + badgeSlides.length) % badgeSlides.length;
-  badgeSlides.forEach((slide, itemIndex) => {
-    const active = itemIndex === badgeIndex;
-    slide.classList.toggle("is-active", active);
-    slide.setAttribute("aria-hidden", String(!active));
-  });
-}
-function stopBadges() {
-  if (badgeTimer) window.clearInterval(badgeTimer);
-  badgeTimer = 0;
-}
-function startBadges() {
-  stopBadges();
-  if (prefersReduced || badgePaused || badgeSlides.length < 2) return;
-  badgeTimer = window.setInterval(() => showBadge(badgeIndex + 1), 5000);
-}
-badgeRotator?.addEventListener("mouseenter", () => { badgePaused = true; stopBadges(); });
-badgeRotator?.addEventListener("mouseleave", () => { badgePaused = false; startBadges(); });
-badgeRotator?.addEventListener("focusin", () => { badgePaused = true; stopBadges(); });
-badgeRotator?.addEventListener("focusout", (event) => {
-  if (badgeRotator.contains(event.relatedTarget)) return;
-  badgePaused = false;
-  startBadges();
-});
-if (prefersReduced) badgeRotator?.classList.add("is-static");
-if (badgeSlides.length) showBadge(0);
-startBadges();
 
 const quoteCarousel = document.querySelector(".quote-carousel");
 if (quoteCarousel) {
