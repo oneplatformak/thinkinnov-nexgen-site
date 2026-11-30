@@ -34,8 +34,7 @@ const revealSelectors = [
   ".job-card",
   ".logo-marquee",
   ".contact-form",
-  ".site-footer .footer-grid > div",
-  ".footer-bottom"
+  ".site-footer .footer-grid > div"
 ].join(",");
 
 document.querySelectorAll(revealSelectors).forEach((node) => {
@@ -768,6 +767,21 @@ document.querySelector(".search-form")?.addEventListener("submit", (event) => ev
 document.getElementById("site-search-input")?.addEventListener("input", (event) => {
   fillSearchList(document.getElementById("search-results"), event.target.value);
 });
+const pageSearch = document.getElementById("page-search-input");
+if (pageSearch) {
+  const pageList = document.getElementById("page-search-results");
+  const runPageSearch = () => fillSearchList(pageList, pageSearch.value);
+  pageSearch.addEventListener("input", runPageSearch);
+  pageSearch.form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    runPageSearch();
+  });
+  const preset = new URLSearchParams(location.search).get("q");
+  if (preset) {
+    pageSearch.value = preset;
+    runPageSearch();
+  }
+}
 document.querySelector(".drawer-search-input")?.addEventListener("input", (event) => {
   fillSearchList(document.querySelector(".drawer-search-results"), event.target.value);
 });
