@@ -12,7 +12,7 @@ const pageContentEn = {
         "Together, the parent companies support integrated digital engineering and technology, from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."
       ] },
       { id: "principles", title: "Vision, Mission and Values", dark: true, cards: [
-        ["Vision", "To Provide Innovative and Quality Solutions to Enterprise Customers"],
+        ["Vision", "To Provide Innovative and Quality Solution to Enterprise Customers"],
         ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
         ["Values", "Head, Heart and Hand: clear thinking, commitment and disciplined execution for the customers, teams and work of the joint venture."]
       ] },

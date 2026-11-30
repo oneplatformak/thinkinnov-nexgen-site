@@ -222,7 +222,7 @@ Object.assign(jpText, {
   "Messages you send": "送信されるメッセージ",
   "Scope of this notice": "この通知の範囲",
   "Using this website": "ご利用方法",
-  "To Provide Innovative and Quality Solutions to Enterprise Customers": "企業のお客様に、革新的で品質の高いソリューションを提供します。",
+  "To Provide Innovative and Quality Solution to Enterprise Customers": "企業のお客様に、革新的で品質の高いソリューションを提供します。",
   "Search pages and topics on this site. Results appear after two letters.": "ページ名や話題を入力してください。2文字以上で結果が出ます。"
 });
 window.jpText = jpText;
