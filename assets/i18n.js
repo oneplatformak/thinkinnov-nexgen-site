@@ -144,7 +144,8 @@ Object.assign(jpText, {
   "Share Job via Email": "メールで共有",
   "Apply": "応募"
   ,
-  "Siemens Software Partner Sell Authorized badge and Siemens wordmark": "Siemensソフトウェアパートナー（Sell）認定バッジとSiemensロゴ",
+  "Siemens Software Partner Sell Authorized badge": "Siemensソフトウェアパートナー（Sell）認定バッジ",
+  "Siemens wordmark": "Siemensロゴ",
   "Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software": "製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーバッジ",
   "Siemens Solution Partner": "Siemensソリューションパートナー",
   "Siemens Expert Partner": "Siemensエキスパートパートナー",
