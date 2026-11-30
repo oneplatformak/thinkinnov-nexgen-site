@@ -4540,7 +4540,7 @@ main > .section h2,
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 20px 0;
+  gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -4559,14 +4559,6 @@ main > .section h2,
   width: auto;
   max-width: none;
   object-fit: contain;
-}
-.siemens-badge-plm { margin-left: 28px; }
-.siemens-badge-plm::before {
-  content: "";
-  width: 1px;
-  align-self: stretch;
-  margin: 16px 28px 16px 0;
-  background: rgba(7, 16, 23, .28);
 }
 .siemens-credentials {
   margin-top: 48px;
@@ -4600,16 +4592,14 @@ html[lang="ja"] .siemens-credentials p {
   .siemens-trust { padding: 40px 0 44px; }
   .siemens-badges img,
   .siemens-badges-compact img { height: 96px; }
-  .siemens-badge-plm { margin-left: 20px; }
-  .siemens-badge-plm::before { margin: 12px 20px 12px 0; }
+  .siemens-badges { gap: 14px; }
 }
 @media (max-width: 700px) {
   .siemens-trust { padding: 32px 0 36px; }
   .siemens-kicker { margin-bottom: 18px; font-size: 24px; }
   .siemens-badges img,
   .siemens-badges-compact img { height: 84px; }
-  .siemens-badge-plm { margin-left: 14px; }
-  .siemens-badge-plm::before { margin: 10px 14px 10px 0; }
+  .siemens-badges { gap: 12px; }
   .siemens-credentials { margin-top: 32px; padding: 24px 16px 20px; }
   .siemens-credentials p { margin-bottom: 18px; }
 }
