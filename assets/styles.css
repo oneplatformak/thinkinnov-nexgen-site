@@ -5179,14 +5179,6 @@ html[lang="ja"] .hero-slide.hero-icx .hero-actions { margin-top: 8px; }
   max-width: 18em;
   line-height: 1.15;
 }
-@media (min-width: 901px) {
-  .hero-slider .hero-slide:not(.hero-icx) h1 {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
-  }
-}
 .more-word { white-space: nowrap; }
 .site-header .more-toggle {
   width: auto;
