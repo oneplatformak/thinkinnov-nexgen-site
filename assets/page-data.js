@@ -2,7 +2,7 @@ const pageContentEn = {
   about: {
     title: "About Us",
     kicker: "ThinkInnov-NexGen (KK)",
-    intro: "Established in 2026. Legal name: ThinkInnov Solution NEXGEN Technology KK. Brand name: ThinkInnov-NexGen.",
+    intro: "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. Legal name: ThinkInnov Solution NEXGEN Technology KK. Brand name: ThinkInnov-NexGen.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
         "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
@@ -20,11 +20,12 @@ const pageContentEn = {
         "assets/gallery-01.jpg", "assets/TI_1.jpeg", "assets/TI_2.jpeg", "assets/TI_3.jpeg", "assets/gallery-04.jpg", "assets/TI_4.jpeg", "assets/gallery-06.jpg",
         "assets/gallery-07.jpg", "assets/TI_5.jpeg", "assets/gallery-12.jpg", "assets/gallery-13.jpg", "assets/gallery-14.jpg"
       ] },
-      { id: "leadership", title: "Executive Leadership", text: "Titles below are pending confirmation with Rajesh and Mohan. Personal phone numbers are not published.", leaders: [
+      { id: "leadership", title: "Executive Leadership", text: "", leaders: [
         ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", ""],
         ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", ""],
         ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-Founder", "https://www.linkedin.com/in/sabarid/"],
-        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Executive Director", ""]
+        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Executive Director", ""],
+        ["", "Taku Ebuchi (江渕 拓)", "Sales Manager", "", "TE"]
       ] },
       { id: "partnership", title: "", partnership: [
         "ThinkInnov-NexGen in Japan",
@@ -38,10 +39,9 @@ const pageContentEn = {
           "Expertise: MCAD, ECAD, Teamcenter, Mendix, SAP, Web/Mobile Tech, IIoT, MES, Cloud and AI."
         ]
       ] },
-      { id: "profile", title: "Company Profile", text: "ThinkInnov Solution NEXGEN Technology KK was established in 2026. The brand name is ThinkInnov-NexGen. The website scope is Japan.", details: [
+      { id: "profile", title: "Company Profile", text: "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. The legal name is ThinkInnov Solution NEXGEN Technology KK. The brand name is ThinkInnov-NexGen. The website scope is Japan.", details: [
         ["Legal name", "ThinkInnov Solution NEXGEN Technology KK"],
         ["Brand", "ThinkInnov-NexGen"],
-        ["Established", "2026"],
         ["Website", `<a class="text-link inline" href="https://www.thinkinnovnexgen.co.jp/">www.thinkinnovnexgen.co.jp</a>`],
         ["Co-Founder & CEO", "Rajeshkumar Sankarlingam<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
         ["Co-Founder & Chairman", "Mohan Govindasamy<!-- TODO: confirm designation with Rajesh and Mohan. -->"],
@@ -50,7 +50,7 @@ const pageContentEn = {
         ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan"],
         ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
         ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
-        ["Global Presence", "India: Bangalore, Pune & Noida<br>Japan: Harumi Prime Square, Tokyo<br>Singapore: Lip Hing Industrial Building"]
+        ["Global Presence", "India: Bangalore, Pune & Noida<br>Singapore: Lip Hing Industrial Building"]
       ] },
     ]
   },
@@ -176,7 +176,7 @@ const pageContentEn = {
   "behind-the-brand": {
     title: "Behind the Brand",
     kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen (KK) is the Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation, established in 2026.",
+    intro: "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen (KK) is the Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation.",
     sections: [
       { id: "problem", title: "What the joint venture brings", text: "The work is integrated digital engineering and technology for Japanese enterprises, from product design through adoption.", problems: [
         ["The joint venture", "ThinkInnov-NexGen (KK) combines ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, in digital engineering, technology and business transformation."],
@@ -184,13 +184,13 @@ const pageContentEn = {
         ["NEX-GEN Corporation", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
         ["What customers receive", "Integrated support from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."]
       ] },
-      { id: "team", title: "Our Team", text: "Photographs below were already on this website and still need confirmation for ThinkInnov-NexGen.", team: [
+      { id: "team", title: "Our Team", text: "", team: [
         ["assets/Haritha.jpeg", "Haritha CL", "Solution Architect"],
         ["assets/Muthu.jpg", "Muthukumar S", "Delivery Manager"],
         ["assets/Sri.jpeg", "Srikanth K", "Business Consultant"],
         ["assets/Javid.jpg", "K.S. Mohammed Javid Rahman", "Technical Architect"]
       ] },
-      { id: "japan-team", title: "Japan team", text: "Names and titles only. Phone numbers and email addresses are not published.", team: [
+      { id: "japan-team", title: "Japan team", text: "", team: [
         ["", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions"],
         ["", "Taku Ebuchi", "Sales Manager"],
         ["", "Masao Hayakawa", "Business Development and Alliance Head"]
@@ -320,14 +320,14 @@ const cardIcons = [
 ];
 
 const descriptionsEn = {
-  about: "ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen) is the 2026 Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation.",
+  about: "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture.",
   plm: "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback.",
   services: "Consulting, implementation and Sustenance Support for PLM and digital engineering, from startup to enterprise.",
   "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov-NexGen.",
   products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo.",
   solutions: "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity.",
   industries: "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery.",
-  "behind-the-brand": "The Japan joint venture behind ThinkInnov-NexGen: ThinkInnov Solution Technologies and NEX-GEN Corporation, established in 2026.",
+  "behind-the-brand": "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture.",
   careers: "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
   events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon.",
   privacy: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
@@ -419,18 +419,23 @@ function renderGallery(images) {
 }
 
 function renderLeaders(leaders) {
-  return `<div class="leadership-grid">${leaders.map(([image, name, role, href]) => {
+  return `<div class="leadership-grid">${leaders.map(([image, name, role, href, initials]) => {
     const external = href ? ` target="_blank" rel="noopener"` : "";
-    const todo = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
+    const linkedinNote = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
+    const photoInner = image
+      ? framedImage(image, name)
+      : `<span class="leader-initials" aria-hidden="true">${initials || "TE"}</span>`;
     const photo = href
-      ? `<a class="leader-photo" href="${href}"${external}>${framedImage(image, name)}</a>`
-      : `<div class="leader-photo">${framedImage(image, name)}</div>`;
+      ? `<a class="leader-photo" href="${href}"${external}>${photoInner}</a>`
+      : `<div class="leader-photo${image ? "" : " is-initials"}">${photoInner}</div>`;
     const note = name.startsWith("Bala")
       ? "<!-- TODO: confirm designation. Shown as Co-Founder. The business card also prints Co-Founder & CEO. Pending Rajesh and Mohan. -->"
       : name.startsWith("Sindhuja")
         ? "<!-- TODO: confirm designation. Executive Director is the existing site title. No updated card was provided. -->"
-        : "<!-- TODO: confirm designation with Rajesh and Mohan. -->";
-    return `<article class="leader-card" data-reveal>${note}${todo}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
+        : name.startsWith("Taku") || name.startsWith("江渕")
+          ? "<!-- No photo was provided. Initials avatar only. No LinkedIn link. -->"
+          : "<!-- TODO: confirm designation with Rajesh and Mohan. -->";
+    return `<article class="leader-card" data-reveal>${note}${image ? linkedinNote : ""}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
   }).join("")}</div>`;
 }
 

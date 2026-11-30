@@ -623,7 +623,7 @@ function buildSearchIndex() {
     (page.sections || []).forEach((section, index) => {
       const jpSection = (jpPage.sections || [])[index] || {};
       const hash = section.id ? `#${section.id}` : "";
-      const blob = [section.text, ...(section.paragraphs || []), ...((section.cards || []).flat()), ...((section.links || []).map((link) => link[0]))].join(" ");
+      const blob = [section.text, ...(section.paragraphs || []), ...((section.cards || []).flat()), ...((section.leaders || []).map((leader) => `${leader[1]} ${leader[2]}`)), ...((section.links || []).map((link) => link[0]))].join(" ");
       if (section.title) add(section.title, jpSection.title, `${href}${hash}`, page.title, jpPage.title || page.title, blob);
       (section.cards || []).forEach((card, cardIndex) => {
         const jpCard = (jpSection.cards || [])[cardIndex] || [];

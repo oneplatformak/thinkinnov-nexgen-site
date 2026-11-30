@@ -1,7 +1,7 @@
 window.localizePage = function localizePage(jp) {
-  jp.about.description = "ThinkInnov Solution NEXGEN Technology KK（ThinkInnov-NexGen）は、ThinkInnov Solution TechnologiesとNEX-GEN Corporationによる2026年設立の日本合弁会社です。";
+  jp.about.description = "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられた日本の合弁会社です。";
   jp.about.title = "会社概要";
-  jp.about.intro = "2026年設立。法的名称はThinkInnov Solution NEXGEN Technology KK、ブランド名はThinkInnov-NexGenです。";
+  jp.about.intro = "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられています。法的名称はThinkInnov Solution NEXGEN Technology KK、ブランド名はThinkInnov-NexGenです。";
   jp.about.sections[0].title = "私たちについて";
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
   const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
@@ -21,9 +21,10 @@ window.localizePage = function localizePage(jp) {
   jp.about.sections[2].title = "ギャラリー";
   jp.about.sections[2].text = "ThinkInnov-NexGenの空間、協業、仕事の様子です。";
   jp.about.sections[3].title = "経営陣";
-  jp.about.sections[3].text = "役職はRajeshとMohanの確認待ちです。個人の電話番号は掲載していません。";
+  jp.about.sections[3].text = "";
   jp.about.sections[3].leaders.forEach((leader) => {
     leader[2] = window.jpText[leader[2]] || leader[2];
+    if (String(leader[1]).startsWith("Taku")) leader[1] = "江渕 拓（Taku Ebuchi）";
   });
   jp.about.sections[4].partnership = [
     "日本におけるThinkInnov-NexGen",
@@ -38,11 +39,11 @@ window.localizePage = function localizePage(jp) {
     ]
   ];
   jp.about.sections[5].title = "会社概要";
-  jp.about.sections[5].text = "法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。設立は2026年。ウェブサイトの範囲は日本です。";
-  const profileLabels = ["法的名称", "ブランド", "設立", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "グローバル拠点"];
+  jp.about.sections[5].text = "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられています。法的名称はThinkInnov Solution NEXGEN Technology KKです。ブランド名はThinkInnov-NexGenです。ウェブサイトの範囲は日本です。";
+  const profileLabels = ["法的名称", "ブランド", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "グローバル拠点"];
   jp.about.sections[5].details.forEach((row, index) => { row[0] = profileLabels[index] || row[0]; });
-  jp.about.sections[5].details[8][1] = "東京都中央区晴海2-1-40 晴海プライムスクエア15階";
-  jp.about.sections[5].details[11][1] = "インド: バンガロール、プネー、ノイダ<br>日本: 晴海プライムスクエア（東京）<br>シンガポール: Lip Hing Industrial Building";
+  jp.about.sections[5].details[7][1] = "東京都中央区晴海2-1-40 晴海プライムスクエア15階";
+  jp.about.sections[5].details[10][1] = "インド: バンガロール、プネー、ノイダ<br>シンガポール: Lip Hing Industrial Building";
 
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。構想、設計、製造、サービス、フィードバックをつなぎます。";
   jp.plm.title = "誰でも使えるPLM";
@@ -162,9 +163,9 @@ window.localizePage = function localizePage(jp) {
   jp.industries.sections[0].cards = industryTitles.map((title, index) => [title, industryBodies[index]]);
 
   const brand = jp["behind-the-brand"];
-  brand.description = "ThinkInnov-NexGenの背景にある日本合弁会社です。ThinkInnov Solution TechnologiesとNEX-GEN Corporationが2026年に設立しました。";
+  brand.description = "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられた日本の合弁会社です。";
   brand.title = "ブランドの裏側";
-  brand.intro = "ThinkInnov-NexGen（KK）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる、2026年設立の日本合弁会社です。";
+  brand.intro = "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられています。ThinkInnov-NexGen（KK）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる日本の合弁会社です。";
   brand.sections[0].title = "合弁会社がもたらすもの";
   brand.sections[0].text = "日本企業向けに、製品設計から定着までのデジタルエンジニアリングとテクノロジーを一体で提供します。";
   brand.sections[0].problems = [
@@ -174,10 +175,10 @@ window.localizePage = function localizePage(jp) {
     ["お客様が受け取るもの", "製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着までの一体支援です。"]
   ];
   brand.sections[1].title = "チーム";
-  brand.sections[1].text = "写真はこのウェブサイトに既にあったもので、ThinkInnov-NexGenとしての確認がまだ必要です。";
+  brand.sections[1].text = "";
   brand.sections[1].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
   brand.sections[2].title = "日本チーム";
-  brand.sections[2].text = "氏名と役職のみを掲載しています。電話番号とメールアドレスは掲載していません。";
+  brand.sections[2].text = "";
   brand.sections[2].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
 
   jp.careers.description = "日本のThinkInnov-NexGenの採用です。具体的な募集は近日中に発表します。興味をお寄せください。";

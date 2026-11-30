@@ -69,7 +69,7 @@ const jpText = {
   "Duplication Concerns": "重複への対応",
   "Navigating Uncertainty": "不確実性への対応",
   "Meet Our Team": "チーム紹介",
-  "Established in 2026. Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation.": "2026年設立。ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる日本の合弁会社です。",
+  "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture.": "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられた日本の合弁会社です。",
   "ThinkInnov-NexGen helps customers progress to the next level of product design innovation, manufacturing efficiency and performance.": "ThinkInnov-NexGenは、製品設計の革新、製造効率、パフォーマンスを次の段階へ進める支援をします。",
   "Industry-specific PLM solutions tailored to accelerate innovation and digital transformation.": "イノベーションとデジタル変革を加速する、業界別PLMソリューションです。",
   "Create your own journey in an environment designed to be meaningful, rewarding and enriching.": "意義と成長を感じられる環境で、あなた自身のキャリアを築きましょう。"
@@ -172,7 +172,6 @@ Object.assign(jpText, {
   "Head Quarters": "本社",
   "Global Presence": "グローバル拠点",
   "India: Bangalore, Pune & Noida": "インド: バンガロール、プネー、ノイダ",
-  "Japan: Harumi Prime Square, Tokyo": "日本: 晴海プライムスクエア（東京）",
   "Singapore: Lip Hing Industrial Building": "シンガポール: Lip Hing Industrial Building",
   "Idea/Concept": "アイデア／構想",
   "Design": "設計",
