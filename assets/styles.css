@@ -5875,6 +5875,10 @@ html[lang="ja"] #about .about-copy h2 {
 }
 html[lang="ja"] #about .parent-stat span,
 html[lang="ja"] #about .about-unit { letter-spacing: .04em; text-transform: none; }
+html[lang="ja"] #about .about-lead {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 @media (max-width: 800px) {
   #about.about-band { padding-top: 40px; padding-bottom: 40px; }
   #about .about-layout { grid-template-columns: 1fr; gap: 22px; }
