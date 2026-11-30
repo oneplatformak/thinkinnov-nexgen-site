@@ -5,13 +5,12 @@ const pageContentEn = {
     intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The joint venture is new. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
-        "ThinkInnov-NexGen (KK) is the Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation, combining expertise in digital engineering, technology and business transformation.",
-        "The joint venture was established in 2026. The longer record belongs to the parent companies, not to the joint venture.",
-        "ThinkInnov Solutions, registered as ThinkInnov Solution Technologies Pvt. Ltd., brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
+        "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The longer record belongs to the parent companies.",
+        "ThinkInnov Solutions, whose registered name is ThinkInnov Solution Technologies Pvt. Ltd., brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
         "NEX-GEN Corporation brings 12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
         "Together, the parent companies support integrated digital engineering and technology, from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."
       ] },
-      { id: "principles", title: "Vision, Mission and Values", dark: true, cards: [
+      { id: "principles", title: "Vision, Mission and Values", cards: [
         ["Vision", "To Provide Innovative and Quality Solution to Enterprise Customers"],
         ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
         ["Values", "Head, Heart and Hand: clear thinking, commitment and disciplined execution for the customers, teams and work of the joint venture."]
@@ -26,38 +25,13 @@ const pageContentEn = {
         ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-founder & CEO", "https://www.linkedin.com/in/sabarid/"],
         ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Co-founder & Executive Director", ""]
       ] },
-      { id: "partnership", title: "", partnership: [
-        "ThinkInnov-NexGen in Japan",
-        "ThinkInnov-NexGen (TNJ) is an authorised Siemens license partner and a Siemens Expert Partner for Product Lifecycle Management, working with customers in Japan.",
-        "Key Value Drivers",
-        [
-          "Japan on-site Sales & Market Development and Customer Relationship",
-          "Bilingual PM / PMO / Bridge Engineer / Coordinators with offshore and on-site support",
-          "Pre-Sales Support & PoC Development",
-          "End-to-End Digital Thread / Digital Transformation Delivery combining the expertise of PLM, ERP and MES (Onsite & Offshore)",
-          "Expertise: MCAD, ECAD, Teamcenter, Mendix, SAP, Web/Mobile Tech, IIoT, MES, Cloud and AI."
-        ]
-      ] },
-      { id: "profile", title: "Company Profile", text: "ThinkInnov-NexGen is the 2026 joint venture of ThinkInnov Solutions and NEX-GEN Corporation. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years. The legal name of the joint venture is ThinkInnov Solution NEXGEN Technology KK. The brand name is ThinkInnov-NexGen. The website scope is Japan.", details: [
-        ["Legal name", "ThinkInnov Solution NEXGEN Technology KK"],
-        ["Brand", "ThinkInnov-NexGen"],
-        ["Website", `<a class="text-link inline" href="https://www.thinkinnovnexgen.co.jp/">www.thinkinnovnexgen.co.jp</a>`],
-        ["Co-founder & Chairman", "Mohan Govindasamy"],
-        ["Co-founder & CEO", "Rajeshkumar Sankarlingam"],
-        ["Co-founder & CEO", "Bala Sabari Dhandapani"],
-        ["Co-founder & Executive Director", "Sindhuja Jayaprakash"],
-        ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan"],
-        ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
-        ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
-        ["Global Presence", "India: Bangalore, Pune & Noida<br>Singapore: Lip Hing Industrial Building"]
-      ] },
     ]
   },
   plm: {
     title: "PLM For Everyone",
     kicker: "",
-    heroSubtitle: "Smart PLM Tools for Small Startups to Global Enterprises!",
-    intro: "Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises. PLM has often been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
+    heroSubtitle: "We believe that Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises.",
+    intro: "Traditionally, PLM has been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
     sections: [
       { id: "delivery", title: "How PLM can be delivered", text: "Choose the operating model that fits the team.", cards: [
         ["On premises", "Host, manage and support your PLM software with your IT team."],
@@ -102,12 +76,6 @@ const pageContentEn = {
         "Intelligence Center X, from Siemens, links the engineering, operations and business records a manufacturer already keeps. People and AI agents then work from that shared picture, instead of guessing from disconnected files.",
         "The point is to notice problems earlier and turn existing information into action, without building another separate store of data."
       ], outLink: ["Visit Siemens Intelligence Center X", "https://www.siemens.com/en-us/products/intelligence-center-x/"] },
-      { id: "benefits", title: "What changes", alt: true, cards: [
-        ["Smarter Decisions", "Connected product, plant and business context so a decision is based on the whole picture."],
-        ["Higher Productivity", "Less time spent hunting for the same facts across separate systems."],
-        ["Greater Agility", "Faster response when a change, a quality issue or a supply risk appears."],
-        ["Sustainable Growth", "Improvements that last because the knowledge stays with the work, not in one report."]
-      ] },
       { id: "workforce", title: "People + AI Intelligence = Smarter Workforce", dark: true, text: "People stay in charge. AI agents help with the connected work, and the result is a workforce that can see more and act sooner." }
     ]
   },
@@ -229,6 +197,7 @@ const pageContentEn = {
   careers: {
     title: "Careers",
     kicker: "ThinkInnov-NexGen (KK)",
+    bannerLine: "Build the Future. Shape What's Next. Be part of a team transforming ideas into intelligent engineering solutions.",
     intro: "ThinkInnov-NexGen (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
     sections: [
       { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solutions contributes PLM, product design, simulation and manufacturing experience. NEX-GEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
@@ -536,6 +505,8 @@ function renderPage() {
   document.body.dataset.descriptionJa = japanese.description || japanese.intro;
   document.body.dataset.path = "/page.html";
   document.body.dataset.query = JSON.stringify({ page: key });
+  document.body.classList.toggle("is-about-page", key === "about");
+  document.querySelectorAll("[data-page-link].is-active").forEach((link) => link.classList.remove("is-active"));
   document.querySelectorAll(`[data-page-link="${key}"]`).forEach((link) => link.classList.add("is-active"));
   const hero = document.getElementById("page-hero");
   if (hero) {
@@ -547,6 +518,12 @@ function renderPage() {
     kicker.hidden = !page.kicker;
     heading.textContent = page.title;
     heading.classList.toggle("visually-hidden", Boolean(page.bannerImage));
+    if (page.bannerLine) {
+      const line = document.createElement("p");
+      line.className = "page-banner-line";
+      line.textContent = page.bannerLine;
+      hero.querySelector(".container").appendChild(line);
+    }
     if (page.bannerImage) {
       const picture = document.createElement("picture");
       picture.className = "page-hero-photo";
@@ -566,7 +543,7 @@ function renderPage() {
       subtitle.className = "page-hero-sub";
       subtitle.textContent = page.heroSubtitle;
       hero.querySelector(".container").appendChild(subtitle);
-    } else if (page.intro && !page.bannerImage) {
+    } else if (page.intro && !page.bannerImage && !page.bannerLine) {
       const intro = document.createElement("p");
       intro.textContent = page.intro;
       hero.querySelector(".container").appendChild(intro);
