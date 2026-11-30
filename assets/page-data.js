@@ -50,14 +50,14 @@ const pageContentEn = {
         ["Head Office", "15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo 104-0053, Japan"],
         ["Phone", `<a href="tel:+81335258197">03-3525-8197</a>`],
         ["Map", `<a class="text-link inline" href="https://www.google.com/maps/search/?api=1&query=15F+Harumi+Prime+Square+2-1-40+Harumi+Chuo-ku+Tokyo" target="_blank" rel="noopener">View Map</a>`],
-        ["Branch Office", "Nagaoka - Japan<br>Coimbatore - India<br>Chennai - India<!-- TODO: confirm these locations. Website scope is Japan only. India and Singapore offices from the print card are intentionally not added. -->"]
+        ["Branch Office", "Nagaoka - Japan<br>Coimbatore - India<br>Chennai - India<!-- TODO(confirm): branch offices are Nagaoka, Coimbatore and Chennai until the client confirms the official list. -->"]
       ] },
     ]
   },
   plm: {
     title: "PLM For Everyone",
     kicker: "Smart PLM Tools",
-    intro: "Product lifecycle management is not tied to a single stage. It connects concept, design, simulation, manufacturing, service and real-world feedback so teams can reuse knowledge across the whole lifecycle. PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
+    intro: "Product lifecycle management is not tied to a single stage. It runs across the whole lifecycle, from concept to design, simulation, manufacturing, service and end of life, so teams can reuse knowledge at every stage. PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
     sections: [
       { id: "benefits", title: "Benefits of PLM", text: "PLM reduces time to market, improves quality and sustainability, increases efficiency and lowers costs by helping teams make informed decisions.", cards: [
         ["Interconnect", "Bring product and process information together so knowledge is no longer siloed across disconnected systems."],
@@ -99,13 +99,13 @@ const pageContentEn = {
     kicker: "Driving Digital",
     intro: "ThinkInnov-NexGen enables digital transformation with Product Data Maturity Model strategy, roadmap thinking and connected product data platforms.",
     sections: [
-      { title: "Product Data Maturity Model", text: "PDMM defines the maturity of product data managed by a company and helps create the PLM strategy and roadmap.", cards: [
+      { id: "pdmm", title: "Product Data Maturity Model", text: "PDMM defines the maturity of product data managed by a company and helps create the PLM strategy and roadmap.", cards: [
         ["PDMM L1", "System Definition: defines the data and information that must be collected or managed for the product."],
         ["PDMM L2", "System to Digital: structured and connected data management with a digital foundation."],
         ["PDMM L3", "Augmented Intelligence Platform: effective usage of existing product data to reduce time-to-market and cost."],
         ["PDMM L4", "Innovation Platform: engineering-powered predictive layer for the right feature mix of the product."]
       ] },
-      { title: "Digital Outcomes", alt: true, cards: [
+      { id: "outcomes", title: "Digital Outcomes", alt: true, cards: [
         ["Closed Loop Design", "Connect product data and quality feedback into a reusable digital thread."],
         ["Process Data", "Structure process knowledge so teams can make faster and better decisions."],
         ["Predictive Innovation", "Use augmented intelligence to identify patterns and improve product choices."]
@@ -145,7 +145,8 @@ const pageContentEn = {
         ["Mendix", "Low-code applications that connect product and enterprise processes.", "https://www.mendix.com/"],
         ["Product Verification", "Simulation and test used to verify product performance.", "https://www.siemens.com/en-us/products/simcenter/simulation-test/"],
         ["Simcenter", "Simulation and test software for predicting product performance.", "https://www.siemens.com/en-us/products/simcenter/"],
-        ["TC-SAP Integration", "Teamcenter to SAP integration (TC-ERP integration), so engineering and enterprise processes can share product information. Opens the Siemens Teamcenter page.", "https://www.siemens.com/en-us/products/teamcenter/"],
+        ["TC-SAP Integration", "Teamcenter to SAP integration, so engineering and enterprise processes can share product information. Opens the Siemens Teamcenter page.", "https://www.siemens.com/en-us/products/teamcenter/"],
+        ["TC-ERP Integration", "Teamcenter to enterprise resource planning integration (TC-ERP Integration). Opens the Siemens Teamcenter page.", "https://www.siemens.com/en-us/products/teamcenter/"],
         ["SAP", "SAP capability contributed through the joint venture, alongside PLM and enterprise integration.", "page.html?page=solutions#sap"],
         ["Cyber Security", "Industrial cybersecurity for connected products and operations.", "https://www.siemens.com/en-us/company/digital-transformation/cybersecurity/industrial-cybersecurity/"],
         ["Data Science & AI", "Industrial data and analytics used to improve product and operations decisions.", "https://www.siemens.com/en-us/products/insights-hub/"]
@@ -157,7 +158,7 @@ const pageContentEn = {
     kicker: "Industry PLM",
     intro: "Industry-specific PLM solutions tailored to accelerate innovation and digital transformation.",
     sections: [
-      { title: "PLM Industry Focus", cards: [
+      { id: "focus", title: "PLM Industry Focus", cards: [
         ["PLM for Component Manufacturers Infographic", "PLM foundations for component design, reuse and supplier collaboration."],
         ["Siemens SW PDM to PLM Infographic", "Move from product data management to connected PLM practices."],
         ["Teamcenter X for Aerospace & Defense infographic", "Cloud PLM workflows for regulated and complex aerospace and defense programs."],
@@ -201,12 +202,12 @@ const pageContentEn = {
     kicker: "ThinkInnov-NexGen (KK)",
     intro: "ThinkInnov-NexGen (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
     sections: [
-      { title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solution Technologies Pvt. Ltd. contributes PLM, product design, simulation and manufacturing experience. NEX-GEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
+      { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solution Technologies Pvt. Ltd. contributes PLM, product design, simulation and manufacturing experience. NEX-GEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
         ["Digital engineering", "Product design, engineering, simulation and manufacturing solutions."],
         ["PLM and adoption", "PLM, system integration and adoption so lifecycle knowledge can be reused."],
         ["Technology", "Software development, cloud, AI, IoT and SAP as part of the joint venture."]
       ] },
-      { title: "Openings", text: "Specific openings at ThinkInnov-NexGen (KK) will be announced soon. Share your interest and the team will respond when a matching role is confirmed.", jobs: [], cta: ["Specific openings will be announced soon.", "Share your interest"] }
+      { id: "openings", title: "Openings", text: "Specific openings at ThinkInnov-NexGen (KK) will be announced soon. Share your interest and the team will respond when a matching role is confirmed.", jobs: [], cta: ["Specific openings will be announced soon.", "Share your interest"] }
     ]
   },
   events: {
@@ -265,7 +266,7 @@ const cardIcons = [
 const descriptionsEn = {
   about: "ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen) is the 2026 Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation.",
   plm: "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback.",
-  services: "Consulting, implementation and sustenance support for PLM and digital engineering, from startup to enterprise.",
+  services: "Consulting, implementation and Sustenance Support for PLM and digital engineering, from startup to enterprise.",
   "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov-NexGen.",
   products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo.",
   solutions: "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity.",
@@ -288,21 +289,27 @@ const industryImages = [
 
 ];
 
+function anchorId(title) {
+  return String(title).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
 function renderProductCards(cards) {
   const japanese = window.getPreferredLanguage?.() === "jp";
-  return `<div class="product-grid page-product-grid">${cards.map(([title, body]) => {
-    const [markClass, markText] = productMarks[title] || ["nx", title.slice(0, 2)];
-    const href = productLinks[title] || "page.html?page=products";
+  const englishTitles = pageContentEn.products.sections[0].cards.map((card) => card[0]);
+  return `<div class="product-grid page-product-grid">${cards.map(([title, body], index) => {
+    const englishTitle = englishTitles[index] || title;
+    const [markClass, markText] = productMarks[englishTitle] || productMarks[title] || ["nx", title.slice(0, 2)];
+    const href = productLinks[englishTitle] || productLinks[title] || "page.html?page=products";
     const external = href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
-    const subtitle = japanese ? body : (productSubtitles[title] || body);
-    return `<a class="product-card" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${subtitle}</span></h3></a>`;
+    const subtitle = japanese ? body : (productSubtitles[englishTitle] || productSubtitles[title] || body);
+    return `<a class="product-card" id="${anchorId(englishTitle)}" href="${href}"${external} data-reveal><span class="product-mark ${markClass}">${markText}</span><h3>${title}<span>${subtitle}</span></h3></a>`;
   }).join("")}</div>`;
 }
 
 function renderSolutionCards(cards) {
+  const englishTitles = pageContentEn.solutions.sections[0].cards.map((card) => card[0]);
   return `<div class="solution-grid page-solution-grid">${cards.map(([title, body, href], index) => {
-    const hash = (href || "").split("#")[1];
-    const id = hash || `solution-${index + 1}`;
+    const id = anchorId(englishTitles[index] || title);
     const external = href && href.startsWith("http") ? ` target="_blank" rel="noopener"` : "";
     const tag = href ? "a" : "article";
     const attrs = href ? ` href="${href}"${external}` : "";
@@ -331,7 +338,8 @@ function renderCards(cards, pageKey) {
 }
 
 function renderServices(groups) {
-  return `<div class="services-board">${groups.map(([title, blocks], index) => `<article class="service-column" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3>${blocks.map(([label, items]) => `<div class="service-block"><h4>${label}</h4>${items.length ? `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : `<p class="service-note">Ongoing support after the system is in use.</p>`}</div>`).join("")}</article>`).join("")}</div>`;
+  const anchors = ["pre-implementation", "implementation", "post-implementation"];
+  return `<div class="services-board">${groups.map(([title, blocks], index) => `<article class="service-column" id="${anchors[index] || anchorId(title)}" data-reveal><span class="card-icon">${cardIcons[index % cardIcons.length]}</span><h3>${title}</h3>${blocks.map(([label, items]) => `<div class="service-block"><h4>${label}</h4>${items.length ? `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>` : `<p class="service-note">Ongoing support after the system is in use.</p>`}</div>`).join("")}</article>`).join("")}</div>`;
 }
 
 function renderDetails(details) {
@@ -345,7 +353,7 @@ function renderGallery(images) {
 function renderLeaders(leaders) {
   return `<div class="leadership-grid">${leaders.map(([image, name, role, href]) => {
     const external = href ? ` target="_blank" rel="noopener"` : "";
-    const todo = href ? "" : `<!-- TODO: replace with a confirmed LinkedIn URL for ${name}. -->`;
+    const todo = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
     const photo = href
       ? `<a class="leader-photo" href="${href}"${external}>${framedImage(image, name)}</a>`
       : `<div class="leader-photo">${framedImage(image, name)}</div>`;

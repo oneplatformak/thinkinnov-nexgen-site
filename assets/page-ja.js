@@ -40,12 +40,12 @@ window.localizePage = function localizePage(jp) {
   const profileLabels = ["法的名称", "ブランド", "設立", "ウェブサイト", "共同創業者 兼 CEO", "共同創業者 兼 Chairman", "共同創業者", "エグゼクティブディレクター", "本社", "電話", "地図", "支社"];
   jp.about.sections[5].details.forEach((row, index) => { row[0] = profileLabels[index] || row[0]; });
   jp.about.sections[5].details[8][1] = "〒104-0053 東京都中央区晴海2-1-40 晴海プライムスクエア15階";
-  jp.about.sections[5].details[11][1] = "長岡（日本）<br>コインバトール（インド）<br>チェンナイ（インド）<!-- TODO: confirm these locations. Website scope is Japan only. India and Singapore offices from the print card are intentionally not added. -->";
+  jp.about.sections[5].details[11][1] = "長岡（日本）<br>コインバトール（インド）<br>チェンナイ（インド）<!-- TODO(confirm): branch offices are Nagaoka, Coimbatore and Chennai until the client confirms the official list. -->";
 
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。構想、設計、製造、サービス、フィードバックをつなぎます。";
   jp.plm.title = "誰でも使えるPLM";
   jp.plm.kicker = "PLMツール";
-  jp.plm.intro = "製品ライフサイクル管理は一つの工程に限りません。構想、設計、シミュレーション、製造、サービス、実使用のフィードバックをつなぎ、知識を再活用できるようにします。小規模な企業からグローバル企業まで使えるべきものです。";
+  jp.plm.intro = "製品ライフサイクル管理は一つの工程に限りません。構想から設計、シミュレーション、製造、サービス、使用終了までを貫き、各段階の知識を再活用します。小規模な企業からグローバル企業まで使えるべきものです。";
   jp.plm.sections[0].title = "PLMの利点";
   jp.plm.sections[0].text = "PLMは、判断に必要な情報を整え、市場投入までの時間、品質、持続性、効率、コストの改善を支えます。";
   jp.plm.sections[0].cards = [
