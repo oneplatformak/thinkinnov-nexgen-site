@@ -94,7 +94,7 @@ const pageContentEn = {
     kicker: "Consulting to Adoption",
     intro: "From startup to enterprise, ThinkInnov-NexGen guides teams to the right software solution, manages implementation and supports adoption.",
     sections: [
-      { title: "Services", text: "Structured consulting, implementation and sustaining services grouped for easier reading.", services: [
+      { title: "Services", text: "", services: [
         ["Pre-Implementation", [["Consulting", ["Strategic business consulting", "Business process re-engineering", "Solution evaluation consulting"]], ["Sales", ["Solution Mapping", "Service Positioning", "Proof of concepts"]], ["State-Of-Art", ["Cloud Transition & Upgrades", "User Enablement by Training"]]]],
         ["Implementation", [["Development", ["Solution Architecting", "Technical Architecting", "Project Management", "Customization", "Configuration"]], ["Performance Optimization", ["Performance Tuning"]], ["Infrastructure Management", ["Deployment Architecture", "System Setup"]]]],
         ["Post-Implementation", [["Sustenance Support", []], ["Support", ["L1 support", "L2 support", "L3 support"]], ["Enhancements", ["Requirement Analysis", "Design", "Development", "UAT", "Production Development"]]]]
@@ -121,8 +121,8 @@ const pageContentEn = {
   },
   products: {
     title: "Products",
-    kicker: "Siemens Portfolio",
-    intro: "Siemens products for design, simulation, lifecycle management, manufacturing and low-code delivery. Names follow current Siemens Designcenter naming.",
+    kicker: "",
+    intro: "Siemens products for design, simulation, lifecycle management, manufacturing and low-code delivery.",
     sections: [
       { title: "Catalogue of Products", cards: [
         ["Designcenter NX", "Advanced design solutions for modern product engineering."],
@@ -506,7 +506,9 @@ function renderPage() {
   const hero = document.getElementById("page-hero");
   if (hero) {
     hero.classList.toggle("is-compact", key === "plm");
-    hero.querySelector(".page-kicker").textContent = page.kicker;
+    const kicker = hero.querySelector(".page-kicker");
+    kicker.textContent = page.kicker || "";
+    kicker.hidden = !page.kicker;
     hero.querySelector("h1").textContent = page.title;
     if (page.intro) {
       const intro = document.createElement("p");
