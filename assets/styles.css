@@ -22,15 +22,13 @@
   font-weight: 700;
   font-display: swap;
   src: url("fonts/nunito-sans-700.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
   font-family: "Nunito Sans";
   font-style: normal;
   font-weight: 800;
   font-display: swap;
-  src: url("fonts/nunito-sans-700.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url("fonts/nunito-sans-800.woff2") format("woff2");
 }
 
 * { box-sizing: border-box; }
@@ -2393,7 +2391,7 @@ button,
 
 :root {
   --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
-  --heading-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+  --heading-font: "Nunito Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
 }
 
 .visually-hidden {
@@ -4622,7 +4620,31 @@ html[lang="ja"] .siemens-credentials p {
 
 /* One content column: header, hero, sections and footer share the same edges. */
 h1, h2, h3, .section-head p { text-wrap: balance; }
-h1, h2, h3, .siemens-kicker, .page-kicker, .footer-heading { font-family: var(--heading-font); }
+h1, h2, h3, .siemens-kicker, .page-kicker, .footer-heading {
+  font-family: var(--heading-font);
+  letter-spacing: 0.02em;
+  word-spacing: 0.08em;
+}
+html[lang="ja"] h1,
+html[lang="ja"] h2,
+html[lang="ja"] h3,
+html[lang="ja"] .siemens-kicker {
+  letter-spacing: 0.04em;
+  word-spacing: 0.02em;
+  line-height: 1.45;
+}
+@media (min-width: 1101px) {
+  .product-showcase .product-grid > .product-card:last-child,
+  .page-product-grid > .product-card:last-child { grid-column: 2; }
+}
+@media (max-width: 1100px) and (min-width: 821px) {
+  .product-showcase .product-grid > .product-card:last-child,
+  .page-product-grid > .product-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 11px);
+    justify-self: center;
+  }
+}
 .grid,
 .product-grid,
 .solution-grid,
@@ -4660,7 +4682,8 @@ h1, h2, h3, .siemens-kicker, .page-kicker, .footer-heading { font-family: var(--
   font-family: var(--heading-font);
   font-weight: 800;
   font-size: clamp(46px, 5vw, 72px);
-  letter-spacing: 0;
+  letter-spacing: 0.015em;
+  word-spacing: 0.06em;
   line-height: 1.16;
   text-shadow: 0 2px 0 rgba(0, 0, 0, .22), 0 14px 32px rgba(0, 0, 0, .42);
 }

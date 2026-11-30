@@ -56,33 +56,36 @@ const pageContentEn = {
   plm: {
     title: "PLM For Everyone",
     kicker: "Smart PLM Tools",
-    intro: "Product lifecycle management is not tied to a single stage. It runs across the whole lifecycle, from concept to design, simulation, manufacturing, service and end of life, so teams can reuse knowledge at every stage. PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.",
+    intro: "Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises. PLM has often been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
     sections: [
-      { id: "delivery", title: "How PLM can be delivered", text: "PLM should be accessible to businesses of every size, from small startups and micro-industries to global enterprises.", cards: [
+      { id: "delivery", title: "How PLM can be delivered", text: "Choose the operating model that fits the team.", cards: [
         ["On premises", "Host, manage and support your PLM software with your IT team."],
         ["On cloud", "Choose your cloud provider, managed by your IT team."],
         ["On cloud, SaaS by Siemens", "Get started quickly using software as a service. Operation, maintenance and upgrades are included."]
       ] },
-      { id: "benefits", title: "Benefits of PLM", text: "PLM reduces time to market, improves quality and sustainability, increases efficiency and lowers costs by helping teams make informed decisions.", cards: [
-        ["Interconnect", "Bring product and process information together so knowledge is no longer siloed across disconnected systems."],
-        ["Synchronize", "Help stakeholders find, share, reuse and automate product data and processes."],
-        ["Integrate", "Connect systems and sub-systems to avoid late-stage problems and build accurate definitions earlier."],
-        ["Collaborate", "Enable cross-domain collaboration to accelerate innovation and decision-making."]
+      { id: "benefits", title: "Benefits of PLM", text: "With PLM software, you can reduce time to market, improve quality and sustainability, increase efficiency and reduce costs by making more informed decisions.", cards: [
+        ["Interconnect", "Bring together product and process information so knowledge is no longer siloed in separate systems and databases."],
+        ["Synchronize", "Help stakeholders find, share and reuse product data, and synchronize and automate processes."],
+        ["Integrate", "Integrate systems and sub-systems to avoid late-stage problems and create an accurate product definition the first time."],
+        ["Collaborate", "Enable collaboration across domains and teams so the business can handle complexity, make product decisions and accelerate innovation."]
       ] },
-      { id: "business-size", title: "Solutions for Every Business Size", alt: true, cards: [
-        ["Startups", "Organize product data, facilitate collaboration, ensure quality and track everything from the beginning."],
-        ["SMBs", "Simplify data management, enhance communication and accelerate time to market."],
-        ["Enterprises", "Gain end-to-end visibility, global collaboration, compliance, risk control and innovation at scale."]
+      { id: "journey", title: "Streamline Your Product Development Journey", text: "A PLM solution can drive innovation, improve collaboration and enhance product quality. From startups to global enterprises, it helps manage the product journey from concept to market." },
+      { id: "choose", title: "Why Choose PLM?", alt: true, text: "Speed up time to market. Reduce operational costs. Improve resource efficiency." },
+      { id: "business-size", title: "PLM Solutions for Every Business Size", cards: [
+        ["Startups", "Organize product data, facilitate collaboration, ensure product quality and track everything."],
+        ["Small and medium-sized businesses", "Simplify data management, enhance communication and accelerate time to market."],
+        ["Enterprises", "End-to-end visibility, global collaboration, compliance and risk management, and innovation at scale."]
       ] },
-      { id: "npd", title: "New Product Development Process", cards: [
-        ["Structured Ideation", "Capture and manage ideas with a repeatable path toward product decisions."],
-        ["Collaborative Design", "Give teams shared spaces for design, review and product definition."],
-        ["Real-Time Tracking", "Track milestones, quality controls and commercialization readiness."]
+      { id: "npd", title: "New Product Development Process", text: "PLM for Everyone is meant to guide new product development from ideation to commercialization, with a more collaborative, organized and streamlined approach.", cards: [
+        ["Structured Ideation Tools", "Capture and manage ideas with a repeatable path toward product decisions."],
+        ["Collaborative Design Spaces", "Give teams shared spaces for design, review and product definition."],
+        ["Real-Time Project Tracking", "Track milestones and commercialization readiness."],
+        ["Quality Control", "Comprehensive quality control through the development process."]
       ] },
-      { id: "why", title: "Why ThinkInnov-NexGen for PLM", dark: true, cards: [
-        ["Implementation Expertise", "Tailored PLM implementation and integration for your industry and operating model."],
-        ["Business Benefits", "Faster time to market, improved quality, cost reduction, innovation and regulatory compliance."],
-        ["Better Collaboration", "Real-time information sharing, task management and streamlined communication across functions."]
+      { id: "why", title: "Why ThinkInnov-NexGen for PLM", dark: true, text: "Whether the work is a first product or a complex global operation, the approach is to fit the operating model and deliver better products, faster.", cards: [
+        ["Implementation and integration", "Tailored PLM for the industry and the existing process, including integration with ERP, CAD and other business systems, with accurate data through the lifecycle."],
+        ["Business benefits", "Faster time to market, improved product quality, cost reduction, innovation, regulatory compliance, cost control and supply-chain collaboration."],
+        ["Collaboration and communication", "Cross-functional collaboration, real-time information sharing, and task management so teams stay aligned."]
       ] }
     ]
   },
