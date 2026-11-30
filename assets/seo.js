@@ -7,7 +7,7 @@ window.SITE_ORIGIN = "https://oneplatformak.github.io/thinkinnov-nexgen-site";
     "@type": ["Organization", "LocalBusiness"],
     name: "ThinkInnov Solution NEXGEN Technology KK",
     alternateName: ["ThinkInnov-NexGen", "ThinkInnov-NexGen (KK)", "TNJ"],
-    url: "https://www.thinkinnovnexgen.co.jp/",
+    url: "https://thinkinnovnexgen.co.jp/",
     image: `${window.SITE_ORIGIN}/assets/og-cover.jpg`,
     logo: `${window.SITE_ORIGIN}/assets/thinkinnov-nexgen-logo.svg`,
     email: "info@thinkinnovnexgen.com",
@@ -51,24 +51,40 @@ window.setPageMeta = function setPageMeta({ title, description, path, query }) {
   if (title) document.title = title;
   const described = document.querySelector('meta[name="description"]');
   if (described && description) described.setAttribute("content", description);
-  const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) canonical.setAttribute("href", url.href);
-  const assign = (selector, attr, value) => {
-    const node = document.querySelector(selector);
-    if (node && value) node.setAttribute(attr, value);
+  const ensureLink = (rel, hreflang) => {
+    const selector = hreflang
+      ? `link[rel="${rel}"][hreflang="${hreflang}"]`
+      : `link[rel="${rel}"]:not([hreflang])`;
+    let node = document.querySelector(selector);
+    if (!node) {
+      node = document.createElement("link");
+      node.rel = rel;
+      if (hreflang) node.hreflang = hreflang;
+      document.head.appendChild(node);
+    }
+    return node;
   };
-  assign('meta[property="og:title"]', "content", title);
-  assign('meta[property="og:description"]', "content", description);
-  assign('meta[property="og:url"]', "content", url.href);
-  assign('meta[property="og:locale"]', "content", lang === "ja" ? "ja_JP" : "en");
-  assign('meta[name="twitter:title"]', "content", title);
-  assign('meta[name="twitter:description"]', "content", description);
-  document.querySelectorAll('link[rel="alternate"]').forEach((link) => {
-    const code = link.getAttribute("hreflang");
-    if (code === "en") link.href = en.href;
-    if (code === "ja") link.href = ja.href;
-    if (code === "x-default") link.href = neutral.href;
-  });
+  const ensureMeta = (property) => {
+    let node = document.querySelector(`meta[property="${property}"]`);
+    if (!node) {
+      node = document.createElement("meta");
+      node.setAttribute("property", property);
+      document.head.appendChild(node);
+    }
+    return node;
+  };
+  ensureLink("canonical").href = url.href;
+  ensureMeta("og:title").setAttribute("content", title || "");
+  ensureMeta("og:description").setAttribute("content", description || "");
+  ensureMeta("og:url").setAttribute("content", url.href);
+  ensureMeta("og:locale").setAttribute("content", lang === "ja" ? "ja_JP" : "en");
+  const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+  const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+  if (twitterTitle && title) twitterTitle.setAttribute("content", title);
+  if (twitterDescription && description) twitterDescription.setAttribute("content", description);
+  ensureLink("alternate", "en").href = en.href;
+  ensureLink("alternate", "ja").href = ja.href;
+  ensureLink("alternate", "x-default").href = neutral.href;
 };
 
 window.refreshPageMeta = function refreshPageMeta() {
