@@ -317,8 +317,6 @@ let heroUserPaused = false;
 let heroHoverPaused = false;
 let heroHiddenPaused = false;
 const heroDelay = 6000;
-const heroOpenDelay = 1000;
-let heroAwaitingOpen = true;
 function hydrateHeroPicture(picture) {
   if (!picture || picture.dataset.heroReady === "1") return;
   picture.dataset.heroReady = "1";
@@ -368,22 +366,15 @@ function stopHero() {
   if (heroTimer) window.clearTimeout(heroTimer);
   heroTimer = 0;
 }
-function openingHeroIndex() {
-  const index = heroSlides.findIndex((slide) => slide.dataset.slide === "1");
-  return index >= 0 ? index : 0;
-}
 function startHero() {
   stopHero();
   if (prefersReduced || heroUserPaused || heroHoverPaused || heroHiddenPaused || heroSlides.length < 2) return;
-  const wait = heroAwaitingOpen ? heroOpenDelay : heroDelay;
   heroTimer = window.setTimeout(() => {
-    heroAwaitingOpen = false;
     showHeroSlide(heroIndex + 1);
     startHero();
-  }, wait);
+  }, heroDelay);
 }
 function moveHero(index) {
-  heroAwaitingOpen = false;
   showHeroSlide(index);
   startHero();
 }
@@ -432,7 +423,7 @@ navToggle?.setAttribute("aria-controls", "mobile-drawer");
 document.querySelectorAll(".more-toggle").forEach((button) => button.setAttribute("aria-haspopup", "menu"));
 document.querySelectorAll(".quote-mark").forEach((node) => node.setAttribute("aria-hidden", "true"));
 preloadHeroPictures();
-if (heroSlides.length) showHeroSlide(openingHeroIndex());
+if (heroSlides.length) showHeroSlide(0);
 requestAnimationFrame(() => heroSlider?.classList.add("is-live"));
 startHero();
 
