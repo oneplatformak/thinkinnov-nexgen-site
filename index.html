@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <link rel="preload" as="image" href="assets/hero/slide1-engineering-innovation-1672.avif" type="image/avif" imagesrcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 800px)" href="assets/hero/slide1-engineering-innovation-640.avif" imagesrcset="assets/hero/slide1-engineering-innovation-640.avif 640w, assets/hero/slide1-engineering-innovation-960.avif 960w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(min-width: 801px)" href="assets/hero/slide1-engineering-innovation-1672.avif" imagesrcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" imagesizes="100vw">
   <title>ThinkInnov-NexGen | ThinkInnov Solution NEXGEN Technology KK</title>
   <meta name="description" content="Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture for PLM and digital engineering.">
   <link rel="canonical" href="https://oneplatformak.github.io/thinkinnov-nexgen-site/?lang=en">
@@ -27,6 +28,30 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
+  <style>
+    :root { --header-h: 72px; }
+    @media (max-width: 1023px) { :root { --header-h: 60px; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f4ef; color: #071017; }
+    img { max-width: 100%; display: block; }
+    .loader { display: none; }
+    .site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: #fff; }
+    .nav-shell { height: 100%; display: flex; align-items: center; padding: 0 16px; }
+    .site-header .brand img { height: 56px; width: auto; }
+    @media (max-width: 1023px) {
+      .site-header .main-nav, .site-header .nav-actions, .site-header .more-item { display: none; }
+      .site-header .brand img { height: 40px; }
+    }
+    .hero.hero-slider { position: relative; height: clamp(540px, 52vw, 700px); overflow: hidden; background: #06131b; color: #fff; }
+    @media (max-width: 768px) {
+      .hero.hero-slider { height: min(620px, calc(100svh - var(--header-h))); }
+    }
+    .hero-media, .hero-media img, .hero-scrim { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero-media img { object-fit: cover; }
+    .hero-scrim { background: linear-gradient(90deg, rgba(6,19,27,.84) 0%, rgba(6,19,27,.2) 55%, rgba(6,19,27,0) 78%); }
+    .hero-inner { position: relative; z-index: 2; }
+    h1 { margin: 0; }
+  </style>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body data-title-en="ThinkInnov-NexGen | ThinkInnov Solution NEXGEN Technology KK" data-title-ja="ThinkInnov-NexGen | 日本のPLMとデジタルエンジニアリング" data-description-en="ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen) was established in 2026 as the Japan joint venture of ThinkInnov Solution Technologies Pvt. Ltd. and NEX-GEN Corporation." data-description-ja="ThinkInnov Solution NEXGEN Technology KK（ThinkInnov-NexGen）は、ThinkInnov Solution Technologies Pvt. Ltd.とNEX-GEN Corporationによる、2026年設立の日本合弁会社です。" data-path="/" data-query="{}">
@@ -185,9 +210,11 @@
       <p class="visually-hidden" id="hero-live" aria-live="polite"></p>
       <div class="hero-slide is-active" data-slide="1" aria-roledescription="slide">
         <picture class="hero-media">
+          <source media="(max-width: 800px)" type="image/avif" srcset="assets/hero/slide1-engineering-innovation-640.avif 640w, assets/hero/slide1-engineering-innovation-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" srcset="assets/hero/slide1-engineering-innovation-640.webp 640w, assets/hero/slide1-engineering-innovation-960.webp 960w" sizes="100vw">
           <source type="image/avif" srcset="assets/hero/slide1-engineering-innovation-960.avif 960w, assets/hero/slide1-engineering-innovation-1672.avif 1672w" sizes="100vw">
           <source type="image/webp" srcset="assets/hero/slide1-engineering-innovation-960.webp 960w, assets/hero/slide1-engineering-innovation-1672.webp 1672w" sizes="100vw">
-          <img src="assets/hero/slide1-engineering-innovation-1672.jpg" srcset="assets/hero/slide1-engineering-innovation-960.jpg 960w, assets/hero/slide1-engineering-innovation-1672.jpg 1672w" sizes="100vw" alt="Engineers reviewing a turbine design in a Tokyo studio, with Tokyo Tower beyond the windows" width="1672" height="941" fetchpriority="high" decoding="async">
+          <img src="assets/hero/slide1-engineering-innovation-960.jpg" srcset="assets/hero/slide1-engineering-innovation-640.jpg 640w, assets/hero/slide1-engineering-innovation-960.jpg 960w, assets/hero/slide1-engineering-innovation-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Engineers reviewing a turbine design in a Tokyo studio, with Tokyo Tower beyond the windows" width="1672" height="941" fetchpriority="high">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -202,10 +229,12 @@
         </div>
       </div>
       <div class="hero-slide" data-slide="2" aria-roledescription="slide">
-        <picture class="hero-media">
-          <source type="image/avif" srcset="assets/hero/slide2-digital-engineering-960.avif 960w, assets/hero/slide2-digital-engineering-1672.avif 1672w" sizes="100vw">
-          <source type="image/webp" srcset="assets/hero/slide2-digital-engineering-960.webp 960w, assets/hero/slide2-digital-engineering-1672.webp 1672w" sizes="100vw">
-          <img src="assets/hero/slide2-digital-engineering-1672.jpg" srcset="assets/hero/slide2-digital-engineering-960.jpg 960w, assets/hero/slide2-digital-engineering-1672.jpg 1672w" sizes="100vw" alt="Engineers inspecting an electric vehicle battery pack in front of simulation screens" width="1672" height="941" decoding="async">
+        <picture class="hero-media" data-hero-defer>
+          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide2-digital-engineering-640.avif 640w, assets/hero/slide2-digital-engineering-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide2-digital-engineering-640.webp 640w, assets/hero/slide2-digital-engineering-960.webp 960w" sizes="100vw">
+          <source type="image/avif" data-srcset="assets/hero/slide2-digital-engineering-960.avif 960w, assets/hero/slide2-digital-engineering-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" data-srcset="assets/hero/slide2-digital-engineering-960.webp 960w, assets/hero/slide2-digital-engineering-1672.webp 1672w" sizes="100vw">
+          <img data-src="assets/hero/slide2-digital-engineering-960.jpg" data-srcset="assets/hero/slide2-digital-engineering-640.jpg 640w, assets/hero/slide2-digital-engineering-960.jpg 960w, assets/hero/slide2-digital-engineering-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Engineers inspecting an electric vehicle battery pack in front of simulation screens" width="1672" height="941">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -220,10 +249,12 @@
         </div>
       </div>
       <div class="hero-slide" data-slide="3" aria-roledescription="slide">
-        <picture class="hero-media">
-          <source type="image/avif" srcset="assets/hero/slide3-smart-manufacturing-960.avif 960w, assets/hero/slide3-smart-manufacturing-1672.avif 1672w" sizes="100vw">
-          <source type="image/webp" srcset="assets/hero/slide3-smart-manufacturing-960.webp 960w, assets/hero/slide3-smart-manufacturing-1672.webp 1672w" sizes="100vw">
-          <img src="assets/hero/slide3-smart-manufacturing-1672.jpg" srcset="assets/hero/slide3-smart-manufacturing-960.jpg 960w, assets/hero/slide3-smart-manufacturing-1672.jpg 1672w" sizes="100vw" alt="Robotic arms welding a car body on an automotive assembly line" width="1672" height="941" decoding="async">
+        <picture class="hero-media" data-hero-defer>
+          <source media="(max-width: 800px)" type="image/avif" data-srcset="assets/hero/slide3-smart-manufacturing-640.avif 640w, assets/hero/slide3-smart-manufacturing-960.avif 960w" sizes="100vw">
+          <source media="(max-width: 800px)" type="image/webp" data-srcset="assets/hero/slide3-smart-manufacturing-640.webp 640w, assets/hero/slide3-smart-manufacturing-960.webp 960w" sizes="100vw">
+          <source type="image/avif" data-srcset="assets/hero/slide3-smart-manufacturing-960.avif 960w, assets/hero/slide3-smart-manufacturing-1672.avif 1672w" sizes="100vw">
+          <source type="image/webp" data-srcset="assets/hero/slide3-smart-manufacturing-960.webp 960w, assets/hero/slide3-smart-manufacturing-1672.webp 1672w" sizes="100vw">
+          <img data-src="assets/hero/slide3-smart-manufacturing-960.jpg" data-srcset="assets/hero/slide3-smart-manufacturing-640.jpg 640w, assets/hero/slide3-smart-manufacturing-960.jpg 960w, assets/hero/slide3-smart-manufacturing-1672.jpg 1672w" sizes="(max-width: 800px) 100vw, 100vw" alt="Robotic arms welding a car body on an automotive assembly line" width="1672" height="941">
         </picture>
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-inner">
@@ -384,53 +415,53 @@
         <div class="section-head center" data-reveal><h2>Our Key Customers</h2><p>Trusted by product-led teams across automotive, aerospace, energy, electrical and manufacturing industries.</p><button class="motion-pause" type="button" aria-pressed="false" aria-label="Pause motion" data-motion="#customer-marquee"><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"></rect><rect x="14" y="5" width="4" height="14" rx="1"></rect></svg><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></button></div>
         <div class="customer-marquee" id="customer-marquee" data-reveal aria-label="Our key customers">
           <div class="customer-track">
-            <span class="customer-logo"><img data-src="assets/customers/MT1.webp" alt="Mahindra" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Mahindra</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/ada.webp" alt="ADA" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>ADA</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/swaraj.webp" alt="Swaraj" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Swaraj</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/agnikul.webp" alt="Agnikul" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Agnikul</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/escorts.webp" alt="Escorts" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Escorts</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/sonalika.webp" alt="Sonalika International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Sonalika</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/lennox.webp" alt="Lennox International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Lennox</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/br.webp" alt="BR" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BR</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/sts.webp" alt="STS" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>STS</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/honeywell.webp" alt="Honeywell" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Honeywell</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/hal.webp" alt="HAL" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>HAL</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/bae.webp" alt="BAE Systems" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BAE Systems</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/suv.webp" alt="SUV" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>SUV</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/ola.webp" alt="Ola" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Ola</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/vf.webp" alt="VinFast" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>VinFast</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/indpro.webp" alt="Indpro" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Indpro</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/luminous.webp" alt="Luminous" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Luminous</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/simple_energy.webp" alt="Simple Energy" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Simple Energy</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/kripya.webp" alt="Kripya" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Kripya</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/exide.webp" alt="Exide" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Exide</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/bryka.webp" alt="Bryka" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Bryka</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"MT1.webp" alt="Mahindra" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Mahindra</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ada.webp" alt="ADA" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>ADA</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"swaraj.webp" alt="Swaraj" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Swaraj</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"agnikul.webp" alt="Agnikul" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Agnikul</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"escorts.webp" alt="Escorts" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Escorts</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sonalika.webp" alt="Sonalika International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Sonalika</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"lennox.webp" alt="Lennox International" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Lennox</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"br.webp" alt="BR" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BR</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sts.webp" alt="STS" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>STS</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"honeywell.webp" alt="Honeywell" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Honeywell</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"hal.webp" alt="HAL" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>HAL</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bae.webp" alt="BAE Systems" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>BAE Systems</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"suv.webp" alt="SUV" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>SUV</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ola.webp" alt="Ola" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Ola</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"vf.webp" alt="VinFast" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>VinFast</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"indpro.webp" alt="Indpro" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Indpro</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"luminous.webp" alt="Luminous" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Luminous</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"simple_energy.webp" alt="Simple Energy" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Simple Energy</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"kripya.webp" alt="Kripya" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Kripya</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"exide.webp" alt="Exide" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Exide</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bryka.webp" alt="Bryka" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><b hidden>Bryka</b></span>
             <span class="customer-logo is-text"><b>LMW</b></span>
             <span class="customer-logo is-text"><b>Bull Machines</b></span>
             <span class="customer-logo is-text"><b>SMT</b></span>
           </div>
           <div class="customer-track" aria-hidden="true">
-            <span class="customer-logo"><img data-src="assets/customers/MT1.webp" alt="" loading="lazy"><b hidden>Mahindra</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/ada.webp" alt="" loading="lazy"><b hidden>ADA</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/swaraj.webp" alt="" loading="lazy"><b hidden>Swaraj</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/agnikul.webp" alt="" loading="lazy"><b hidden>Agnikul</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/escorts.webp" alt="" loading="lazy"><b hidden>Escorts</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/sonalika.webp" alt="" loading="lazy"><b hidden>Sonalika</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/lennox.webp" alt="" loading="lazy"><b hidden>Lennox</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/br.webp" alt="" loading="lazy"><b hidden>BR</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/sts.webp" alt="" loading="lazy"><b hidden>STS</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/honeywell.webp" alt="" loading="lazy"><b hidden>Honeywell</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/hal.webp" alt="" loading="lazy"><b hidden>HAL</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/bae.webp" alt="" loading="lazy"><b hidden>BAE Systems</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/suv.webp" alt="" loading="lazy"><b hidden>SUV</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/ola.webp" alt="" loading="lazy"><b hidden>Ola</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/vf.webp" alt="" loading="lazy"><b hidden>VinFast</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/indpro.webp" alt="" loading="lazy"><b hidden>Indpro</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/luminous.webp" alt="" loading="lazy"><b hidden>Luminous</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/simple_energy.webp" alt="" loading="lazy"><b hidden>Simple Energy</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/kripya.webp" alt="" loading="lazy"><b hidden>Kripya</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/exide.webp" alt="" loading="lazy"><b hidden>Exide</b></span>
-            <span class="customer-logo"><img data-src="assets/customers/bryka.webp" alt="" loading="lazy"><b hidden>Bryka</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"MT1.webp" alt="" loading="lazy"><b hidden>Mahindra</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ada.webp" alt="" loading="lazy"><b hidden>ADA</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"swaraj.webp" alt="" loading="lazy"><b hidden>Swaraj</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"agnikul.webp" alt="" loading="lazy"><b hidden>Agnikul</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"escorts.webp" alt="" loading="lazy"><b hidden>Escorts</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sonalika.webp" alt="" loading="lazy"><b hidden>Sonalika</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"lennox.webp" alt="" loading="lazy"><b hidden>Lennox</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"br.webp" alt="" loading="lazy"><b hidden>BR</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"sts.webp" alt="" loading="lazy"><b hidden>STS</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"honeywell.webp" alt="" loading="lazy"><b hidden>Honeywell</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"hal.webp" alt="" loading="lazy"><b hidden>HAL</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bae.webp" alt="" loading="lazy"><b hidden>BAE Systems</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"suv.webp" alt="" loading="lazy"><b hidden>SUV</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"ola.webp" alt="" loading="lazy"><b hidden>Ola</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"vf.webp" alt="" loading="lazy"><b hidden>VinFast</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"indpro.webp" alt="" loading="lazy"><b hidden>Indpro</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"luminous.webp" alt="" loading="lazy"><b hidden>Luminous</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"simple_energy.webp" alt="" loading="lazy"><b hidden>Simple Energy</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"kripya.webp" alt="" loading="lazy"><b hidden>Kripya</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"exide.webp" alt="" loading="lazy"><b hidden>Exide</b></span>
+            <span class="customer-logo"><img width="112" height="28" data-src="assets/customers/"bryka.webp" alt="" loading="lazy"><b hidden>Bryka</b></span>
             <span class="customer-logo is-text"><b>LMW</b></span>
             <span class="customer-logo is-text"><b>Bull Machines</b></span>
             <span class="customer-logo is-text"><b>SMT</b></span>

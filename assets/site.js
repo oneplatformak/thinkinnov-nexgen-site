@@ -10,7 +10,10 @@ const lazyObserver = new IntersectionObserver((entries) => {
   });
 }, { rootMargin: "120px" });
 window.addEventListener("load", () => {
-  document.querySelectorAll("img[data-src]").forEach((image) => lazyObserver.observe(image));
+  document.querySelectorAll("img[data-src]").forEach((image) => {
+    if (image.closest("[data-hero-defer]")) return;
+    lazyObserver.observe(image);
+  });
 });
 
 const navToggle = document.querySelector(".nav-toggle");
@@ -313,9 +316,21 @@ let heroIndex = 0;
 let heroTimer = 0;
 let heroUserPaused = false;
 let heroHoverPaused = false;
+function hydrateHeroPicture(picture) {
+  if (!picture || picture.dataset.heroReady === "1") return;
+  picture.dataset.heroReady = "1";
+  picture.querySelectorAll("[data-srcset]").forEach((node) => {
+    node.setAttribute("srcset", node.getAttribute("data-srcset"));
+  });
+  const image = picture.querySelector("img[data-src]");
+  if (!image) return;
+  if (image.dataset.srcset) image.srcset = image.dataset.srcset;
+  image.src = image.dataset.src;
+}
 function showHeroSlide(index) {
   if (!heroSlides.length) return;
   heroIndex = (index + heroSlides.length) % heroSlides.length;
+  hydrateHeroPicture(heroSlides[heroIndex]?.querySelector("picture[data-hero-defer]"));
   const jp = window.getPreferredLanguage?.() === "jp";
   heroSlides.forEach((slide, itemIndex) => {
     const active = itemIndex === heroIndex;
@@ -391,6 +406,11 @@ document.querySelectorAll(".more-toggle").forEach((button) => button.setAttribut
 document.querySelectorAll(".quote-mark").forEach((node) => node.setAttribute("aria-hidden", "true"));
 if (heroSlides.length) showHeroSlide(0);
 requestAnimationFrame(() => heroSlider?.classList.add("is-live"));
+window.addEventListener("load", () => {
+  window.setTimeout(() => {
+    document.querySelectorAll("picture[data-hero-defer]").forEach(hydrateHeroPicture);
+  }, 9000);
+}, { once: true });
 startHero();
 
 const quoteCarousel = document.querySelector(".quote-carousel");

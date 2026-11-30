@@ -4251,19 +4251,20 @@ section[id],
   inset: 0;
   display: block;
   opacity: 0;
-  visibility: visible;
+  visibility: hidden;
   min-height: 0;
   background-image: none;
   transform: none;
-  transition: none;
+  transition: opacity .7s ease, visibility 0s linear .7s;
   pointer-events: none;
 }
-.hero-slider.is-live .hero-slide { transition: opacity .7s ease; }
 .hero-slider .hero-slide.is-active {
   opacity: 1;
+  visibility: visible;
   z-index: 1;
   pointer-events: auto;
   min-height: 0;
+  transition: opacity .7s ease, visibility 0s;
 }
 .hero-media,
 .hero-scrim {
@@ -4370,4 +4371,128 @@ html[lang="ja"] .hero-slider .hero-copy { word-break: keep-all; line-break: stri
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-slider .hero-slide { transition: none; }
+}
+
+/* Header: larger logo inside a 72px bar, no desktop hamburger, even nav gaps. */
+:root { --header-h: 72px; }
+@media (max-width: 1023px) {
+  :root { --header-h: 60px; }
+}
+.site-header,
+.site-header.is-scrolled,
+.site-header .nav-shell {
+  height: var(--header-h);
+  min-height: var(--header-h);
+  max-height: var(--header-h);
+}
+.site-header .brand img,
+html[lang="ja"] .site-header .brand img {
+  width: auto;
+  height: 56px;
+  max-height: 56px;
+}
+.site-header .main-nav { gap: 20px; }
+.site-header .main-nav .nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+}
+.site-header .nav-parent {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.site-header .nav-chevron {
+  width: 24px;
+  min-width: 24px;
+  margin-left: 0;
+}
+.site-header .nav-parent .chevron,
+.site-header .nav-chevron .chevron {
+  width: 10px;
+  height: 8px;
+}
+@media (min-width: 1024px) {
+  .site-header .more-item { display: none; }
+}
+@media (max-width: 1279px) and (min-width: 1024px) {
+  .site-header .main-nav { gap: 14px; }
+  .site-header .brand img,
+  html[lang="ja"] .site-header .brand img { height: 52px; max-height: 52px; }
+  .site-header .main-nav .nav-link,
+  .site-header .nav-parent { font-size: 13px; }
+}
+@media (max-width: 1023px) {
+  .site-header .brand img,
+  html[lang="ja"] .site-header .brand img { height: 40px; max-height: 40px; }
+}
+
+/* Mobile hero: padded stacked actions, subjects visible below the copy. */
+@media (max-width: 768px) {
+  .hero.hero-slider {
+    height: min(620px, calc(100svh - var(--header-h)));
+    min-height: min(620px, calc(100svh - var(--header-h)));
+  }
+  .hero-slider .hero-inner {
+    width: 100%;
+    align-items: flex-start;
+    padding: 22px 20px 78px;
+  }
+  .hero-copy-block { width: 100%; }
+  .hero-slider .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 10px;
+  }
+  .hero-slider .hero-actions .btn {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+  }
+  .hero-scrim {
+    background: linear-gradient(180deg, rgba(6, 19, 27, .9) 0%, rgba(6, 19, 27, .72) 28%, rgba(6, 19, 27, .28) 52%, rgba(6, 19, 27, 0) 70%);
+  }
+  .hero-slider .hero-media { overflow: hidden; }
+  .hero-slide[data-slide="1"] .hero-media img {
+    object-position: 72% 42%;
+    transform: translateY(-22%) scale(1.4);
+    transform-origin: 66% 60%;
+  }
+  .hero-slide[data-slide="2"] .hero-media img {
+    object-position: 78% 46%;
+    transform: translateY(-14%) scale(1.5);
+    transform-origin: 70% 55%;
+  }
+  .hero-slide[data-slide="3"] .hero-media img {
+    object-position: 70% 40%;
+    transform: translateY(-6%) scale(1.15);
+    transform-origin: 84% 42%;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero-slide[data-slide="1"] .hero-media img,
+  .hero-slide[data-slide="2"] .hero-media img,
+  .hero-slide[data-slide="3"] .hero-media img {
+    transform: none;
+  }
+}
+
+/* Shared section rhythm. Same content, even spacing and type. */
+main > .section { padding-top: 72px; padding-bottom: 72px; }
+main > .section h2,
+.section-head h2 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.card,
+.premium-card,
+.solution-card,
+.product-card,
+.why-card,
+.leader-card {
+  border-radius: 8px;
+}
+@media (max-width: 800px) {
+  main > .section { padding-top: 48px; padding-bottom: 48px; }
 }
