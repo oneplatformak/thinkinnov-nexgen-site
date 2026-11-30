@@ -305,13 +305,13 @@ button, input, textarea { font: inherit; }
   transition: opacity .9s ease, visibility .9s ease, transform .9s cubic-bezier(.2,.8,.2,1);
 }
 .hero-slide-siemens {
-  background-image: url("seimens_partner.png");
+  background-image: url("hero-factory-960.jpg");
 }
 .hero-slide-plm {
-  background-image: url("PLM_bg.png");
+  background-image: url("hero-battery-960.jpg");
 }
 .hero-slide-mendix {
-  background-image: url("mendix-image.png");
+  background-image: url("hero-tokyo-960.jpg");
 }
 .hero-slide.is-active {
   opacity: 1;
@@ -2207,16 +2207,30 @@ button,
 }
 
 .hero-slide-siemens {
-  background-image: url("seimens_partner.png");
-  background-image: image-set(url("seimens_partner.webp") type("image/webp"), url("seimens_partner.png") type("image/png"));
+  background-image: url("hero-factory-960.jpg");
+  background-image: image-set(url("hero-factory-960.webp") type("image/webp"), url("hero-factory-960.jpg") type("image/jpeg"));
 }
 .hero-slide-plm {
-  background-image: url("PLM_bg.png");
-  background-image: image-set(url("PLM_bg.webp") type("image/webp"), url("PLM_bg.png") type("image/png"));
+  background-image: url("hero-battery-960.jpg");
+  background-image: image-set(url("hero-battery-960.webp") type("image/webp"), url("hero-battery-960.jpg") type("image/jpeg"));
 }
 .hero-slide-mendix {
-  background-image: url("mendix-image.png");
-  background-image: image-set(url("mendix-image.webp") type("image/webp"), url("mendix-image.png") type("image/png"));
+  background-image: url("hero-tokyo-960.jpg");
+  background-image: image-set(url("hero-tokyo-960.webp") type("image/webp"), url("hero-tokyo-960.jpg") type("image/jpeg"));
+}
+@media (min-width: 901px) {
+  .hero-slide-siemens {
+    background-image: url("hero-factory-1920.jpg");
+    background-image: image-set(url("hero-factory-1920.webp") type("image/webp"), url("hero-factory-1920.jpg") type("image/jpeg"));
+  }
+  .hero-slide-plm {
+    background-image: url("hero-battery-1920.jpg");
+    background-image: image-set(url("hero-battery-1920.webp") type("image/webp"), url("hero-battery-1920.jpg") type("image/jpeg"));
+  }
+  .hero-slide-mendix {
+    background-image: url("hero-tokyo-1920.jpg");
+    background-image: image-set(url("hero-tokyo-1920.webp") type("image/webp"), url("hero-tokyo-1920.jpg") type("image/jpeg"));
+  }
 }
 
 .partner-badge { width: 168px; }
@@ -4198,8 +4212,18 @@ html[lang="ja"] .site-header .brand img {
 .hero-slide-mendix {
   background-repeat: no-repeat;
   background-size: cover;
-  background-position: center top;
+  background-position: center 42%;
 }
+.hero-slide::before { content: none; }
+.hero-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(6, 19, 27, .82) 0%, rgba(6, 19, 27, .62) 26%, rgba(6, 19, 27, .28) 46%, rgba(6, 19, 27, .08) 64%, rgba(6, 19, 27, 0) 78%);
+}
+.hero-slide .hero-inner { position: relative; z-index: 1; }
 .hero-controls {
   bottom: 14px;
 }
@@ -4216,9 +4240,13 @@ html[lang="ja"] .site-header .brand img {
   .hero-inner {
     min-height: calc(100dvh - var(--header-h));
   }
-  .hero-slide-mendix { background-position: 78% center; }
+  .hero-slide,
   .hero-slide-siemens,
-  .hero-slide-plm { background-position: center center; }
+  .hero-slide-plm,
+  .hero-slide-mendix { background-position: 70% center; }
+  .hero-slide::after {
+    background: linear-gradient(90deg, rgba(6, 19, 27, .88) 0%, rgba(6, 19, 27, .72) 42%, rgba(6, 19, 27, .28) 68%, rgba(6, 19, 27, 0) 88%);
+  }
   html[lang="ja"] .hero-slide h1 {
     max-width: 100%;
     overflow-wrap: anywhere;

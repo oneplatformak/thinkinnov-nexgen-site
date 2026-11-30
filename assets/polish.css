@@ -79,16 +79,16 @@ button,
 }
 
 .hero-slide-siemens {
-  background-image: url("seimens_partner.png");
-  background-image: image-set(url("seimens_partner.webp") type("image/webp"), url("seimens_partner.png") type("image/png"));
+  background-image: url("hero-factory-960.jpg");
+  background-image: image-set(url("hero-factory-960.webp") type("image/webp"), url("hero-factory-960.jpg") type("image/jpeg"));
 }
 .hero-slide-plm {
-  background-image: url("PLM_bg.png");
-  background-image: image-set(url("PLM_bg.webp") type("image/webp"), url("PLM_bg.png") type("image/png"));
+  background-image: url("hero-battery-960.jpg");
+  background-image: image-set(url("hero-battery-960.webp") type("image/webp"), url("hero-battery-960.jpg") type("image/jpeg"));
 }
 .hero-slide-mendix {
-  background-image: url("mendix-image.png");
-  background-image: image-set(url("mendix-image.webp") type("image/webp"), url("mendix-image.png") type("image/png"));
+  background-image: url("hero-tokyo-960.jpg");
+  background-image: image-set(url("hero-tokyo-960.webp") type("image/webp"), url("hero-tokyo-960.jpg") type("image/jpeg"));
 }
 
 .partner-badge { width: 168px; }
