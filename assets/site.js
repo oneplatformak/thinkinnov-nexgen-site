@@ -506,6 +506,30 @@ if (quoteCarousel) {
   window.addEventListener("load", renderQuotes);
   buildQuoteDots();
   renderQuotes();
+  let quoteTimer = 0;
+  let quotePaused = false;
+  function stopQuotes() {
+    if (quoteTimer) window.clearInterval(quoteTimer);
+    quoteTimer = 0;
+  }
+  function startQuotes() {
+    stopQuotes();
+    if (prefersReduced || quotePaused || cards.length <= perView()) return;
+    quoteTimer = window.setInterval(() => {
+      const max = Math.max(0, cards.length - perView());
+      quoteIndex = quoteIndex >= max ? 0 : quoteIndex + 1;
+      renderQuotes();
+    }, 5000);
+  }
+  quoteCarousel.addEventListener("mouseenter", () => { quotePaused = true; stopQuotes(); });
+  quoteCarousel.addEventListener("mouseleave", () => { quotePaused = false; startQuotes(); });
+  quoteCarousel.addEventListener("focusin", () => { quotePaused = true; stopQuotes(); });
+  quoteCarousel.addEventListener("focusout", (event) => {
+    if (quoteCarousel.contains(event.relatedTarget)) return;
+    quotePaused = false;
+    startQuotes();
+  });
+  startQuotes();
 }
 
 document.querySelectorAll("[data-motion]").forEach((button) => {
