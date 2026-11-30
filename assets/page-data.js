@@ -337,11 +337,14 @@ const descriptionsEn = {
 Object.entries(descriptionsEn).forEach(([key, description]) => { pageContentEn[key].description = description; });
 
 function linkPartnerNames(text) {
+  if (!text || text.includes("partner-link")) return text;
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
   const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
   return text.replaceAll("ThinkInnov Solution Technologies Pvt. Ltd.", think).replaceAll("NEX-GEN Corporation", nex);
 }
 pageContentEn.about.sections[0].paragraphs = pageContentEn.about.sections[0].paragraphs.map(linkPartnerNames);
+pageContentEn["behind-the-brand"].intro = linkPartnerNames(pageContentEn["behind-the-brand"].intro);
+pageContentEn["behind-the-brand"].sections[0].problems[0][1] = linkPartnerNames(pageContentEn["behind-the-brand"].sections[0].problems[0][1]);
 
 const pageContentJp = JSON.parse(JSON.stringify(pageContentEn));
 window.localizePage?.(pageContentJp);
@@ -423,7 +426,7 @@ function renderLeaders(leaders) {
     const external = href ? ` target="_blank" rel="noopener"` : "";
     const linkedinNote = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
     const photoInner = image
-      ? framedImage(image, name)
+      ? framedImage(image, name, /bala/i.test(image) ? "leader-face-bala" : "")
       : `<span class="leader-initials" aria-hidden="true">${initials || "TE"}</span>`;
     const photo = href
       ? `<a class="leader-photo" href="${href}"${external}>${photoInner}</a>`
