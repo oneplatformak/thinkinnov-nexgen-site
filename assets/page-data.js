@@ -89,6 +89,26 @@ const pageContentEn = {
       ] }
     ]
   },
+  icx: {
+    title: "Why Intelligence Center X Matters?",
+    kicker: "Intelligence Center X",
+    intro: "Turn Data into Decisions. Drive Innovation. Create Impact.",
+    description: "Intelligence Center X connects engineering, operations and business data so people and AI agents can act on the same picture of the product and the plant.",
+    bannerBenefits: ["Smarter Decisions", "Higher Productivity", "Greater Agility", "Sustainable Growth"],
+    sections: [
+      { id: "intro", title: "One picture of the work", paragraphs: [
+        "Intelligence Center X, from Siemens, links the engineering, operations and business records a manufacturer already keeps. People and AI agents then work from that shared picture, instead of guessing from disconnected files.",
+        "The point is to notice problems earlier and turn existing information into action, without building another separate store of data."
+      ] },
+      { id: "benefits", title: "What changes", alt: true, cards: [
+        ["Smarter Decisions", "Connected product, plant and business context so a decision is based on the whole picture."],
+        ["Higher Productivity", "Less time spent hunting for the same facts across separate systems."],
+        ["Greater Agility", "Faster response when a change, a quality issue or a supply risk appears."],
+        ["Sustainable Growth", "Improvements that last because the knowledge stays with the work, not in one report."]
+      ] },
+      { id: "workforce", title: "People + AI Intelligence = Smarter Workforce", dark: true, text: "People stay in charge. AI agents help with the connected work, and the result is a workforce that can see more and act sooner." }
+    ]
+  },
   services: {
     title: "Services",
     kicker: "Consulting to Adoption",
@@ -264,6 +284,7 @@ const pageContentEn = {
         ["Home", "index.html"],
         ["About Us", "page.html?page=about"],
         ["PLM For Everyone", "page.html?page=plm"],
+        ["Intelligence Center X", "page.html?page=icx"],
         ["Services", "page.html?page=services"],
         ["Digital Transformation", "page.html?page=digital-transformation"],
         ["Products", "page.html?page=products"],
@@ -506,6 +527,7 @@ function renderPage() {
   const hero = document.getElementById("page-hero");
   if (hero) {
     hero.classList.toggle("is-compact", key === "plm");
+    hero.classList.toggle("is-icx", key === "icx");
     const kicker = hero.querySelector(".page-kicker");
     kicker.textContent = page.kicker || "";
     kicker.hidden = !page.kicker;
@@ -515,15 +537,40 @@ function renderPage() {
       intro.textContent = page.intro;
       hero.querySelector(".container").appendChild(intro);
     }
+    if (page.bannerBenefits) {
+      const scene = document.createElement("div");
+      scene.className = "icx-scene";
+      scene.setAttribute("aria-hidden", "true");
+      scene.innerHTML = '<span class="icx-x">X</span>';
+      hero.prepend(scene);
+      const icons = [
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12.2 11 14.6 15.8 9.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16.5V19M10 12.5V19M15 8.5V19M20 5.5V19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 6 13h5l-1 8 8-12h-5l0-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>',
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c4-3 6-6.2 6-9.2A6 6 0 0 0 6 10.8C6 13.8 8 17 12 20z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
+      ];
+      const row = document.createElement("ul");
+      row.className = "icx-benefits";
+      page.bannerBenefits.forEach((label, index) => {
+        const item = document.createElement("li");
+        item.innerHTML = icons[index] || "";
+        const span = document.createElement("span");
+        span.textContent = label;
+        item.append(span);
+        row.append(item);
+      });
+      hero.querySelector(".container").append(row);
+    }
   }
   document.getElementById("page-body").innerHTML = `
     ${page.sections.map((section) => `
-      <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}"${section.id ? ` id="${section.id}"` : ""}>
+      <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}${section.id === "workforce" ? " icx-workforce" : ""}"${section.id ? ` id="${section.id}"` : ""}>
         <div class="container">
           ${section.title || section.text ? `<div class="section-head${section.title && !section.text ? " is-title-only" : ""}" data-reveal>
             ${section.title ? `<h2>${section.title}</h2>` : ""}
             ${section.text && section.id === "upcoming" ? `<p class="events-note">${section.text}</p>` : section.text ? `<p>${section.text}</p>` : ""}
           </div>` : ""}
+          ${section.id === "workforce" ? `<div class="icx-equation"><span>People</span><b>+</b><span>AI Intelligence</span><b>=</b><span class="result">Smarter Workforce</span></div>` : ""}
           ${section.paragraphs ? `<div class="about-copy" data-reveal>${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
           ${section.links ? `<ul class="sitemap-list" data-reveal>${section.links.map(([label, href]) => `<li><a href="${href}">${label}</a></li>`).join("")}</ul>` : ""}
           ${section.cards ? renderCards(section.cards, key) : ""}
