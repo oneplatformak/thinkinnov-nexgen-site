@@ -35,7 +35,7 @@
     body { margin: 0; background: #f7f4ef; color: #071017; }
     img { max-width: 100%; display: block; }
     .loader { display: none; }
-    .site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: #fff; }
+    .site-header { position: sticky; top: 0; z-index: 50; height: auto; background: #fff; }
     .nav-shell { height: 100%; display: flex; align-items: center; padding: 0 16px; }
     .site-header .brand img { height: 64px; width: auto; }
     @media (max-width: 1023px) {
@@ -58,6 +58,22 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="loader" aria-hidden="true"></div>
 <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <p class="utility-tag" data-jp="Siemensエキスパートパートナー">Siemens Expert Partner</p>
+        <div class="utility-end">
+          <ul class="utility-places" aria-label="Offices">
+            <li data-jp="日本">Japan</li>
+            <li data-jp="インド">India</li>
+            <li data-jp="シンガポール">Singapore</li>
+          </ul>
+          <div class="lang-switch utility-lang" role="group" aria-label="Language">
+            <button class="lang-seg" type="button" data-set-lang="en" aria-pressed="true">English</button>
+            <button class="lang-seg" type="button" data-set-lang="jp" aria-pressed="false">日本語</button>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="nav-shell">
       <a class="brand" href="index.html" aria-label="ThinkInnov-NexGen home"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen" width="320" height="120"></a>
       <nav class="main-nav" aria-label="Main navigation">
@@ -118,13 +134,9 @@
         <button class="search-toggle" type="button" aria-expanded="false" aria-controls="site-search" aria-label="Search">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16.5 20.5 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button class="lang-seg" type="button" data-set-lang="en" aria-pressed="true">English</button>
-          <button class="lang-seg" type="button" data-set-lang="jp" aria-pressed="false">日本語</button>
-        </div>
-        <a class="nav-cta" href="index.html#contact">Contact us</a>
+        <a class="nav-cta" href="index.html#contact"><span data-jp="お問い合わせ">Contact us</span><svg class="cta-arrow" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
-      <a class="nav-cta nav-cta-compact" href="index.html#contact">Contact us</a>
+      <a class="nav-cta nav-cta-compact" href="index.html#contact"><span data-jp="お問い合わせ">Contact us</span><svg class="cta-arrow" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span></span><span></span><span></span></button>
     </div>
   </header>
@@ -133,6 +145,14 @@
     <div class="drawer-top">
       <span class="drawer-logo"><img src="assets/thinkinnov-nexgen-logo.svg" alt="ThinkInnov-NexGen" width="248" height="92"></span>
       <button class="drawer-close" type="button" aria-label="Close menu">×</button>
+    </div>
+    <div class="drawer-utility">
+      <p data-jp="Siemensエキスパートパートナー">Siemens Expert Partner</p>
+      <ul class="utility-places" aria-label="Offices">
+        <li data-jp="日本">Japan</li>
+        <li data-jp="インド">India</li>
+        <li data-jp="シンガポール">Singapore</li>
+      </ul>
     </div>
     <label class="drawer-search">
       <span class="visually-hidden">Search</span>
@@ -170,6 +190,7 @@
         </div>
       </div>
     </nav>
+    <a class="drawer-cta" href="index.html#contact"><span data-jp="お問い合わせ">Contact us</span><svg class="cta-arrow" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </aside>
   <div class="search-overlay" id="site-search" hidden>
     <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-heading">
@@ -184,7 +205,7 @@
   </div>
 
   <main id="main" tabindex="-1">
-    <section class="hero hero-slider" id="home" aria-roledescription="carousel" aria-label="Homepage highlights">
+    <section class="hero hero-slider" id="home" tabindex="0" aria-roledescription="carousel" aria-label="Homepage highlights">
       <p class="visually-hidden" id="hero-live" aria-live="polite"></p>
       <div class="hero-slide is-active" data-slide="1" aria-roledescription="slide">
         <picture class="hero-media">
@@ -280,13 +301,16 @@
           <h2 id="siemens-trust-title" class="siemens-kicker" data-jp="認定<span class='mark'>Siemens</span>パートナー">Authorized <span class="mark">Siemens</span> Partner</h2>
           <p class="siemens-line" data-jp="製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーです。">Siemens Expert Partner for Product Lifecycle Management (PLM), Digital Industries Software.</p>
         </div>
-        <div class="badge-rotator" aria-roledescription="carousel" aria-label="Siemens partner badges">
-          <div class="badge-rotator-slide is-active">
-            <picture><source srcset="assets/badges/siemens-software-partner-sell.webp" type="image/webp"><img src="assets/badges/siemens-software-partner-sell.png" alt="Siemens Software Partner Sell Authorized badge" width="473" height="473"></picture>
-          </div>
-          <div class="badge-rotator-slide">
-            <picture><source srcset="assets/badges/siemens-expert-partner-plm.webp" type="image/webp"><img src="assets/badges/siemens-expert-partner-plm.png" alt="Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software" width="353" height="301"></picture>
-          </div>
+        <div class="partner-badges">
+          <picture class="partner-emblem">
+            <source srcset="assets/badges/siemens-partner-emblem-sell.svg" type="image/svg+xml">
+            <source srcset="assets/badges/siemens-partner-emblem-sell.webp" type="image/webp">
+            <img src="assets/badges/siemens-partner-emblem-sell.png" alt="Siemens Software Partner Sell Authorized emblem" width="1460" height="709">
+          </picture>
+          <picture class="partner-expert">
+            <source srcset="assets/badges/siemens-expert-partner-plm.webp" type="image/webp">
+            <img src="assets/badges/siemens-expert-partner-plm.png" alt="Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software" width="353" height="301">
+          </picture>
         </div>
       </div>
     </section>

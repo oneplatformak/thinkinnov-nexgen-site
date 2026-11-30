@@ -28,6 +28,10 @@ const jpText = {
   "Know more": "詳しく見る",
   "Connect with experts": "専門家に相談する",
   "Siemens Expert Partner": "Siemensエキスパートパートナー",
+  "Japan": "日本",
+  "India": "インド",
+  "Singapore": "シンガポール",
+  "Offices": "拠点",
   "Digital Manufacturing": "デジタルマニュファクチャリング",
   "Connect with us": "お問い合わせ",
   "Visit Siemens Intelligence Center X": "Siemens Intelligence Center Xを見る",
@@ -176,6 +180,7 @@ Object.assign(jpText, {
   "Apply": "応募"
   ,
   "Siemens Software Partner Sell Authorized badge": "Siemensソフトウェアパートナー（Sell）認定バッジ",
+  "Siemens Software Partner Sell Authorized emblem": "Siemensソフトウェアパートナー Sell 認定エンブレム",
   "Siemens wordmark": "Siemensロゴ",
   "Siemens Expert Partner badge for Product Lifecycle Management (PLM), Digital Industries Software": "製品ライフサイクル管理（PLM）、Digital Industries SoftwareのSiemensエキスパートパートナーバッジ",
   "Siemens Solution Partner": "Siemensソリューションパートナー",
