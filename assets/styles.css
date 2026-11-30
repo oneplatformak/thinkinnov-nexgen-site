@@ -4517,3 +4517,72 @@ main > .section h2,
 @media (max-width: 800px) {
   main > .section { padding-top: 48px; padding-bottom: 48px; }
 }
+
+/* Siemens partner badges. Official artwork, equal height, no recoloured tiles. */
+.siemens-trust {
+  padding: 8px 0 18px;
+  background: #f7f4ef;
+}
+.siemens-kicker {
+  margin: 0 0 14px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
+.siemens-badges {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.siemens-badges li { margin: 0; flex: 0 0 auto; }
+.siemens-badges picture { display: block; }
+.siemens-badges img {
+  display: block;
+  height: 120px;
+  width: auto;
+  max-width: none;
+}
+.siemens-badges-compact img { height: 84px; }
+.siemens-credentials {
+  margin-top: 42px;
+  padding: 28px 24px 26px;
+  border-radius: 8px;
+  background: #f7f4ef;
+  color: #071017;
+  text-align: center;
+}
+.siemens-credentials h3 {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.2;
+}
+.siemens-credentials p {
+  max-width: 40rem;
+  margin: 0 auto 20px;
+  color: #24303a;
+  line-height: 1.5;
+}
+html[lang="ja"] .siemens-kicker,
+html[lang="ja"] .siemens-credentials h3,
+html[lang="ja"] .siemens-credentials p {
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 800px) {
+  .siemens-trust { padding: 4px 0 12px; }
+  .siemens-badges { gap: 12px; }
+  .siemens-badges img,
+  .siemens-badges-compact img { height: 84px; }
+  .siemens-credentials { margin-top: 28px; padding: 20px 14px 16px; }
+}
+@media (max-width: 420px) {
+  .siemens-badges { gap: 8px; }
+  .siemens-badges img,
+  .siemens-badges-compact img { height: 76px; }
+}
