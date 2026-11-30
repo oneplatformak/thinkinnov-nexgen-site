@@ -22,8 +22,8 @@ const pageContentEn = {
       { id: "leadership", title: "Executive Leadership", text: "", leaders: [
         ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-founder & Chairman", ""],
         ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-founder & CEO", ""],
-        ["assets/leadership/bala.png", "Bala Sabari Dhandapani", "Co-founder & CEO", "https://www.linkedin.com/in/sabarid/"],
-        ["assets/leadership/sindhu.jpeg", "Sindhuja Jayaprakash", "Co-founder & Executive Director", ""]
+        ["assets/leadership/bala.jpg", "Bala Sabari Dhandapani", "Co-founder & CEO", "https://www.linkedin.com/in/sabarid/"],
+        ["assets/leadership/sindhu.jpg", "Sindhuja Jayaprakash", "Co-founder & Executive Director", ""]
       ] },
     ]
   },
@@ -440,7 +440,7 @@ function renderLeaders(leaders) {
     const external = href ? ` target="_blank" rel="noopener"` : "";
     const linkedinNote = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
     const photoInner = image
-      ? framedImage(image, name, /bala/i.test(image) ? "leader-face-bala" : "")
+      ? framedImage(image, name)
       : `<span class="leader-initials" aria-hidden="true">${initials || "TE"}</span>`;
     const photo = href
       ? `<a class="leader-photo" href="${href}"${external}>${photoInner}</a>`
