@@ -91,6 +91,26 @@ window.localizePage = function localizePage(jp) {
     ["協業とコミュニケーション", "部門を越えた協業、リアルタイムの情報共有、タスク管理で、チームの足並みをそろえます。"]
   ];
 
+  jp.icx.title = "Intelligence Center Xが重要な理由";
+  jp.icx.kicker = "Intelligence Center X";
+  jp.icx.intro = "データを判断に変える。イノベーションを進める。成果を生む。";
+  jp.icx.description = "Intelligence Center Xは、エンジニアリング、オペレーション、事業のデータをつなぎ、人とAIエージェントが同じ製品と工場の姿を見て動けるようにします。";
+  jp.icx.bannerBenefits = ["より賢い判断", "より高い生産性", "より大きな俊敏性", "持続可能な成長"];
+  jp.icx.sections[0].title = "仕事の全体像";
+  jp.icx.sections[0].paragraphs = [
+    "SiemensのIntelligence Center Xは、メーカーがすでに持っているエンジニアリング、オペレーション、事業の記録をつなぎます。人とAIエージェントは、分断されたファイルから推測するのではなく、その共有された姿に基づいて動きます。",
+    "狙いは、問題をより早く見つけ、既存の情報を行動に変えることです。別のデータ置き場を新たに作る必要はありません。"
+  ];
+  jp.icx.sections[1].title = "何が変わるか";
+  jp.icx.sections[1].cards = [
+    ["より賢い判断", "製品、工場、事業の文脈がつながるので、判断は全体像に基づきます。"],
+    ["より高い生産性", "別々のシステムで同じ事実を探す時間を減らします。"],
+    ["より大きな俊敏性", "変更、品質の問題、供給のリスクが出たとき、より速く対応できます。"],
+    ["持続可能な成長", "知識が一つの報告書に残らず、仕事とともに残るので、改善が続きます。"]
+  ];
+  jp.icx.sections[2].title = "人 + AIの知能 = より賢い働き方";
+  jp.icx.sections[2].text = "主導するのは人です。AIエージェントはつながった仕事を助け、より多くを見て、より早く動ける働き方になります。";
+
   jp.services.description = "PLMとデジタルエンジニアリングのコンサルティング、導入、継続支援です。";
   jp.services.title = "サービス";
   jp.services.kicker = "コンサルティングから定着まで";
@@ -255,6 +275,7 @@ window.localizePage = function localizePage(jp) {
     ["ホーム", "index.html"],
     ["会社概要", "page.html?page=about"],
     ["誰でも使えるPLM", "page.html?page=plm"],
+    ["Intelligence Center X", "page.html?page=icx"],
     ["サービス", "page.html?page=services"],
     ["デジタルトランスフォーメーション", "page.html?page=digital-transformation"],
     ["製品", "page.html?page=products"],
