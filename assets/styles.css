@@ -5148,6 +5148,9 @@ html[lang="ja"] .siemens-kicker {
 .out-link { margin: 18px 0 0; }
 html[lang="ja"] .hero-slide.hero-icx h1 { font-size: clamp(24px, 2.8vw, 40px); max-width: 16em; }
 .footer-locate .footer-heading { text-transform: none; letter-spacing: 0; font-size: 16px; }
+.other-offices-heading { margin-top: 22px; }
+.site-footer .footer-contact.other-phones { margin-top: 8px !important; }
+.site-footer .footer-contact.other-phones li:last-child a::before { content: none; display: none; }
 @media (min-width: 1024px) {
   .site-header .nav-shell { gap: 8px; }
   .site-header .brand img { width: clamp(128px, 11vw, 180px); }
