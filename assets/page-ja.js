@@ -1,7 +1,7 @@
 window.localizePage = function localizePage(jp) {
   jp.about.description = "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。";
   jp.about.title = "会社概要";
-  jp.about.intro = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。合弁会社は新しい会社です。ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。";
+  jp.about.intro = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。2026年、東京で設立されました。ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。";
   jp.about.sections[0].title = "私たちについて";
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
   const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
@@ -30,6 +30,7 @@ window.localizePage = function localizePage(jp) {
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。既存の工程を理解し、小さい企業にも実用的にします。";
   jp.plm.title = "誰でも使えるPLM";
   jp.plm.kicker = "";
+  jp.plm.tagline = "小さなスタートアップからグローバル企業まで使える、スマートなPLMツールです。";
   jp.plm.heroSubtitle = "私たちは、製品ライフサイクル管理（PLM）は、中小企業、小規模事業者、大企業を含む、あらゆる規模の企業が使えるべきだと考えています。";
   jp.plm.intro = "従来、PLMは大企業向けの仕組みと見られてきました。ThinkInnov-NexGenは、既存の工程を理解したうえで、より小さい企業にも手の届く実用的なものにします。";
   jp.plm.sections[0].title = "PLMの導入形態";

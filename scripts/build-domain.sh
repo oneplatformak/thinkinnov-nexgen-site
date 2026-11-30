@@ -35,6 +35,7 @@ for path in root.rglob("*"):
 PY
 
 cp "$ROOT/scripts/domain.htaccess" "$OUT/.htaccess"
+python3 "$ROOT/scripts/stamp-assets.py" "$OUT" "$SHORT"
 
 python3 - "$OUT" "$FROM" "$TO" << 'PY'
 import pathlib, sys
