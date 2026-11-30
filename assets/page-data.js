@@ -5,10 +5,11 @@ const pageContentEn = {
     intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The joint venture is new. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
-        "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The longer record belongs to the parent companies.",
-        "ThinkInnov Solutions, whose registered name is ThinkInnov Solution Technologies Pvt. Ltd., brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
-        "NEX-GEN Corporation brings 12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
-        "Together, the parent companies support integrated digital engineering and technology, from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."
+        "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
+        "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
+        "NEX-GEN Corporation, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
+        "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
+        "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
       ] },
       { id: "principles", title: "Vision, Mission and Values", cards: [
         ["Vision", "To Provide Innovative and Quality Solution to Enterprise Customers"],

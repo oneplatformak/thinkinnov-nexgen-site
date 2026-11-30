@@ -53,13 +53,24 @@ for path in root.rglob("*"):
     path.write_text(text, encoding="utf-8", newline="\n")
     swapped.append(str(path.relative_to(root)))
 
-not_found = out + "/404.html"
-page = pathlib.Path(not_found)
-html = page.read_text(encoding="utf-8")
+not_found = pathlib.Path(out) / "404.html"
+html = not_found.read_text(encoding="utf-8")
 base = '<base href="/">'
 if base not in html:
     html = html.replace("<head>", "<head>\n  " + base, 1)
-    page.write_text(html, encoding="utf-8", newline="\n")
+
+def root_url(url):
+    if not url or url.startswith(("/", "#", "http://", "https://", "mailto:", "tel:", "data:")):
+        return url
+    return "/" + url.lstrip("./")
+
+def root_attr(match):
+    return f"{match.group(1)}={match.group(2)}{root_url(match.group(3))}{match.group(2)}"
+
+html = __import__("re").sub(r"\b(href|src|poster)=([\'\"])([^\'\"]+)\2", root_attr, html)
+not_found.write_text(html, encoding="utf-8", newline="\n")
+if 'src="assets/' in html or 'href="assets/' in html or 'href="page.html' in html or 'href="index.html' in html:
+    raise SystemExit("404.html still has relative site paths")
 
 leftover = []
 for path in root.rglob("*"):
