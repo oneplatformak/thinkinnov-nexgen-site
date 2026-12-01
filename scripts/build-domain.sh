@@ -35,6 +35,8 @@ for path in root.rglob("*"):
 PY
 
 cp "$ROOT/scripts/domain.htaccess" "$OUT/.htaccess"
+cp "$ROOT/scripts/domain-mail/contact.php" "$OUT/contact.php"
+cp "$ROOT/scripts/domain-mail/contact-recipients.php" "$OUT/contact-recipients.php"
 python3 "$ROOT/scripts/stamp-assets.py" "$OUT" "$SHORT"
 
 python3 - "$OUT" "$FROM" "$TO" << 'PY'

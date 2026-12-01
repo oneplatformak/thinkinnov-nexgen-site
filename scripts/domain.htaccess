@@ -71,6 +71,18 @@ ErrorDocument 404 /404.shtml
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
 </IfModule>
 
+# Enquiry handler. The recipient list is not a public page.
+<Files "contact.php">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "no-store"
+  </IfModule>
+</Files>
+<Files "contact-recipients.php">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</Files>
+
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript application/javascript application/json application/xml application/xhtml+xml application/manifest+json image/svg+xml
 </IfModule>

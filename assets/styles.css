@@ -955,6 +955,7 @@ h1 { margin: 0; max-width: 880px; font-size: clamp(40px, 5.5vw, 72px); font-weig
   to { transform: translateX(calc(-100% - 18px)); }
 }
 .contact-form {
+  position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
@@ -987,6 +988,13 @@ h1 { margin: 0; max-width: 880px; font-size: clamp(40px, 5.5vw, 72px); font-weig
 .contact-form textarea { min-height: 150px; resize: vertical; }
 .contact-form .span-all,
 .contact-form button { grid-column: 1 / -1; }
+.contact-form .hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
 .robot-check {
   min-height: 58px;
   display: flex !important;
@@ -2520,6 +2528,7 @@ select,
 textarea { font-size: 16px; }
 .form-status {
   margin: 0;
+  scroll-margin-top: 140px;
   padding: 14px 16px;
   border-radius: 8px;
   background: #fff;

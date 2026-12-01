@@ -7,6 +7,9 @@ const copy = {
     summary: "Check the highlighted fields.",
     sent: "Your email app should open with this message addressed to info@thinkinnovnexgen.com. Please send it to finish. This page does not store the message.",
     fallback: "If no email app opens, send the same details to info@thinkinnovnexgen.com.",
+    contactSent: "Thank you. Your message has been sent, and the team will reply.",
+    contactFailed: "We could not send your message. Please try again in a moment, or email info@thinkinnovnexgen.com.",
+    contactPreview: "This preview cannot send the message. Use the form on thinkinnovnexgen.co.jp, or email info@thinkinnovnexgen.com.",
     first_name: "Enter your first name.",
     last_name: "Enter your last name.",
     phone: "Enter a contact number.",
@@ -59,7 +62,8 @@ function setStatus(form, kind, text) {
   status.hidden = false;
   status.className = `form-status span-all is-${kind}`;
   status.textContent = text;
-  status.focus();
+  status.focus({ preventScroll: true });
+  status.scrollIntoView({ block: "start", inline: "nearest" });
 }
 
 function validate(form) {
@@ -107,7 +111,16 @@ function payload(form) {
   return lines.join("\n");
 }
 
-function bind(form, subjectKey) {
+function stampContact(form) {
+  const started = form.querySelector('[name="started_at"]');
+  if (!started) return;
+  const now = Math.floor(Date.now() / 1000);
+  const current = Number(started.value);
+  if (!current) started.value = String(now);
+  else if (now - current > 7000) started.value = String(now - 3);
+}
+
+function bindMailto(form, subjectKey) {
   const file = form.querySelector('input[type="file"]');
   const chosen = form.querySelector(".file-name");
   file?.addEventListener("change", () => {
@@ -124,5 +137,53 @@ function bind(form, subjectKey) {
   });
 }
 
-document.querySelectorAll(".contact-form").forEach((form) => bind(form, "contactSubject"));
-document.querySelectorAll(".application-form").forEach((form) => bind(form, "applySubject"));
+function bindContact(form) {
+  stampContact(form);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    stampContact(form);
+    if (!validate(form)) return;
+    const text = messages();
+    const lang = form.querySelector('[name="lang"]');
+    if (lang) lang.value = document.documentElement.lang === "ja" ? "ja" : "en";
+    const button = form.querySelector('[type="submit"]');
+    if (button) button.disabled = true;
+    const data = new FormData(form);
+    fetch(form.action || "contact.php", {
+      method: "POST",
+      body: data,
+      headers: { Accept: "application/json" },
+      credentials: "same-origin"
+    }).then(async (response) => {
+      if (response.status === 404) {
+        setStatus(form, "error", text.contactPreview);
+        return;
+      }
+      const payloadJson = await response.json().catch(() => null);
+      if (!payloadJson) {
+        setStatus(form, "error", text.contactPreview);
+        return;
+      }
+      if (payloadJson.ok) {
+        setStatus(form, "success", payloadJson.message || text.contactSent);
+        form.reset();
+        stampContact(form);
+        return;
+      }
+      if (payloadJson.fields) {
+        Object.entries(payloadJson.fields).forEach(([name, message]) => {
+          const field = form.elements.namedItem(name);
+          if (field && !field.disabled) showError(field, message);
+        });
+      }
+      setStatus(form, "error", payloadJson.message || text.contactFailed);
+    }).catch(() => {
+      setStatus(form, "error", text.contactFailed);
+    }).finally(() => {
+      if (button) button.disabled = false;
+    });
+  });
+}
+
+document.querySelectorAll(".contact-form").forEach(bindContact);
+document.querySelectorAll(".application-form").forEach((form) => bindMailto(form, "applySubject"));
