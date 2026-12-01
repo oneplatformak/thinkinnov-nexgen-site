@@ -13,6 +13,8 @@ HYPHEN = (
     r"|&(?:#0*45|#x0*2d|hyphen);)"
 )
 PATTERN = re.compile(rf"nex{HYPHEN}gen", re.IGNORECASE)
+# Visible brand text. File paths and domains use a lowercase hyphen, so they do not match.
+OLD_BRAND = re.compile(r"ThinkInnov-NexGen")
 
 
 def main() -> int:
@@ -27,16 +29,16 @@ def main() -> int:
         text = path.read_bytes().decode("utf-8", "ignore")
         hits = []
         for number, line in enumerate(text.splitlines(), 1):
-            if PATTERN.search(line):
+            if PATTERN.search(line) or OLD_BRAND.search(line):
                 hits.append(number)
                 if len(hits) == 12:
                     break
         if hits:
             found.append(f"{path.relative_to(root)} lines {', '.join(map(str, hits))}")
-        elif PATTERN.search(text):
+        elif PATTERN.search(text) or OLD_BRAND.search(text):
             found.append(f"{path.relative_to(root)} (no line break)")
     if found:
-        print("NEX-GEN spelling is not allowed in the site output:", file=sys.stderr)
+        print("Old brand spelling is not allowed in the site output:", file=sys.stderr)
         for item in found:
             print(item, file=sys.stderr)
         return 1

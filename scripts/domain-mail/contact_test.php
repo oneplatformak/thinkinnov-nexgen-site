@@ -49,7 +49,7 @@ foreach ([
     expect(str_contains($mail, $address), "recipient {$address}");
 }
 expect(str_contains($mail, 'Reply-To: ada@example.com'), 'reply-to is the enquirer');
-expect(str_contains($mail, 'From: ThinkInnov-NexGen <noreply@thinkinnovnexgen.co.jp>'), 'from is noreply');
+expect(str_contains($mail, 'From: ThinkInnov Solution NEXGEN Technology <noreply@thinkinnovnexgen.co.jp>'), 'from is noreply');
 expect(str_contains($mail, 'Subject: Website enquiry: Ada Lovelace'), 'subject uses the name');
 expect(!str_contains($mail, '(Ada'), 'subject omits an empty company');
 expect(str_contains($mail, 'Content-Type: text/plain') && str_contains($mail, 'Content-Type: text/html'), 'plain and html parts');
