@@ -1,7 +1,7 @@
 window.localizePage = function localizePage(jp) {
-  jp.about.description = "ThinkInnov Solution NEXGEN Technology（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEXGENによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。";
+  jp.about.description = "ThinkInnov Solution NEXGEN Technology（KK）は、2026年に東京で設立された日本拠点の合弁会社です。インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEXGENが、エンジニアリングとテクノロジーの専門性を組み合わせています。";
   jp.about.title = "会社概要";
-  jp.about.intro = "ThinkInnov Solution NEXGEN Technologyは、ThinkInnov SolutionsとNEXGENによる2026年設立の日本合弁会社です。<span class=\"mob-break\"></span>2026年、東京で設立されました。<span class=\"mob-break\"></span>ThinkInnov Solutionsは11年以上、<span class=\"mob-break\"></span>NEXGENは<span class=\"mob-break\"></span>12年以上の経験があります。";
+  jp.about.intro = "ThinkInnov Solution NEXGEN Technology（KK）は、2026年に東京で設立された日本拠点の合弁会社です。インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEXGENが、エンジニアリングとテクノロジーの専門性を組み合わせています。";
   jp.about.sections[0].title = "私たちについて";
   jp.about.sections[0].headline = "日本における<span class=\"mark\">PLM</span>と<wbr><span class=\"mark\">デジタルエンジニアリング</span><wbr>のパートナーです。";
   jp.about.sections[0].badge = "2026年設立 · 東京";
@@ -30,17 +30,8 @@ window.localizePage = function localizePage(jp) {
   jp.about.sections[2].text = "ThinkInnov Solution NEXGEN Technologyの空間、協業、仕事の様子です。";
   jp.about.sections[3].title = "経営陣";
   jp.about.sections[3].text = "";
-  const leaderNamesJa = {
-    "Mohan Govindasamy": "ゴビンダサミ モハン（Mohan Govindasamy）",
-    "Rajeshkumar Sankarlingam": "サンカラリンガム ラジェシュクマル（Rajeshkumar Sankarlingam）",
-    "Bala Sabari Dhandapani": "バラサバリダンダパニ（Bala Sabari Dhandapani）",
-    "Kazuyuki Ienaga": "家永 数行（Kazuyuki Ienaga）",
-    "Taku Ebuchi": "江渕 拓（Taku Ebuchi）",
-    "Masao Hayakawa": "早川 正夫（Masao Hayakawa）"
-  };
-  jp.about.sections[3].leaders.forEach((leader) => {
-    leader[2] = window.jpText[leader[2]] || leader[2];
-    if (leaderNamesJa[leader[1]]) leader[1] = leaderNamesJa[leader[1]];
+  (jp.roster || []).forEach((person) => {
+    person.role = window.jpText[person.role] || person.role;
   });
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。既存の工程を理解し、小さい企業にも実用的にします。";
   jp.plm.title = "誰でも使えるPLM";
@@ -203,10 +194,6 @@ window.localizePage = function localizePage(jp) {
   ];
   brand.sections[1].title = "チーム";
   brand.sections[1].text = "";
-  brand.sections[2].team.forEach((person) => {
-    person[2] = window.jpText[person[2]] || person[2];
-    if (leaderNamesJa[person[1]]) person[1] = leaderNamesJa[person[1]];
-  });
   brand.sections[1].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
   brand.sections[2].title = "日本チーム";
   brand.sections[2].text = "";
