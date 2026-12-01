@@ -3,16 +3,23 @@ window.localizePage = function localizePage(jp) {
   jp.about.title = "会社概要";
   jp.about.intro = "ThinkInnov Solution NEXGEN Technologyは、ThinkInnov SolutionsとNEXGENによる2026年設立の日本合弁会社です。<span class=\"mob-break\"></span>2026年、東京で設立されました。<span class=\"mob-break\"></span>ThinkInnov Solutionsは11年以上、<span class=\"mob-break\"></span>NEXGENは<span class=\"mob-break\"></span>12年以上の経験があります。";
   jp.about.sections[0].title = "私たちについて";
-  const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
-  const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
-  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN</a>';
+  jp.about.sections[0].headline = "日本における<span class=\"mark\">PLM</span>と<wbr><span class=\"mark\">デジタルエンジニアリング</span><wbr>のパートナーです。";
+  jp.about.sections[0].badge = "2026年設立 · 東京";
+  jp.about.sections[0].photoAlt = "オフィスでのThinkInnov Solution NEXGEN Technologyのチーム";
   jp.about.sections[0].paragraphs = [
-    `ThinkInnov Solution NEXGEN Technology（KK）は、インドの${legal}と、日本の${nex}による合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。`,
-    `${legal}は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングサービスで11年以上の経験があります。`,
-    `${nex}は、12年以上の経験と日本での確かなプレゼンスを持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革の能力を担います。`,
+    "ThinkInnov Solution NEXGEN Technology（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と、日本のNEXGENによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。",
+    "ThinkInnov Solution Technologies Pvt. Ltd.は、PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション、エンタープライズエンジニアリングサービスで11年以上の経験があります。",
+    "NEXGENは、12年以上の経験と日本での確かなプレゼンスを持ち、ITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、エンジニアリングサービス、ビジネス変革の能力を担います。",
     "私たちは、製品設計とエンジニアリングから、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着まで、統合されたデジタルエンジニアリングとテクノロジーのソリューションを提供します。",
     "確かな技術力と現地市場への理解により、日本企業のイノベーションの加速、業務効率の向上、デジタルトランスフォーメーションの目標達成を支えます。"
   ];
+  jp.about.sections[0].parents[0][3] = "年以上";
+  jp.about.sections[0].parents[0][5] = "PLM、デジタルエンジニアリング、製品設計、シミュレーション、製造ソリューション。";
+  jp.about.sections[0].parents[1][3] = "年以上";
+  jp.about.sections[0].parents[1][5] = "日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、ビジネス変革。";
+  const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
+  const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
+  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN</a>';
   jp.about.sections[1].title = "ビジョン・ミッション・価値観";
   jp.about.sections[1].cards = [
     ["ビジョン", "企業のお客様に、革新的で品質の高いソリューションを提供します。"],
@@ -26,7 +33,10 @@ window.localizePage = function localizePage(jp) {
   const leaderNamesJa = {
     "Mohan Govindasamy": "ゴビンダサミ モハン（Mohan Govindasamy）",
     "Rajeshkumar Sankarlingam": "サンカラリンガム ラジェシュクマル（Rajeshkumar Sankarlingam）",
-    "Bala Sabari Dhandapani": "バラサバリダンダパニ（Bala Sabari Dhandapani）"
+    "Bala Sabari Dhandapani": "バラサバリダンダパニ（Bala Sabari Dhandapani）",
+    "Kazuyuki Ienaga": "家永 数行（Kazuyuki Ienaga）",
+    "Taku Ebuchi": "江渕 拓（Taku Ebuchi）",
+    "Masao Hayakawa": "早川 正夫（Masao Hayakawa）"
   };
   jp.about.sections[3].leaders.forEach((leader) => {
     leader[2] = window.jpText[leader[2]] || leader[2];
@@ -193,14 +203,9 @@ window.localizePage = function localizePage(jp) {
   ];
   brand.sections[1].title = "チーム";
   brand.sections[1].text = "";
-  const japanNamesJa = {
-    "Kazuyuki Ienaga": "家永 数行（Kazuyuki Ienaga）",
-    "Taku Ebuchi": "江渕 拓（Taku Ebuchi）",
-    "Masao Hayakawa": "早川 正夫（Masao Hayakawa）"
-  };
   brand.sections[2].team.forEach((person) => {
     person[2] = window.jpText[person[2]] || person[2];
-    if (japanNamesJa[person[1]]) person[1] = japanNamesJa[person[1]];
+    if (leaderNamesJa[person[1]]) person[1] = leaderNamesJa[person[1]];
   });
   brand.sections[1].team.forEach((person) => { person[2] = window.jpText[person[2]] || person[2]; });
   brand.sections[2].title = "日本チーム";
