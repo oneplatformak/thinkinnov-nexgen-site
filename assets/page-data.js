@@ -1,12 +1,12 @@
-// LinkedIn URLs live on each person as `linkedin`. "#" keeps the button visible until a profile URL is filled in.
+// LinkedIn URLs live on each person as `linkedin`. An empty string hides the button.
 const companyRoster = [
-  { image: "assets/leadership/mohan.jpg", name: "Mohan Govindasamy", nameJa: "ゴビンダサミ モハン", role: "Co-Founder & Chairman", email: "mohan@thinkinnovnexgen.co.jp", linkedin: "#", group: "founders", face: "center 24%" },
-  { image: "assets/leadership/rajesh.jpg", name: "Rajeshkumar Sankarlingam", nameJa: "サンカラリンガム ラジェシュクマル", role: "Co-Founder & CEO", email: "rajesh@thinkinnovnexgen.co.jp", linkedin: "#", group: "founders", face: "center 22%" },
+  { image: "assets/leadership/mohan.jpg", name: "Mohan Govindasamy", nameJa: "ゴビンダサミ モハン", role: "Co-Founder & Chairman", email: "mohan@thinkinnovnexgen.co.jp", linkedin: "https://www.linkedin.com/in/mohan-govindasamy-9b351021", group: "founders", face: "center 24%" },
+  { image: "assets/leadership/rajesh.jpg", name: "Rajeshkumar Sankarlingam", nameJa: "サンカラリンガム ラジェシュクマル", role: "Co-Founder & CEO", email: "rajesh@thinkinnovnexgen.co.jp", linkedin: "https://www.linkedin.com/in/sankaralingamrajeshkumar", group: "founders", face: "center 22%" },
   { image: "assets/leadership/bala.jpg", name: "Bala Sabari Dhandapani", nameJa: "バラサバリダンダパニ", role: "Co-Founder & CEO", email: "bala.sabari@thinkinnovnexgen.co.jp", linkedin: "https://www.linkedin.com/in/sabarid/", group: "founders", face: "center 18%" },
-  { image: "assets/leadership/sindhu.jpg", name: "Sindhuja Jayaprakash", nameJa: "", role: "Co-Founder & Executive Director", email: "", linkedin: "#", group: "founders", face: "center 22%" },
-  { image: "assets/leadership/ienaga.jpg", name: "Kazuyuki Ienaga", nameJa: "家永 数行", role: "Principal Consultant, Digital Thread Solutions", email: "ienaga_kazuyuki@thinkinnovnexgen.co.jp", linkedin: "#", group: "japan", face: "center 14%" },
-  { image: "assets/leadership/ebuchi.jpg", name: "Taku Ebuchi", nameJa: "江渕 拓", role: "Sales Manager", email: "ebuchi_taku@thinkinnovnexgen.co.jp", linkedin: "#", group: "japan", face: "center 16%" },
-  { image: "assets/leadership/hayakawa.jpg", name: "Masao Hayakawa", nameJa: "早川 正夫", role: "Business Development and Alliance Head", email: "hayakawa_masao@thinkinnovnexgen.co.jp", linkedin: "#", group: "japan", face: "center 16%" }
+  { image: "assets/leadership/sindhu.jpg", name: "Sindhuja Jayaprakash", nameJa: "", role: "Co-Founder & Executive Director", email: "", linkedin: "https://www.linkedin.com/in/sindhuja-jayaprakash-62445b163", group: "founders", face: "center 22%" },
+  { image: "assets/leadership/ienaga.jpg", name: "Kazuyuki Ienaga", nameJa: "家永 数行", role: "Principal Consultant, Digital Thread Solutions", email: "ienaga_kazuyuki@thinkinnovnexgen.co.jp", linkedin: "", group: "japan", face: "center 14%" },
+  { image: "assets/leadership/ebuchi.jpg", name: "Taku Ebuchi", nameJa: "江渕 拓", role: "Sales Manager", email: "ebuchi_taku@thinkinnovnexgen.co.jp", linkedin: "https://www.linkedin.com/in/taku-ebuchi-1024", group: "japan", face: "center 16%" },
+  { image: "assets/leadership/hayakawa.jpg", name: "Masao Hayakawa", nameJa: "早川 正夫", role: "Business Development and Alliance Head", email: "hayakawa_masao@thinkinnovnexgen.co.jp", linkedin: "", group: "japan", face: "center 16%" }
 ];
 
 const pageContentEn = {
@@ -32,8 +32,8 @@ const pageContentEn = {
         ]
       },
       { id: "principles", title: "Vision, Mission and Values", cards: [
-        ["Vision", "To Provide Innovative and Quality Solution to Enterprise Customers"],
-        ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
+        ["Vision", "To become a pioneer in next-generation IT services and solutions, empowering individuals and organizations to lead change."],
+        ["Mission", "To deliver effective IT services and solutions based on professional experience, best practices, global expertise and advanced technologies."],
         ["Values", "Head, Heart and Hand: clear thinking, commitment and disciplined execution for the customers, teams and work of the joint venture."]
       ] },
       { id: "gallery", title: "Captured Moments", text: "A closer look at the spaces, collaborations and delivery culture behind the ThinkInnov Solution NEXGEN Technology team.", gallery: [
@@ -539,8 +539,11 @@ function renderRosterCard(person) {
   const mail = person.email
     ? `<a class="roster-icon" href="mailto:${person.email}" aria-label="${person.email}" title="${person.email}">${mailIcon}</a>`
     : "";
-  const link = person.linkedin || "#";
-  return `<article class="roster-card" data-reveal>${photo}<div class="roster-body"><h3 class="roster-name">${primary}</h3>${secondary ? `<p class="roster-kana">${secondary}</p>` : ""}<p class="roster-role">${person.role}</p><div class="roster-actions">${mail}<a class="roster-icon" href="${link}" target="_blank" rel="noopener" aria-label="LinkedIn: ${primary}" title="${link === "#" ? "LinkedIn" : link}">${linkedinIcon}</a></div></div></article>`;
+  const link = /^https?:\/\//.test(person.linkedin || "") ? person.linkedin : "";
+  const linkedin = link
+    ? `<a class="roster-icon" href="${link}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn: ${primary}">${linkedinIcon}</a>`
+    : "";
+  return `<article class="roster-card" data-reveal>${photo}<div class="roster-body"><h3 class="roster-name">${primary}</h3>${secondary ? `<p class="roster-kana">${secondary}</p>` : ""}<p class="roster-role">${person.role}</p><div class="roster-actions">${mail}${linkedin}</div></div></article>`;
 }
 
 function renderRoster(groups) {

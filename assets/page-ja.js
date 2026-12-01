@@ -22,8 +22,8 @@ window.localizePage = function localizePage(jp) {
   const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN</a>';
   jp.about.sections[1].title = "ビジョン・ミッション・価値観";
   jp.about.sections[1].cards = [
-    ["ビジョン", "企業のお客様に、革新的で品質の高いソリューションを提供します。"],
-    ["ミッション", "製品ライフサイクルで得た知識を革新的なデジタルソリューションで再活用し、お客様がより多く、より速くイノベーションできるよう支援します。"],
+    ["ビジョン", "次世代のITサービスとソリューションの先駆者となり、個人と組織が変化を主導できるよう力を引き出します。"],
+    ["ミッション", "専門的な経験、ベストプラクティス、グローバルな専門知識、先進技術に基づき、効果的なITサービスとソリューションを提供します。"],
     ["価値観", "Head, Heart and Hand（頭・心・手）。明確な考え、誠実な姿勢、着実な実行を、お客様とチーム、合弁会社の仕事に生かします。"]
   ];
   jp.about.sections[2].title = "ギャラリー";
