@@ -662,6 +662,15 @@ if (galleryButtons.length) {
     if (event.key === "ArrowLeft") renderLightbox(activeGalleryIndex - 1);
     if (event.key === "ArrowRight") renderLightbox(activeGalleryIndex + 1);
   });
+  let galleryTouchX = 0;
+  lightbox.addEventListener("touchstart", (event) => {
+    galleryTouchX = event.changedTouches[0].clientX;
+  }, { passive: true });
+  lightbox.addEventListener("touchend", (event) => {
+    const delta = event.changedTouches[0].clientX - galleryTouchX;
+    if (Math.abs(delta) < 40) return;
+    renderLightbox(activeGalleryIndex + (delta < 0 ? 1 : -1));
+  }, { passive: true });
 }
 
 var searchOpener = null;
