@@ -228,7 +228,7 @@ const pageContentEn = {
         "Questions about this notice: info@thinkinnovnexgen.com or 03-3525-8197."
       ] },
       { id: "messages", title: "Messages you send", paragraphs: [
-        "The contact form and the job application form do not save your message on this website. Submitting a form opens your email application with the message addressed to info@thinkinnovnexgen.com. You send the email yourself.",
+        "On thinkinnovnexgen.co.jp, the contact form emails your message to the ThinkInnov-NexGen team. The message is not saved on this website. The job application form does not save your message on this website. Submitting it opens your email application with the message addressed to info@thinkinnovnexgen.com. You send that email yourself.",
         "This site stores your language choice, English or Japanese, in this browser so the next visit can use the same language."
       ] },
       { id: "scope", title: "Scope of this notice", paragraphs: [

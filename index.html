@@ -543,12 +543,15 @@
           <h2 data-jp="<span class='mark'>ご質問</span>やご相談にお応えします。">We're here to <span class="mark">help</span> and answer any questions you might have.</h2>
           <p class="muted" data-jp="お問い合わせをお待ちしています。">We look forward to hearing from you!</p>
         </div>
-        <form class="contact-form" novalidate data-reveal>
+        <form class="contact-form" action="contact.php" method="post" accept-charset="UTF-8" novalidate data-reveal>
           <div class="form-status span-all" role="status" tabindex="-1" hidden></div>
           <label>Name *<input required type="text" name="name" autocomplete="name"></label>
           <label>Email *<input required type="email" name="email" autocomplete="email"></label>
           <label class="span-all">Message *<textarea required name="message"></textarea></label>
           <label class="robot-check span-all"><input required type="checkbox" name="not_robot"><span>I'm not a robot</span></label>
+          <label class="hp-field" aria-hidden="true">Fax<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="started_at" value="">
+          <input type="hidden" name="lang" value="en">
           <button class="btn magnetic" type="submit">Send Message</button>
         </form>
       </div>

@@ -225,7 +225,7 @@ window.localizePage = function localizePage(jp) {
   ];
   jp.privacy.sections[1].title = "送信されるメッセージ";
   jp.privacy.sections[1].paragraphs = [
-    "お問い合わせフォームと採用応募フォームは、このウェブサイト上にメッセージを保存しません。送信するとメールソフトが開き、宛先は info@thinkinnovnexgen.com です。送信はご自身で行います。",
+    "thinkinnovnexgen.co.jp のお問い合わせフォームは、メッセージを ThinkInnov-NexGen の担当者へメールします。このウェブサイト上には保存しません。採用応募フォームも、このウェブサイト上にメッセージを保存しません。送信するとメールソフトが開き、宛先は info@thinkinnovnexgen.com です。そのメールはご自身で送信します。",
     "このサイトは、次に同じ言語で表示できるよう、英語か日本語かの選択をこのブラウザに保存します。"
   ];
   jp.privacy.sections[2].title = "この通知の範囲";
