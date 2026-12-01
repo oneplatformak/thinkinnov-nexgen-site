@@ -27,7 +27,7 @@ const copy = {
     resume: "Choose a PDF, DOC or DOCX resume.",
     resumeSize: "Resume must be 10 MB or smaller.",
     contactSubject: "Message to info@thinkinnovnexgen.com",
-    applySubject: "Interest in working at ThinkInnov-NexGen"
+    applySubject: "Interest in working at ThinkInnov Solution NEXGEN Technology"
   },
   ja: {}
 };

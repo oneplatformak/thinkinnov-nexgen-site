@@ -212,7 +212,7 @@ function contact_deliver(string $to, string $subject, string $text, string $html
         . $html . "\r\n"
         . "--{$boundary}--\r\n";
     $headers = [
-        'From: ThinkInnov-NexGen <' . CONTACT_FROM . '>',
+        'From: ThinkInnov Solution NEXGEN Technology <' . CONTACT_FROM . '>',
         'Reply-To: ' . $replyTo,
         'MIME-Version: 1.0',
         'Content-Type: multipart/alternative; boundary="' . $boundary . '"',

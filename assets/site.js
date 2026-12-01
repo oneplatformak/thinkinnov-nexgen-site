@@ -703,12 +703,12 @@ function buildSearchIndex() {
     items.push({ title: clean, titleJa: cleanJa, href, where: where || "", whereJa: whereJa || where || "", hay });
   };
   [
-    ["Home", "ホーム", "index.html", "ThinkInnov-NexGen"],
+    ["Home", "ホーム", "index.html", "ThinkInnov Solution NEXGEN Technology"],
     ["Your partner for PLM and digital engineering in Japan.", "日本におけるPLMとデジタルエンジニアリングのパートナーです。", "index.html#about", ""],
     ["The future is co-created", "未来は共創でつくられる", "index.html#purpose", "Vision Mission"],
     ["Product Lifecycle Management", "製品ライフサイクル管理", "index.html#plm-lifecycle", "Idea Concept Design Simulation Manufacturing Service Continuous improvement"],
     ["PLM For Everyone", "誰でも使えるPLM", "plm.html", "startups enterprises premises cloud"],
-    ["Why ThinkInnov-NexGen for PLM", "PLMにThinkInnov-NexGenを選ぶ理由", "index.html#why-plm", "Implementation Expertise Business Benefits Better Collaboration"],
+    ["Why ThinkInnov Solution NEXGEN Technology for PLM", "PLMにThinkInnov Solution NEXGEN Technologyを選ぶ理由", "index.html#why-plm", "Implementation Expertise Business Benefits Better Collaboration"],
     ["Services", "サービス", "index.html#services", "Pre-Implementation Implementation Post-Implementation"],
     ["Our Catalogue of Products", "製品カタログ", "index.html#products", "Designcenter NX Solid Edge Simcenter Capital Teamcenter Tecnomatix Mendix"],
     ["Explore our solutions", "ソリューションを見る", "solutions.html", ""],

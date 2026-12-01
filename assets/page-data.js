@@ -1,13 +1,13 @@
 const pageContentEn = {
   about: {
     title: "About Us",
-    kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEXGEN Corporation brings 12+ years.",
+    kicker: "ThinkInnov Solution NEXGEN Technology (KK)",
+    intro: "ThinkInnov Solution NEXGEN Technology is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEXGEN brings 12+ years.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
-        "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEXGEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
+        "ThinkInnov Solution NEXGEN Technology (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEXGEN, Japan, combining expertise in digital engineering, technology and business transformation.",
         "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
-        "NEXGEN Corporation, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
+        "NEXGEN, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
         "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
         "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
       ] },
@@ -16,15 +16,15 @@ const pageContentEn = {
         ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
         ["Values", "Head, Heart and Hand: clear thinking, commitment and disciplined execution for the customers, teams and work of the joint venture."]
       ] },
-      { id: "gallery", title: "Captured Moments", text: "A closer look at the spaces, collaborations and delivery culture behind the ThinkInnov-NexGen team.", gallery: [
+      { id: "gallery", title: "Captured Moments", text: "A closer look at the spaces, collaborations and delivery culture behind the ThinkInnov Solution NEXGEN Technology team.", gallery: [
         "assets/gallery-01.jpg", "assets/TI_1.jpeg", "assets/TI_2.jpeg", "assets/TI_3.jpeg", "assets/gallery-04.jpg", "assets/TI_4.jpeg", "assets/gallery-06.jpg",
         "assets/gallery-07.jpg", "assets/TI_5.jpeg", "assets/gallery-12.jpg", "assets/gallery-13.jpg", "assets/gallery-14.jpg"
       ] },
       { id: "leadership", title: "Executive Leadership", text: "", leaders: [
-        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-founder & Chairman", ""],
-        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-founder & CEO", ""],
-        ["assets/leadership/bala.jpg", "Bala Sabari Dhandapani", "Co-founder & CEO", "https://www.linkedin.com/in/sabarid/"],
-        ["assets/leadership/sindhu.jpg", "Sindhuja Jayaprakash", "Co-founder & Executive Director", ""]
+        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", "", "mohan@thinkinnovnexgen.co.jp"],
+        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", "", "rajesh@thinkinnovnexgen.co.jp"],
+        ["assets/leadership/bala.jpg", "Bala Sabari Dhandapani", "Co-Founder & CEO", "https://www.linkedin.com/in/sabarid/", "bala.sabari@thinkinnovnexgen.co.jp"],
+        ["assets/leadership/sindhu.jpg", "Sindhuja Jayaprakash", "Co-Founder & Executive Director", ""]
       ] },
     ]
   },
@@ -33,7 +33,7 @@ const pageContentEn = {
     kicker: "",
     tagline: "Smart PLM Tools for Small Startups to Global Enterprises!",
     heroSubtitle: "We believe that Product Lifecycle Management (PLM) should be accessible to businesses of all sizes, including small and medium businesses, micro-industries and enterprises.",
-    intro: "Traditionally, PLM has been seen as a solution for large corporations. ThinkInnov-NexGen's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
+    intro: "Traditionally, PLM has been seen as a solution for large corporations. ThinkInnov Solution NEXGEN Technology's aim is to make it affordable and practical for smaller industries by understanding their existing process.",
     sections: [
       { id: "delivery", title: "How PLM can be delivered", text: "Choose the operating model that fits the team.", cards: [
         ["On premises", "Host, manage and support your PLM software with your IT team."],
@@ -59,7 +59,7 @@ const pageContentEn = {
         ["Real-Time Project Tracking", "Track milestones and commercialization readiness."],
         ["Quality Control", "Comprehensive quality control through the development process."]
       ] },
-      { id: "why", title: "Why ThinkInnov-NexGen for PLM", dark: true, text: "Whether the work is a first product or a complex global operation, the approach is to fit the operating model and deliver better products, faster.", cards: [
+      { id: "why", title: "Why ThinkInnov Solution NEXGEN Technology for PLM", dark: true, text: "Whether the work is a first product or a complex global operation, the approach is to fit the operating model and deliver better products, faster.", cards: [
         ["Implementation and integration", "Tailored PLM for the industry and the existing process, including integration with ERP, CAD and other business systems, with accurate data through the lifecycle."],
         ["Business benefits", "Faster time to market, improved product quality, cost reduction, innovation, regulatory compliance, cost control and supply-chain collaboration."],
         ["Collaboration and communication", "Cross-functional collaboration, real-time information sharing, and task management so teams stay aligned."]
@@ -84,7 +84,7 @@ const pageContentEn = {
   services: {
     title: "Services",
     kicker: "Consulting to Adoption",
-    intro: "From startup to enterprise, ThinkInnov-NexGen guides teams to the right software solution, manages implementation and supports adoption.",
+    intro: "From startup to enterprise, ThinkInnov Solution NEXGEN Technology guides teams to the right software solution, manages implementation and supports adoption.",
     sections: [
       { title: "Services", text: "", services: [
         ["Pre-Implementation", [["Consulting", ["Strategic business consulting", "Business process re-engineering", "Solution evaluation consulting"]], ["Sales", ["Solution Mapping", "Service Positioning", "Proof of concepts"]], ["State-Of-Art", ["Cloud Transition & Upgrades", "User Enablement by Training"]]]],
@@ -96,7 +96,7 @@ const pageContentEn = {
   "digital-transformation": {
     title: "Digital Transformation",
     kicker: "Driving Digital",
-    intro: "ThinkInnov-NexGen enables digital transformation with Product Data Maturity Model strategy, roadmap thinking and connected product data platforms.",
+    intro: "ThinkInnov Solution NEXGEN Technology enables digital transformation with Product Data Maturity Model strategy, roadmap thinking and connected product data platforms.",
     sections: [
       { id: "pdmm", title: "Product Data Maturity Model", text: "PDMM defines the maturity of product data managed by a company and helps create the PLM strategy and roadmap.", cards: [
         ["PDMM L1", "System Definition: defines the data and information that must be collected or managed for the product."],
@@ -174,13 +174,13 @@ const pageContentEn = {
   },
   "behind-the-brand": {
     title: "Behind the Brand",
-    kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. ThinkInnov Solutions brings 11+ years, and NEXGEN Corporation brings 12+ years.",
+    kicker: "ThinkInnov Solution NEXGEN Technology (KK)",
+    intro: "ThinkInnov Solution NEXGEN Technology (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN. ThinkInnov Solutions brings 11+ years, and NEXGEN brings 12+ years.",
     sections: [
       { id: "problem", title: "What the joint venture brings", text: "The joint venture is new in 2026. The longer record belongs to the parent companies.", problems: [
-        ["The joint venture", "ThinkInnov-NexGen (KK) brings together ThinkInnov Solutions and NEXGEN Corporation in digital engineering, technology and business transformation."],
+        ["The joint venture", "ThinkInnov Solution NEXGEN Technology (KK) brings together ThinkInnov Solutions and NEXGEN in digital engineering, technology and business transformation."],
         ["ThinkInnov Solutions", "11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services. Registered name: ThinkInnov Solution Technologies Pvt. Ltd."],
-        ["NEXGEN Corporation", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
+        ["NEXGEN", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
         ["What customers receive", "Integrated support from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."]
       ] },
       { id: "team", title: "Our Team", text: "", team: [
@@ -190,45 +190,45 @@ const pageContentEn = {
         ["assets/Javid.jpg", "K.S. Mohammed Javid Rahman", "Technical Architect"]
       ] },
       { id: "japan-team", title: "Japan team", text: "", team: [
-        ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions"],
-        ["", "Taku Ebuchi", "Sales Manager"],
-        ["", "Masao Hayakawa", "Business Development and Alliance Head"]
+        ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions", "ienaga_kazuyuki@thinkinnovnexgen.co.jp"],
+        ["assets/leadership/ebuchi.jpg", "Taku Ebuchi", "Sales Manager", "ebuchi_taku@thinkinnovnexgen.co.jp"],
+        ["assets/leadership/hayakawa.jpg", "Masao Hayakawa", "Business Development and Alliance Head", "hayakawa_masao@thinkinnovnexgen.co.jp"]
       ] }
     ]
   },
   careers: {
     title: "Careers",
-    kicker: "ThinkInnov-NexGen (KK)",
+    kicker: "ThinkInnov Solution NEXGEN Technology (KK)",
     bannerLine: "Build the Future. Shape What's Next. Be part of a team transforming ideas into intelligent engineering solutions.",
-    intro: "ThinkInnov-NexGen (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
+    intro: "ThinkInnov Solution NEXGEN Technology (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
     sections: [
-      { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solutions contributes PLM, product design, simulation and manufacturing experience. NEXGEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
+      { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solutions contributes PLM, product design, simulation and manufacturing experience. NEXGEN contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
         ["Digital engineering", "Product design, engineering, simulation and manufacturing solutions."],
         ["PLM and adoption", "PLM, system integration and adoption so lifecycle knowledge can be reused."],
         ["Technology", "Software development, cloud, AI, IoT and SAP as part of the joint venture."]
       ] },
-      { id: "openings", title: "Openings", text: "Specific openings at ThinkInnov-NexGen (KK) will be announced soon. Share your interest and the team will respond when a matching role is confirmed.", jobs: [], cta: ["Specific openings will be announced soon.", "Share your interest"] }
+      { id: "openings", title: "Openings", text: "Specific openings at ThinkInnov Solution NEXGEN Technology (KK) will be announced soon. Share your interest and the team will respond when a matching role is confirmed.", jobs: [], cta: ["Specific openings will be announced soon.", "Share your interest"] }
     ]
   },
   events: {
     title: "Upcoming Events",
-    kicker: "ThinkInnov-NexGen (KK)",
-    intro: "Exhibitions, webinars and company events for ThinkInnov-NexGen (KK).",
+    kicker: "ThinkInnov Solution NEXGEN Technology (KK)",
+    intro: "Exhibitions, webinars and company events for ThinkInnov Solution NEXGEN Technology (KK).",
     sections: [
       { id: "upcoming", title: "Upcoming events", text: "Upcoming events will be announced soon." }
     ]
   },
   privacy: {
     title: "Privacy notice",
-    kicker: "ThinkInnov-NexGen",
+    kicker: "ThinkInnov Solution NEXGEN Technology",
     intro: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
     sections: [
       { id: "operator", title: "Who operates this website", paragraphs: [
-        "This website is operated by ThinkInnov Solution NEXGEN Technology KK (ThinkInnov-NexGen), 15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan.",
+        "This website is operated by ThinkInnov Solution NEXGEN Technology KK (ThinkInnov Solution NEXGEN Technology), 15F, Harumi Prime Square, 2-1-40 Harumi, Chuo-ku, Tokyo, Japan.",
         "Questions about this notice: info@thinkinnovnexgen.com or 03-3525-8197."
       ] },
       { id: "messages", title: "Messages you send", paragraphs: [
-        "On thinkinnovnexgen.co.jp, the contact form emails your message to the ThinkInnov-NexGen team. The message is not saved on this website. The job application form does not save your message on this website. Submitting it opens your email application with the message addressed to info@thinkinnovnexgen.com. You send that email yourself.",
+        "On thinkinnovnexgen.co.jp, the contact form emails your message to the ThinkInnov Solution NEXGEN Technology team. The message is not saved on this website. The job application form does not save your message on this website. Submitting it opens your email application with the message addressed to info@thinkinnovnexgen.com. You send that email yourself.",
         "This site stores your language choice, English or Japanese, in this browser so the next visit can use the same language."
       ] },
       { id: "scope", title: "Scope of this notice", paragraphs: [
@@ -238,8 +238,8 @@ const pageContentEn = {
   },
   accessibility: {
     title: "Accessibility",
-    kicker: "ThinkInnov-NexGen",
-    intro: "ThinkInnov-NexGen wants this website to be usable with a keyboard, a screen reader and a phone.",
+    kicker: "ThinkInnov Solution NEXGEN Technology",
+    intro: "ThinkInnov Solution NEXGEN Technology wants this website to be usable with a keyboard, a screen reader and a phone.",
     sections: [
       { id: "using", title: "Using this website", paragraphs: [
         "You can read the site in English or Japanese. The language control is in the header, and on a smaller screen it is inside the menu.",
@@ -250,8 +250,8 @@ const pageContentEn = {
   },
   sitemap: {
     title: "Sitemap",
-    kicker: "ThinkInnov-NexGen",
-    intro: "Pages on the ThinkInnov-NexGen website.",
+    kicker: "ThinkInnov Solution NEXGEN Technology",
+    intro: "Pages on the ThinkInnov Solution NEXGEN Technology website.",
     sections: [
       { id: "pages", title: "Pages", links: [
         ["Home", "index.html"],
@@ -323,19 +323,19 @@ const cardIcons = [
 ];
 
 const descriptionsEn = {
-  about: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The parent companies bring 11+ years and 12+ years of experience.",
-  plm: "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback.",
+  about: "ThinkInnov Solution NEXGEN Technology is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN. The parent companies bring 11+ years and 12+ years of experience.",
+  plm: "PLM for every business size, from startups to enterprises. ThinkInnov Solution NEXGEN Technology connects concept, design, manufacturing, service and feedback.",
   services: "Consulting, implementation and Sustenance Support for PLM and digital engineering, from startup to enterprise.",
-  "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov-NexGen.",
-  products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo.",
+  "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov Solution NEXGEN Technology.",
+  products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov Solution NEXGEN Technology in Tokyo.",
   solutions: "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity.",
   industries: "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery.",
-  "behind-the-brand": "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The longer record belongs to the parent companies.",
-  careers: "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
-  events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon.",
+  "behind-the-brand": "ThinkInnov Solution NEXGEN Technology is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN. The longer record belongs to the parent companies.",
+  careers: "Careers at ThinkInnov Solution NEXGEN Technology in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
+  events: "Exhibitions, webinars and company events for ThinkInnov Solution NEXGEN Technology. Upcoming events will be announced soon.",
   privacy: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
-  accessibility: "How to use the ThinkInnov-NexGen website with a keyboard, and how to tell us if a page is difficult to use.",
-  sitemap: "Pages on the ThinkInnov-NexGen website."
+  accessibility: "How to use the ThinkInnov Solution NEXGEN Technology website with a keyboard, and how to tell us if a page is difficult to use.",
+  sitemap: "Pages on the ThinkInnov Solution NEXGEN Technology website."
 };
 Object.entries(descriptionsEn).forEach(([key, description]) => { pageContentEn[key].description = description; });
 
@@ -343,11 +343,11 @@ function linkPartnerNames(text) {
   if (!text || text.includes("partner-link")) return text;
   const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
-  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN Corporation</a>';
+  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN</a>';
   return text
     .replaceAll("ThinkInnov Solution Technologies Pvt. Ltd.", legal)
     .replaceAll("ThinkInnov Solutions", think)
-    .replaceAll("NEXGEN Corporation", nex);
+    .replace(/NEXGEN(?! Technology)/g, nex);
 }
 pageContentEn.about.sections[0].paragraphs = pageContentEn.about.sections[0].paragraphs.map(linkPartnerNames);
 pageContentEn["behind-the-brand"].intro = linkPartnerNames(pageContentEn["behind-the-brand"].intro);
@@ -436,25 +436,32 @@ function renderDetails(details) {
 }
 
 function renderGallery(images) {
-  return `<div class="gallery-grid premium-gallery" data-gallery data-reveal>${images.map((image, index) => `<figure class="gallery-item"><button type="button" data-gallery-index="${index}" aria-label="Open gallery image ${index + 1}">${framedImage(image, `ThinkInnov-NexGen gallery ${index + 1}`)}</button></figure>`).join("")}</div>`;
+  return `<div class="gallery-grid premium-gallery" data-gallery data-reveal>${images.map((image, index) => `<figure class="gallery-item"><button type="button" data-gallery-index="${index}" aria-label="Open gallery image ${index + 1}">${framedImage(image, `ThinkInnov Solution NEXGEN Technology gallery ${index + 1}`)}</button></figure>`).join("")}</div>`;
+}
+
+function personMail(email) {
+  const value = String(email || "").trim();
+  if (!value || !/^[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(value)) return "";
+  const shown = value.replace("@", "@<wbr>").replace(/\./g, ".<wbr>");
+  return `<a class="person-mail" href="mailto:${value}">${shown}</a>`;
 }
 
 function renderLeaders(leaders) {
-  return `<div class="leadership-grid">${leaders.map(([image, name, role, href, initials]) => {
+  return `<div class="leadership-grid">${leaders.map(([image, name, role, href, email]) => {
     const external = href ? ` target="_blank" rel="noopener"` : "";
     const linkedinNote = href ? "" : `<!-- TODO(confirm): LinkedIn URL for ${name} is not in the repo. No link until a confirmed profile URL is provided. -->`;
     const photoInner = image
       ? framedImage(image, name)
-      : `<span class="leader-initials" aria-hidden="true">${initials || "TE"}</span>`;
+      : `<span class="leader-initials" aria-hidden="true">TE</span>`;
     const photo = href
       ? `<a class="leader-photo" href="${href}"${external}>${photoInner}</a>`
       : `<div class="leader-photo${image ? "" : " is-initials"}">${photoInner}</div>`;
-    return `<article class="leader-card" data-reveal>${image ? linkedinNote : ""}${photo}<div><h3>${name}</h3><p>${role}</p></div></article>`;
+    return `<article class="leader-card" data-reveal>${image ? linkedinNote : ""}${photo}<div><h3>${name}</h3><p>${role}</p>${personMail(email)}</div></article>`;
   }).join("")}</div>`;
 }
 
 function renderDreamTeam([image, title, body, highlight, cta]) {
-  return `<div class="dream-team" data-reveal><figure><img src="${image}" alt="ThinkInnov-NexGen team culture" loading="lazy"></figure><div><p class="eyebrow">Careers</p><h3>${title}</h3><p>${body}</p><strong>${highlight}</strong><a class="btn dream-link magnetic" href="careers.html">${cta || "Keen to know more"}</a></div></div>`;
+  return `<div class="dream-team" data-reveal><figure><img src="${image}" alt="ThinkInnov Solution NEXGEN Technology team culture" loading="lazy"></figure><div><p class="eyebrow">Careers</p><h3>${title}</h3><p>${body}</p><strong>${highlight}</strong><a class="btn dream-link magnetic" href="careers.html">${cta || "Keen to know more"}</a></div></div>`;
 }
 
 function renderPartnership([title, intro, label, items]) {
@@ -466,7 +473,7 @@ function renderProblems(items) {
 }
 
 function renderTeam(items) {
-  return `<div class="team-grid">${items.map(([image, name, role]) => `<article class="team-card${image ? "" : " no-photo"}" data-reveal>${image ? framedImage(image, name) : ""}<h3>${name}</h3><p>${role}</p></article>`).join("")}</div>`;
+  return `<div class="team-grid">${items.map(([image, name, role, email]) => `<article class="team-card${image ? "" : " no-photo"}" data-reveal>${image ? framedImage(image, name) : ""}<h3>${name}</h3><p>${role}</p>${personMail(email)}</article>`).join("")}</div>`;
 }
 
 function renderJobs(items, cta) {
@@ -474,15 +481,15 @@ function renderJobs(items, cta) {
 }
 
 function renderMissingPage() {
-  document.body.dataset.titleEn = "Page not found | ThinkInnov-NexGen";
-  document.body.dataset.titleJa = "ページが見つかりません | ThinkInnov-NexGen";
-  document.body.dataset.descriptionEn = "That page is not on the ThinkInnov-NexGen site.";
+  document.body.dataset.titleEn = "Page not found | ThinkInnov Solution NEXGEN Technology";
+  document.body.dataset.titleJa = "ページが見つかりません | ThinkInnov Solution NEXGEN Technology";
+  document.body.dataset.descriptionEn = "That page is not on the ThinkInnov Solution NEXGEN Technology site.";
   document.body.dataset.descriptionJa = "このサイトに該当するページはありません。";
   document.body.dataset.path = "/page.html";
   document.body.dataset.query = JSON.stringify({ page: new URLSearchParams(location.search).get("page") || "missing" });
   const hero = document.getElementById("page-hero");
   if (hero) {
-    hero.querySelector(".page-kicker").textContent = "ThinkInnov-NexGen";
+    hero.querySelector(".page-kicker").textContent = "ThinkInnov Solution NEXGEN Technology";
     hero.querySelector("h1").textContent = "Page not found";
     const intro = document.createElement("p");
     intro.textContent = "That page is not on this site.";
@@ -503,8 +510,8 @@ function renderPage() {
   const page = pageContent[key];
   const english = pageContentEn[key];
   const japanese = pageContentJp[key];
-  document.body.dataset.titleEn = `${english.title} | ThinkInnov-NexGen`;
-  document.body.dataset.titleJa = `${japanese.title} | ThinkInnov-NexGen`;
+  document.body.dataset.titleEn = `${english.title} | ThinkInnov Solution NEXGEN Technology`;
+  document.body.dataset.titleJa = `${japanese.title} | ThinkInnov Solution NEXGEN Technology`;
   document.body.dataset.descriptionEn = english.description || english.intro;
   document.body.dataset.descriptionJa = japanese.description || japanese.intro;
   document.body.dataset.path = `/${key}.html`;
