@@ -6446,12 +6446,12 @@ body.is-about-page .page-hero.is-about-hero {
   align-items: center;
   gap: 8px;
   margin: 0 0 16px;
-  color: rgba(255, 255, 255, .72);
+  color: #475569;
   font-size: 13px;
   font-weight: 650;
 }
-.about-crumb a { color: #fff; text-decoration: none; }
-.about-crumb [aria-current="page"] { color: #ffd7c4; }
+.about-crumb a { color: #475569; text-decoration: none; }
+.about-crumb [aria-current="page"] { color: #9a3412; font-weight: 750; }
 .about-block { padding: 84px 0; }
 .about-block.alt { background: #f6f3ee; }
 .about-head { max-width: 760px; margin: 0 auto 28px; text-align: center; }
@@ -6592,6 +6592,43 @@ body.is-about-page .page-hero.is-about-hero .about-hero-sub {
   color: #3d4c5c;
   font-size: 18px;
   font-weight: 700;
+}
+body.is-about-page .page-hero.is-about-hero .about-crumb,
+body.is-about-page .page-hero.is-about-hero .about-crumb a {
+  color: #475569;
+}
+body.is-about-page .page-hero.is-about-hero .about-crumb [aria-current="page"] {
+  color: #9a3412;
+  font-weight: 750;
+}
+body.is-about-page .page-hero.is-about-hero .about-eyebrow {
+  margin: 0 0 12px;
+  color: #9a3412;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+html[lang="ja"] body.is-about-page .page-hero.is-about-hero .about-eyebrow {
+  letter-spacing: .08em;
+  text-transform: none;
+  font-size: 13px;
+}
+body.is-about-page h1,
+body.is-about-page h2,
+body.is-about-page h3,
+body.is-about-page .who-intro p,
+body.is-about-page .about-head p,
+body.is-about-page .about-cta p {
+  text-wrap: balance;
+}
+@media (max-width: 430px) {
+  html[lang="ja"] body.is-about-page {
+    overflow-wrap: normal;
+    word-break: normal;
+    line-break: strict;
+  }
 }
 .about-hero-grid {
   display: grid;
