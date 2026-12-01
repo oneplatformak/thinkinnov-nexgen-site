@@ -1,16 +1,37 @@
+const companyRoster = [
+  ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", "", "mohan@thinkinnovnexgen.co.jp", "lead"],
+  ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", "", "rajesh@thinkinnovnexgen.co.jp", "lead"],
+  ["assets/leadership/bala.jpg", "Bala Sabari Dhandapani", "Co-Founder & CEO", "https://www.linkedin.com/in/sabarid/", "bala.sabari@thinkinnovnexgen.co.jp", "lead"],
+  ["assets/leadership/sindhu.jpg", "Sindhuja Jayaprakash", "Co-Founder & Executive Director", "", "", "lead"],
+  ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions", "", "ienaga_kazuyuki@thinkinnovnexgen.co.jp", "japan"],
+  ["assets/leadership/ebuchi.jpg", "Taku Ebuchi", "Sales Manager", "", "ebuchi_taku@thinkinnovnexgen.co.jp", "japan"],
+  ["assets/leadership/hayakawa.jpg", "Masao Hayakawa", "Business Development and Alliance Head", "", "hayakawa_masao@thinkinnovnexgen.co.jp", "japan"]
+];
+const asLeader = (person) => person.slice(0, 5);
+const asTeam = (person) => [person[0], person[1], person[2], person[4]];
+
 const pageContentEn = {
   about: {
     title: "About Us",
     kicker: "ThinkInnov Solution NEXGEN Technology (KK)",
     intro: "ThinkInnov Solution NEXGEN Technology is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEXGEN brings 12+ years.",
     sections: [
-      { id: "identity", title: "Who We Are", paragraphs: [
-        "ThinkInnov Solution NEXGEN Technology (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEXGEN, Japan, combining expertise in digital engineering, technology and business transformation.",
-        "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
-        "NEXGEN, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
-        "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
-        "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
-      ] },
+      { id: "identity", title: "Who We Are",
+        headline: "Your partner for <span class=\"mark\">PLM</span> and <span class=\"mark\">digital engineering</span> in Japan.",
+        badge: "Est. 2026 · Tokyo",
+        photoAlt: "ThinkInnov Solution NEXGEN Technology team at the office",
+        paragraphs: [
+          "ThinkInnov Solution NEXGEN Technology (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEXGEN, Japan, combining expertise in digital engineering, technology and business transformation.",
+          "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
+          "NEXGEN, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
+          "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
+          "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
+        ],
+        parents: [
+          ["https://www.thinkinnovsolution.com/", "bulb", "11+", "years", "ThinkInnov Solutions", "PLM, digital engineering, product design, simulation and manufacturing solutions."],
+          ["https://www.nexgen-global.com/", "ng", "12+", "years", "NEXGEN", "IT consulting, software development, cloud, AI, IoT, SAP and business transformation in Japan."]
+        ]
+      },
       { id: "principles", title: "Vision, Mission and Values", cards: [
         ["Vision", "To Provide Innovative and Quality Solution to Enterprise Customers"],
         ["Mission", "We enable Customers to Innovate More and Faster by effectively re-using their Knowledge Acquired during Product Lifecycle through Our Innovative Digital Solutions"],
@@ -20,12 +41,7 @@ const pageContentEn = {
         "assets/gallery-01.jpg", "assets/TI_1.jpeg", "assets/TI_2.jpeg", "assets/TI_3.jpeg", "assets/gallery-04.jpg", "assets/TI_4.jpeg", "assets/gallery-06.jpg",
         "assets/gallery-07.jpg", "assets/TI_5.jpeg", "assets/gallery-12.jpg", "assets/gallery-13.jpg", "assets/gallery-14.jpg"
       ] },
-      { id: "leadership", title: "Executive Leadership", text: "", leaders: [
-        ["assets/leadership/mohan.jpg", "Mohan Govindasamy", "Co-Founder & Chairman", "", "mohan@thinkinnovnexgen.co.jp"],
-        ["assets/leadership/rajesh.jpg", "Rajeshkumar Sankarlingam", "Co-Founder & CEO", "", "rajesh@thinkinnovnexgen.co.jp"],
-        ["assets/leadership/bala.jpg", "Bala Sabari Dhandapani", "Co-Founder & CEO", "https://www.linkedin.com/in/sabarid/", "bala.sabari@thinkinnovnexgen.co.jp"],
-        ["assets/leadership/sindhu.jpg", "Sindhuja Jayaprakash", "Co-Founder & Executive Director", ""]
-      ] },
+      { id: "leadership", title: "Executive Leadership", text: "", leaders: companyRoster.map(asLeader) },
     ]
   },
   plm: {
@@ -189,11 +205,7 @@ const pageContentEn = {
         ["assets/Sri.jpeg", "Srikanth K", "Business Consultant"],
         ["assets/Javid.jpg", "K.S. Mohammed Javid Rahman", "Technical Architect"]
       ] },
-      { id: "japan-team", title: "Japan team", text: "", team: [
-        ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions", "ienaga_kazuyuki@thinkinnovnexgen.co.jp"],
-        ["assets/leadership/ebuchi.jpg", "Taku Ebuchi", "Sales Manager", "ebuchi_taku@thinkinnovnexgen.co.jp"],
-        ["", "Masao Hayakawa", "Business Development and Alliance Head", "hayakawa_masao@thinkinnovnexgen.co.jp"]
-      ] }
+      { id: "japan-team", title: "Japan team", text: "", team: companyRoster.filter((person) => person[5] === "japan").map(asTeam) }
     ]
   },
   careers: {
@@ -349,7 +361,6 @@ function linkPartnerNames(text) {
     .replaceAll("ThinkInnov Solutions", think)
     .replace(/NEXGEN(?! Technology)/g, nex);
 }
-pageContentEn.about.sections[0].paragraphs = pageContentEn.about.sections[0].paragraphs.map(linkPartnerNames);
 pageContentEn["behind-the-brand"].intro = linkPartnerNames(pageContentEn["behind-the-brand"].intro);
 pageContentEn["behind-the-brand"].sections[0].problems[0][1] = linkPartnerNames(pageContentEn["behind-the-brand"].sections[0].problems[0][1]);
 
@@ -501,6 +512,18 @@ function renderMissingPage() {
   window.applyPreferredLanguage?.();
 }
 
+function renderWhoWeAre(section) {
+  const arrow = `<span class="parent-go" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
+  const cards = section.parents.map(([href, kind, stat, unit, name, line]) => {
+    const icon = kind === "bulb"
+      ? `<span class="parent-mark is-bulb" aria-hidden="true"><img src="assets/ti-bulb.png" alt="" width="40" height="43"></span>`
+      : `<span class="parent-mark" aria-hidden="true">NG</span>`;
+    return `<a class="parent-card" data-reveal href="${href}" target="_blank" rel="noopener"><span class="parent-top">${icon}<span class="parent-stat"><strong>${stat}</strong> <span>${unit}</span></span>${arrow}</span><span class="parent-name">${name}</span><span class="parent-line">${line}</span></a>`;
+  }).join("");
+  const leads = section.paragraphs.map((paragraph) => `<p class="about-lead" data-reveal>${paragraph}</p>`).join("");
+  return `<section class="page-section about-band" id="identity" aria-labelledby="identity-title"><div class="container"><div class="about-layout"><figure class="about-photo" data-reveal><picture><source srcset="assets/TI_2.webp" type="image/webp"><img src="assets/TI_2.jpeg" alt="${section.photoAlt}" width="1000" height="625"></picture><figcaption class="about-est">${section.badge}</figcaption></figure><div class="about-copy"><p class="about-eyebrow" data-reveal>${section.title}</p><h2 id="identity-title" data-reveal>${section.headline}</h2>${leads}<div class="about-parents">${cards}</div></div></div></div></section>`;
+}
+
 function renderPage() {
   const key = getPageKey();
   if (key === "missing") {
@@ -601,7 +624,7 @@ function renderPage() {
     : "";
   document.getElementById("page-body").innerHTML = `
     ${lead}
-    ${page.sections.map((section) => `
+    ${page.sections.map((section) => section.id === "identity" ? renderWhoWeAre(section) : `
       <section class="page-section${section.alt ? " alt" : ""}${section.dark ? " dark" : ""}${section.id === "workforce" ? " icx-workforce" : ""}"${section.id ? ` id="${section.id}"` : ""}>
         <div class="container">
           ${section.title || section.text ? `<div class="section-head${section.title && !section.text ? " is-title-only" : ""}" data-reveal>

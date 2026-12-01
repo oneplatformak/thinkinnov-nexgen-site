@@ -1443,7 +1443,7 @@ h1 { margin: 0; max-width: 880px; font-size: clamp(40px, 5.5vw, 72px); font-weig
 }
 .leadership-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   align-items: stretch;
 }
@@ -2858,13 +2858,26 @@ html[lang="ja"] .field.family-name { order: -1; }
 }
 .customer-showcase .section-head {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: 40px minmax(0, 1fr) 40px;
   align-items: center;
+  justify-items: center;
   column-gap: 12px;
+  text-align: center;
 }
-.customer-showcase .section-head p { grid-column: 1 / -1; }
-.motion-pause {
+.customer-showcase .section-head h2,
+.customer-showcase .section-head p {
   grid-column: 2;
+  width: min(100%, 720px);
+  margin-inline: auto;
+  text-align: center;
+}
+.customer-showcase .section-head .customer-india {
+  width: auto;
+  background: none;
+  box-shadow: none;
+}
+.motion-pause {
+  grid-column: 3;
   grid-row: 1;
   justify-self: end;
   display: inline-grid;
@@ -4900,25 +4913,38 @@ html[lang="ja"] .siemens-kicker {
   color: #132531;
   font-weight: 680;
   font-size: 1.125rem;
-  line-height: 1.55;
-  box-shadow: inset 0 -0.42em 0 rgba(239, 90, 36, .22);
+  line-height: 1.65;
+}
+.line-mark {
+  background-image: linear-gradient(transparent 64%, rgba(239, 90, 36, .32) 64%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 .home-about .keyline {
   font-family: var(--heading-font);
   font-weight: 800;
   font-size: clamp(26px, 2.6vw, 36px);
-  line-height: 1.3;
+  line-height: 1.35;
 }
 .page-hero .keyline {
   color: #fff;
   font-weight: 680;
   font-size: 1.125rem;
-  line-height: 1.55;
-  box-shadow: inset 0 -0.42em 0 rgba(255, 176, 136, .55);
+  line-height: 1.65;
 }
-.section.dark .section-head p {
-  color: #fff;
-  box-shadow: inset 0 -0.42em 0 rgba(255, 176, 136, .45);
+.section.dark .section-head p { color: #fff; }
+.section.dark .line-mark,
+.product-showcase .line-mark,
+.page-hero .line-mark {
+  background-image: linear-gradient(transparent 64%, rgba(255, 176, 136, .55) 64%);
+}
+html[lang="ja"] .line-mark {
+  background-image: linear-gradient(transparent 86%, rgba(239, 90, 36, .34) 86%);
+}
+html[lang="ja"] .section.dark .line-mark,
+html[lang="ja"] .product-showcase .line-mark,
+html[lang="ja"] .page-hero .line-mark {
+  background-image: linear-gradient(transparent 86%, rgba(255, 176, 136, .55) 86%);
 }
 .vision-card p {
   color: #132531;
@@ -5601,20 +5627,20 @@ html[lang="ja"] .hero-slider .hero-copy {
 }
 
 /* Home About band. Existing facts only, no rotating content. */
-#about.about-band {
+:is(#about, #identity).about-band {
   background:
     radial-gradient(900px 280px at 8% 0%, rgba(239, 90, 36, .08), transparent 70%),
     #f4f1eb;
   padding-top: 96px;
   padding-bottom: 88px;
 }
-#about .about-layout {
+:is(#about, #identity) .about-layout {
   display: grid;
   grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
   gap: 48px;
   align-items: stretch;
 }
-#about .about-photo {
+:is(#about, #identity) .about-photo {
   position: relative;
   margin: 0;
   height: 100%;
@@ -5623,8 +5649,8 @@ html[lang="ja"] .hero-slider .hero-copy {
   overflow: hidden;
   box-shadow: 0 28px 60px rgba(11, 37, 69, .16);
 }
-#about .about-photo picture,
-#about .about-photo img {
+:is(#about, #identity) .about-photo picture,
+:is(#about, #identity) .about-photo img {
   position: absolute;
   inset: 0;
   display: block;
@@ -5633,7 +5659,7 @@ html[lang="ja"] .hero-slider .hero-copy {
   object-fit: cover;
   object-position: center 22%;
 }
-#about .about-photo::after {
+:is(#about, #identity) .about-photo::after {
   content: "";
   position: absolute;
   left: 0;
@@ -5643,7 +5669,7 @@ html[lang="ja"] .hero-slider .hero-copy {
   background: linear-gradient(180deg, transparent, rgba(11, 37, 69, .42));
   pointer-events: none;
 }
-#about .about-est {
+:is(#about, #identity) .about-est {
   position: absolute;
   left: 16px;
   bottom: 16px;
@@ -5659,20 +5685,20 @@ html[lang="ja"] .hero-slider .hero-copy {
   line-height: 1.2;
   backdrop-filter: blur(8px);
 }
-#about .about-copy {
+:is(#about, #identity) .about-copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
   padding: 6px 0;
 }
-#about .about-copy > * { max-width: 100%; min-width: 0; }
-html[lang="ja"] #about {
+:is(#about, #identity) .about-copy > * { max-width: 100%; min-width: 0; }
+html[lang="ja"] :is(#about, #identity) {
   word-break: normal;
   line-break: strict;
   overflow-wrap: break-word;
 }
-#about .about-eyebrow {
+:is(#about, #identity) .about-eyebrow {
   margin: 0 0 12px;
   color: #c2410c;
   font-size: 12px;
@@ -5681,7 +5707,7 @@ html[lang="ja"] #about {
   line-height: 1.2;
   text-transform: uppercase;
 }
-#about .about-copy h2 {
+:is(#about, #identity) .about-copy h2 {
   margin: 0;
   max-width: 16em;
   color: #0b2545;
@@ -5693,23 +5719,23 @@ html[lang="ja"] #about {
   box-shadow: none;
   background: none;
 }
-#about .about-copy h2 .mark { color: #ef5a24; }
-#about .about-lead {
+:is(#about, #identity) .about-copy h2 .mark { color: #ef5a24; }
+:is(#about, #identity) .about-lead {
   margin: 18px 0 0;
   max-width: 42em;
   color: #3d4c5c;
   font-size: clamp(19px, 1.35vw, 22px);
   line-height: 1.65;
 }
-#about .about-lead + .about-lead { margin-top: 14px; }
-#about .about-parents {
+:is(#about, #identity) .about-lead + .about-lead { margin-top: 14px; }
+:is(#about, #identity) .about-parents {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
   width: 100%;
   margin-top: 22px;
 }
-#about .parent-card {
+:is(#about, #identity) .parent-card {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -5723,21 +5749,21 @@ html[lang="ja"] #about {
   box-shadow: 0 12px 32px rgba(11, 37, 69, .06);
   text-decoration: none;
 }
-#about .parent-card:hover {
+:is(#about, #identity) .parent-card:hover {
   border-color: rgba(194, 65, 12, .35);
   box-shadow: 0 18px 40px rgba(11, 37, 69, .1);
   transform: translateY(-3px);
 }
-#about .parent-card:focus-visible {
+:is(#about, #identity) .parent-card:focus-visible {
   outline: 2px solid #c2410c;
   outline-offset: 3px;
 }
-#about .parent-top {
+:is(#about, #identity) .parent-top {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-#about .parent-mark {
+:is(#about, #identity) .parent-mark {
   display: grid;
   place-items: center;
   flex: 0 0 auto;
@@ -5750,30 +5776,30 @@ html[lang="ja"] #about {
   font-weight: 800;
   letter-spacing: .04em;
 }
-#about .parent-mark.is-bulb {
+:is(#about, #identity) .parent-mark.is-bulb {
   background: #fff;
   border: 1px solid rgba(11, 37, 69, .1);
   padding: 4px;
 }
-#about .parent-mark.is-bulb img {
+:is(#about, #identity) .parent-mark.is-bulb img {
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
-#about .parent-stat {
+:is(#about, #identity) .parent-stat {
   display: flex;
   flex-direction: column;
   min-width: 0;
   line-height: 1;
 }
-#about .parent-stat strong {
+:is(#about, #identity) .parent-stat strong {
   color: #0b2545;
   font-family: var(--heading-font);
   font-size: 32px;
   font-weight: 800;
   letter-spacing: -0.03em;
 }
-#about .parent-stat span {
+:is(#about, #identity) .parent-stat span {
   margin-top: 3px;
   color: #5c6b78;
   font-size: 12px;
@@ -5781,7 +5807,7 @@ html[lang="ja"] #about {
   letter-spacing: .08em;
   text-transform: uppercase;
 }
-#about .parent-go {
+:is(#about, #identity) .parent-go {
   display: grid;
   place-items: center;
   flex: 0 0 auto;
@@ -5792,29 +5818,29 @@ html[lang="ja"] #about {
   border-radius: 50%;
   color: #0b2545;
 }
-#about .parent-card:hover .parent-go {
+:is(#about, #identity) .parent-card:hover .parent-go {
   background: #c2410c;
   border-color: #c2410c;
   color: #fff;
 }
-#about .parent-name {
+:is(#about, #identity) .parent-name {
   font-size: 15px;
   font-weight: 760;
   line-height: 1.3;
 }
-#about .parent-line {
+:is(#about, #identity) .parent-line {
   color: #4d5c69;
   font-size: 15px;
   line-height: 1.5;
 }
-#about .about-legal {
+:is(#about, #identity) .about-legal {
   margin: 14px 0 0;
   max-width: 42em;
   color: #5c6b78;
   font-size: 12.5px;
   line-height: 1.45;
 }
-#about .about-more {
+:is(#about, #identity) .about-more {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5831,15 +5857,15 @@ html[lang="ja"] #about {
   text-decoration: none;
   box-shadow: 0 12px 28px rgba(194, 65, 12, .28);
 }
-#about .about-more:hover {
+:is(#about, #identity) .about-more:hover {
   background: #9a3412;
   transform: translateY(-2px);
 }
-#about .about-more:focus-visible {
+:is(#about, #identity) .about-more:focus-visible {
   outline: 2px solid #0b2545;
   outline-offset: 3px;
 }
-#about .about-stats {
+:is(#about, #identity) .about-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
@@ -5851,7 +5877,7 @@ html[lang="ja"] #about {
   background: rgba(255, 255, 255, .14);
   box-shadow: 0 16px 40px rgba(11, 37, 69, .12);
 }
-#about .about-stats li {
+:is(#about, #identity) .about-stats li {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -5862,7 +5888,7 @@ html[lang="ja"] #about {
   background: #0b2545;
   color: #fff;
 }
-#about .about-stats strong {
+:is(#about, #identity) .about-stats strong {
   display: block;
   color: #fff;
   font-family: var(--heading-font);
@@ -5871,20 +5897,20 @@ html[lang="ja"] #about {
   letter-spacing: -0.03em;
   line-height: 1;
 }
-#about .about-stats .about-unit {
+:is(#about, #identity) .about-stats .about-unit {
   color: rgba(255, 255, 255, .72);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
-#about .about-stats .about-label {
+:is(#about, #identity) .about-stats .about-label {
   color: rgba(255, 255, 255, .82);
   font-size: 13px;
   font-weight: 650;
   line-height: 1.35;
 }
-#about .about-stats .is-word strong {
+:is(#about, #identity) .about-stats .is-word strong {
   max-width: 100%;
   font-size: 18px;
   font-weight: 760;
@@ -5892,63 +5918,64 @@ html[lang="ja"] #about {
   line-height: 1.3;
   text-wrap: balance;
 }
-#about [data-reveal] {
+:is(#about, #identity) [data-reveal] {
   opacity: 0;
   transform: translateY(16px);
   transition: opacity .65s ease var(--reveal-delay, 0ms), transform .65s cubic-bezier(.2, .7, .2, 1) var(--reveal-delay, 0ms);
 }
-#about [data-reveal].is-visible { opacity: 1; transform: none; }
-html[lang="ja"] #about .about-eyebrow {
+:is(#about, #identity) [data-reveal].is-visible { opacity: 1; transform: none; }
+html[lang="ja"] :is(#about, #identity) .about-eyebrow {
   letter-spacing: .12em;
   text-transform: none;
   font-size: 13px;
 }
-html[lang="ja"] #about .about-copy h2,
-html[lang="ja"] #about .about-lead,
-html[lang="ja"] #about .parent-line,
-html[lang="ja"] #about .parent-name,
-html[lang="ja"] #about .about-legal,
-html[lang="ja"] #about .about-stats strong,
-html[lang="ja"] #about .about-stats .about-label {
+html[lang="ja"] :is(#about, #identity) .about-copy h2,
+html[lang="ja"] :is(#about, #identity) .about-lead,
+html[lang="ja"] :is(#about, #identity) .parent-line,
+html[lang="ja"] :is(#about, #identity) .parent-name,
+html[lang="ja"] :is(#about, #identity) .about-legal,
+html[lang="ja"] :is(#about, #identity) .about-stats strong,
+html[lang="ja"] :is(#about, #identity) .about-stats .about-label {
   word-break: keep-all;
   overflow-wrap: normal;
   line-break: strict;
 }
-html[lang="ja"] #about .about-copy h2 {
+html[lang="ja"] :is(#about, #identity) .about-copy h2 {
   max-width: none;
   font-size: clamp(26px, 2.5vw, 36px);
   letter-spacing: .02em;
   line-height: 1.45;
 }
-html[lang="ja"] #about .parent-stat span,
-html[lang="ja"] #about .about-unit { letter-spacing: .04em; text-transform: none; }
-html[lang="ja"] #about .about-lead {
-  overflow-wrap: anywhere;
-  word-break: break-word;
+html[lang="ja"] :is(#about, #identity) .parent-stat span,
+html[lang="ja"] :is(#about, #identity) .about-unit { letter-spacing: .04em; text-transform: none; }
+html[lang="ja"] :is(#about, #identity) .about-lead {
+  overflow-wrap: normal;
+  word-break: normal;
+  line-break: strict;
 }
 @media (max-width: 800px) {
-  #about.about-band { padding-top: 40px; padding-bottom: 40px; }
-  #about .about-layout { grid-template-columns: 1fr; gap: 22px; }
-  #about .about-photo { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
-  #about .about-photo img { object-position: center 40%; }
-  #about .about-copy h2 { font-size: clamp(28px, 8vw, 34px); }
-  html[lang="ja"] #about .about-copy h2 { font-size: clamp(24px, 6.4vw, 30px); }
-  #about .about-parents { grid-template-columns: 1fr; gap: 10px; }
-  #about .parent-card { padding: 12px; border-radius: 16px; }
-  #about .parent-mark { width: 42px; height: 42px; border-radius: 12px; font-size: 12px; }
-  #about .parent-stat strong { font-size: 26px; }
-  #about .parent-go { width: 30px; height: 30px; }
-  #about .parent-name { font-size: 13px; }
-  #about .parent-line { font-size: 14px; }
-  #about .about-more { width: 100%; }
-  #about .about-stats { grid-template-columns: 1fr 1fr; margin-top: 18px; }
-  #about .about-stats li { min-height: 104px; padding: 16px 14px; }
-  #about .about-stats strong { font-size: 30px; }
-  #about .about-stats .is-word strong { font-size: 15px; }
+  :is(#about, #identity).about-band { padding-top: 40px; padding-bottom: 40px; }
+  :is(#about, #identity) .about-layout { grid-template-columns: 1fr; gap: 22px; }
+  :is(#about, #identity) .about-photo { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
+  :is(#about, #identity) .about-photo img { object-position: center 40%; }
+  :is(#about, #identity) .about-copy h2 { font-size: clamp(28px, 8vw, 34px); }
+  html[lang="ja"] :is(#about, #identity) .about-copy h2 { font-size: clamp(24px, 6.4vw, 30px); }
+  :is(#about, #identity) .about-parents { grid-template-columns: 1fr; gap: 10px; }
+  :is(#about, #identity) .parent-card { padding: 12px; border-radius: 16px; }
+  :is(#about, #identity) .parent-mark { width: 42px; height: 42px; border-radius: 12px; font-size: 12px; }
+  :is(#about, #identity) .parent-stat strong { font-size: 26px; }
+  :is(#about, #identity) .parent-go { width: 30px; height: 30px; }
+  :is(#about, #identity) .parent-name { font-size: 13px; }
+  :is(#about, #identity) .parent-line { font-size: 14px; }
+  :is(#about, #identity) .about-more { width: 100%; }
+  :is(#about, #identity) .about-stats { grid-template-columns: 1fr 1fr; margin-top: 18px; }
+  :is(#about, #identity) .about-stats li { min-height: 104px; padding: 16px 14px; }
+  :is(#about, #identity) .about-stats strong { font-size: 30px; }
+  :is(#about, #identity) .about-stats .is-word strong { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  #about .parent-card:hover,
-  #about .about-more:hover { transform: none; }
+  :is(#about, #identity) .parent-card:hover,
+  :is(#about, #identity) .about-more:hover { transform: none; }
 }
 
 .customer-india {

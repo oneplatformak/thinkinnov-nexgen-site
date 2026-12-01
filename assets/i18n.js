@@ -359,6 +359,18 @@ function applyPreferredLanguage() {
     history.replaceState(null, "", url);
   }
   window.refreshPageMeta?.();
+  paintLineMarks();
+}
+
+function paintLineMarks() {
+  document.querySelectorAll(".section-head p, .page-hero .keyline, p.keyline").forEach((node) => {
+    if (node.classList.contains("customer-india")) return;
+    if (node.childNodes.length === 1 && node.firstElementChild?.classList.contains("line-mark")) return;
+    const span = document.createElement("span");
+    span.className = "line-mark";
+    while (node.firstChild) span.appendChild(node.firstChild);
+    node.appendChild(span);
+  });
 }
 
 window.applyPreferredLanguage = applyPreferredLanguage;
