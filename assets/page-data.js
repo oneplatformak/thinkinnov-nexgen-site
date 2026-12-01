@@ -192,7 +192,7 @@ const pageContentEn = {
       { id: "japan-team", title: "Japan team", text: "", team: [
         ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions", "ienaga_kazuyuki@thinkinnovnexgen.co.jp"],
         ["assets/leadership/ebuchi.jpg", "Taku Ebuchi", "Sales Manager", "ebuchi_taku@thinkinnovnexgen.co.jp"],
-        ["", "Masao Hayakawa", "Business Development and Alliance Head", "hayakawa_masao@thinkinnovnexgen.co.jp"]
+        ["assets/leadership/hayakawa.jpg", "Masao Hayakawa", "Business Development and Alliance Head", "hayakawa_masao@thinkinnovnexgen.co.jp"]
       ] }
     ]
   },
