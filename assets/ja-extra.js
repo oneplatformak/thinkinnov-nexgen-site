@@ -22,7 +22,7 @@ Object.assign(window.jpText, {
   "NPD Process": "新製品開発",
   "Why ThinkInnov-NexGen": "ThinkInnov-NexGenを選ぶ理由",
   "Your partner for PLM and digital engineering in Japan.": "日本におけるPLMとデジタルエンジニアリングのパートナーです。",
-  "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise.": "ThinkInnov Solution Technologiesの11年以上の実績と、NEX-GEN Corporationの12年以上の実績に支えられています。",
+  "Backed by ThinkInnov Solution Technologies' 11+ years and NEXGEN Corporation's 12+ years of expertise.": "ThinkInnov Solution Technologiesの11年以上の実績と、NEXGEN Corporationの12年以上の実績に支えられています。",
   "Collect, Analyse and Visualize Data and Processes throughout the Product Lifecycle. Create Closed-Loop Analytics from Development to Manufacturing to Real-World feedback and then back to Design.": "製品ライフサイクル全体のデータとプロセスを収集、分析、可視化します。開発から製造、実使用のフィードバック、そして設計へと戻るクローズドループ分析をつくります。",
   "Product lifecycle management is not tied to a single stage. It connects concept, design, simulation, manufacturing, service and real-world feedback so knowledge acquired during the lifecycle can be reused.": "製品ライフサイクル管理は特定の工程に限りません。構想、設計、シミュレーション、製造、サービス、実使用のフィードバックをつなぎ、そこで得た知識を再活用できるようにします。",
   "From startup to enterprise, we guide you to the right software, manage the implementation, and provide training and Sustenance Support so you get the best value from your investment.": "スタートアップから大企業まで、適切なソフトウェアの選定、導入、教育、そして稼働後の継続支援（Sustenance Support）までを行い、投資の価値を引き出します。",

@@ -2,12 +2,12 @@ const pageContentEn = {
   about: {
     title: "About Us",
     kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
+    intro: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. Established in 2026 in Tokyo. ThinkInnov Solutions brings 11+ years, and NEXGEN Corporation brings 12+ years.",
     sections: [
       { id: "identity", title: "Who We Are", paragraphs: [
-        "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEX-GEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
+        "ThinkInnov-NexGen (KK) is a joint venture between ThinkInnov Solution Technologies Pvt. Ltd., India, and NEXGEN Corporation, Japan, combining expertise in digital engineering, technology and business transformation.",
         "ThinkInnov Solution Technologies Pvt. Ltd. brings 11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services.",
-        "NEX-GEN Corporation, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
+        "NEXGEN Corporation, with 12+ years of experience and a strong presence in Japan, contributes capabilities in IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation.",
         "Together, we deliver integrated digital engineering and technology solutions — from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption.",
         "With strong technical expertise and local market understanding, we help Japanese enterprises accelerate innovation, enhance operational efficiency and achieve their digital transformation goals."
       ] },
@@ -175,12 +175,12 @@ const pageContentEn = {
   "behind-the-brand": {
     title: "Behind the Brand",
     kicker: "ThinkInnov-NexGen (KK)",
-    intro: "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. ThinkInnov Solutions brings 11+ years, and NEX-GEN Corporation brings 12+ years.",
+    intro: "ThinkInnov-NexGen (KK) is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. ThinkInnov Solutions brings 11+ years, and NEXGEN Corporation brings 12+ years.",
     sections: [
       { id: "problem", title: "What the joint venture brings", text: "The joint venture is new in 2026. The longer record belongs to the parent companies.", problems: [
-        ["The joint venture", "ThinkInnov-NexGen (KK) brings together ThinkInnov Solutions and NEX-GEN Corporation in digital engineering, technology and business transformation."],
+        ["The joint venture", "ThinkInnov-NexGen (KK) brings together ThinkInnov Solutions and NEXGEN Corporation in digital engineering, technology and business transformation."],
         ["ThinkInnov Solutions", "11+ years of expertise in PLM, digital engineering, product design, simulation, manufacturing solutions and enterprise engineering services. Registered name: ThinkInnov Solution Technologies Pvt. Ltd."],
-        ["NEX-GEN Corporation", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
+        ["NEXGEN Corporation", "12+ years of experience in Japan across IT consulting, software development, cloud, AI, IoT, SAP, engineering services and business transformation."],
         ["What customers receive", "Integrated support from product design and engineering to PLM, simulation, manufacturing, software development, system integration and adoption."]
       ] },
       { id: "team", title: "Our Team", text: "", team: [
@@ -190,7 +190,7 @@ const pageContentEn = {
         ["assets/Javid.jpg", "K.S. Mohammed Javid Rahman", "Technical Architect"]
       ] },
       { id: "japan-team", title: "Japan team", text: "", team: [
-        ["", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions"],
+        ["assets/leadership/ienaga.jpg", "Kazuyuki Ienaga", "Principal Consultant, Digital Thread Solutions"],
         ["", "Taku Ebuchi", "Sales Manager"],
         ["", "Masao Hayakawa", "Business Development and Alliance Head"]
       ] }
@@ -202,7 +202,7 @@ const pageContentEn = {
     bannerLine: "Build the Future. Shape What's Next. Be part of a team transforming ideas into intelligent engineering solutions.",
     intro: "ThinkInnov-NexGen (KK) is hiring for the Japan joint venture. The work follows the capabilities of the two parent companies: digital engineering, PLM, simulation, manufacturing, software development, system integration and adoption.",
     sections: [
-      { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solutions contributes PLM, product design, simulation and manufacturing experience. NEX-GEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
+      { id: "work", title: "Work with the Japan joint venture", text: "Roles support Japanese enterprises. ThinkInnov Solutions contributes PLM, product design, simulation and manufacturing experience. NEXGEN Corporation contributes IT consulting, software development, cloud, AI, IoT, SAP and business transformation experience in Japan.", cards: [
         ["Digital engineering", "Product design, engineering, simulation and manufacturing solutions."],
         ["PLM and adoption", "PLM, system integration and adoption so lifecycle knowledge can be reused."],
         ["Technology", "Software development, cloud, AI, IoT and SAP as part of the joint venture."]
@@ -323,14 +323,14 @@ const cardIcons = [
 ];
 
 const descriptionsEn = {
-  about: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The parent companies bring 11+ years and 12+ years of experience.",
+  about: "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The parent companies bring 11+ years and 12+ years of experience.",
   plm: "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback.",
   services: "Consulting, implementation and Sustenance Support for PLM and digital engineering, from startup to enterprise.",
   "digital-transformation": "Product Data Maturity Model strategy and connected product data for digital transformation with ThinkInnov-NexGen.",
   products: "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo.",
   solutions: "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity.",
   industries: "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery.",
-  "behind-the-brand": "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The longer record belongs to the parent companies.",
+  "behind-the-brand": "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The longer record belongs to the parent companies.",
   careers: "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture.",
   events: "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon.",
   privacy: "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK.",
@@ -343,11 +343,11 @@ function linkPartnerNames(text) {
   if (!text || text.includes("partner-link")) return text;
   const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
-  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEX-GEN Corporation</a>';
+  const nex = '<a class="partner-link" href="https://www.nexgen-global.com/" target="_blank" rel="noopener">NEXGEN Corporation</a>';
   return text
     .replaceAll("ThinkInnov Solution Technologies Pvt. Ltd.", legal)
     .replaceAll("ThinkInnov Solutions", think)
-    .replaceAll("NEX-GEN Corporation", nex);
+    .replaceAll("NEXGEN Corporation", nex);
 }
 pageContentEn.about.sections[0].paragraphs = pageContentEn.about.sections[0].paragraphs.map(linkPartnerNames);
 pageContentEn["behind-the-brand"].intro = linkPartnerNames(pageContentEn["behind-the-brand"].intro);

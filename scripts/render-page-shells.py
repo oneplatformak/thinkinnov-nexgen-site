@@ -6,7 +6,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = "https://oneplatformak.github.io/thinkinnov-nexgen-site"
 PAGES = [
-    ("about", "About Us", "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The parent companies bring 11+ years and 12+ years of experience."),
+    ("about", "About Us", "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The parent companies bring 11+ years and 12+ years of experience."),
     ("plm", "PLM For Everyone", "PLM for every business size, from startups to enterprises. ThinkInnov-NexGen connects concept, design, manufacturing, service and feedback."),
     ("icx", "Why Intelligence Center X matters", "Intelligence Center X connects engineering, operations and business data so people and AI agents can act on the same picture of the product and the plant."),
     ("services", "Services", "Consulting, implementation and Sustenance Support for PLM and digital engineering, from startup to enterprise."),
@@ -14,7 +14,7 @@ PAGES = [
     ("products", "Products", "Siemens Designcenter NX, Solid Edge, Simcenter, Capital, Teamcenter, Tecnomatix and Mendix, with ThinkInnov-NexGen in Tokyo."),
     ("solutions", "Solutions", "CAD, CAM, CAE, PLM, ALM, digital twin, digital thread, manufacturing, Mendix, SAP and industrial cybersecurity."),
     ("industries", "Industries", "Industry PLM for automotive, aerospace, electronics, marine, consumer products, battery and industrial machinery."),
-    ("behind-the-brand", "Behind the Brand", "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEX-GEN Corporation. The longer record belongs to the parent companies."),
+    ("behind-the-brand", "Behind the Brand", "ThinkInnov-NexGen is the 2026 Japan joint venture of ThinkInnov Solutions and NEXGEN Corporation. The longer record belongs to the parent companies."),
     ("careers", "Careers", "Careers at ThinkInnov-NexGen in Japan. Specific openings will be announced soon. Share your interest with the joint venture."),
     ("events", "Upcoming Events", "Exhibitions, webinars and company events for ThinkInnov-NexGen. Upcoming events will be announced soon."),
     ("privacy", "Privacy notice", "How this website handles information you send to ThinkInnov Solution NEXGEN Technology KK."),
