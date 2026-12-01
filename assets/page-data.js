@@ -458,7 +458,7 @@ function renderDreamTeam([image, title, body, highlight, cta]) {
 }
 
 function renderPartnership([title, intro, label, items]) {
-  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div>${framedImage("assets/siemens-expert-partner-plm.jpg", "Siemens Expert Partner, Product Lifecycle Management", "partner-badge")}<!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. --><h3>${title}</h3><p>${intro}</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
+  return `<div class="partnership-panel" data-reveal><div class="partnership-top"></div>${framedImage("assets/siemens-expert-partner-plm.jpg", "Siemens Expert Partner - PLM", "partner-badge")}<!-- siemens-solution-partner-dis.jpg is kept in assets and is not shown. Sindhu asked which badge is final. --><h3>${title}</h3><p>${intro}</p><h4>${label}</h4><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`;
 }
 
 function renderProblems(items) {
