@@ -94,6 +94,8 @@ for name in swapped:
 print(f"count {len(swapped)}")
 PY
 
+python3 "$ROOT/scripts/check-brand.py" "$OUT"
+
 rm -f "$ZIP"
 (
   cd "$OUT"

@@ -12,7 +12,7 @@ window.SITE_ORIGIN = "https://oneplatformak.github.io/thinkinnov-nexgen-site";
     logo: `${window.SITE_ORIGIN}/assets/thinkinnov-nexgen-logo.svg`,
     email: "info@thinkinnovnexgen.com",
     telephone: "+81-3-3525-8197",
-    description: "Backed by ThinkInnov Solution Technologies' 11+ years and NEX-GEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture and a Siemens Expert Partner - PLM for Product Lifecycle Management.",
+    description: "Backed by ThinkInnov Solution Technologies' 11+ years and NEXGEN Corporation's 12+ years of expertise. ThinkInnov-NexGen is their Japan joint venture and a Siemens Expert Partner - PLM for Product Lifecycle Management.",
     address: {
       "@type": "PostalAddress",
       streetAddress: "15F, Harumi Prime Square, 2-1-40 Harumi",

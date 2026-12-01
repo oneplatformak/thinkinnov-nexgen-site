@@ -44,6 +44,7 @@ foreach ([
     'bala.sabari@thinkinnovnexgen.co.jp',
     'ebuchi_taku@thinkinnovnexgen.co.jp',
     'info@thinkinnovnexgen.com',
+    'hayakawa_masao@thinkinnovnexgen.co.jp',
 ] as $address) {
     expect(str_contains($mail, $address), "recipient {$address}");
 }
@@ -104,7 +105,7 @@ $html = contact_html_page(['ok' => true, 'lang' => 'en', 'message' => 'Thank you
 expect(str_contains($html, 'Message sent') && str_contains($html, 'noindex'), 'no-js success page');
 
 $recipients = contact_recipients();
-expect(count($recipients) === 5 && $recipients[4] === 'info@thinkinnovnexgen.com', 'recipient list has five addresses');
+expect(count($recipients) === 6 && $recipients[4] === 'info@thinkinnovnexgen.com' && $recipients[5] === 'hayakawa_masao@thinkinnovnexgen.co.jp', 'recipient list has six addresses');
 
 echo $failures === 0 ? "PASS\n" : "FAIL {$failures}\n";
 exit($failures === 0 ? 0 : 1);

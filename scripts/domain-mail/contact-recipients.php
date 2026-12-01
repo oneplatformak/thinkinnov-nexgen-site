@@ -10,4 +10,5 @@ return [
     'bala.sabari@thinkinnovnexgen.co.jp',
     'ebuchi_taku@thinkinnovnexgen.co.jp',
     'info@thinkinnovnexgen.com',
+    'hayakawa_masao@thinkinnovnexgen.co.jp',
 ];
