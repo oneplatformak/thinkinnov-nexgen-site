@@ -521,11 +521,15 @@ function renderPage() {
     kicker.textContent = page.kicker || "";
     kicker.hidden = !page.kicker;
     heading.textContent = page.title;
+    if (page.title === "デジタルトランスフォーメーション") {
+      heading.innerHTML = "デジタル<span class=\"mob-break\"></span>トランスフォーメーション";
+    }
     heading.classList.toggle("visually-hidden", Boolean(page.bannerImage));
     if (page.bannerLine) {
       const line = document.createElement("p");
       line.className = "page-banner-line";
-      line.textContent = page.bannerLine;
+      if (String(page.bannerLine).includes("<")) line.innerHTML = page.bannerLine;
+      else line.textContent = page.bannerLine;
       hero.querySelector(".container").appendChild(line);
     }
     if (page.bannerImage) {
@@ -545,7 +549,8 @@ function renderPage() {
     if (page.tagline) {
       const tagline = document.createElement("p");
       tagline.className = "page-hero-tagline";
-      tagline.textContent = page.tagline;
+      if (String(page.tagline).includes("<")) tagline.innerHTML = page.tagline;
+      else tagline.textContent = page.tagline;
       hero.querySelector("h1").before(tagline);
     }
     if (page.heroSubtitle) {

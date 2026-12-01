@@ -1,7 +1,7 @@
 window.localizePage = function localizePage(jp) {
   jp.about.description = "ThinkInnov-NexGen（KK）は、インドのThinkInnov Solution Technologies Pvt. Ltd.と日本のNEX-GEN Corporationによる合弁会社です。デジタルエンジニアリング、テクノロジー、ビジネス変革の専門性を組み合わせています。";
   jp.about.title = "会社概要";
-  jp.about.intro = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。2026年、東京で設立されました。ThinkInnov Solutionsは11年以上、NEX-GEN Corporationは12年以上の経験があります。";
+  jp.about.intro = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。<span class=\"mob-break\"></span>2026年、東京で設立されました。<span class=\"mob-break\"></span>ThinkInnov Solutionsは11年以上、<span class=\"mob-break\"></span>NEX-GEN Corporationは<span class=\"mob-break\"></span>12年以上の経験があります。";
   jp.about.sections[0].title = "私たちについて";
   const think = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solutions</a>';
   const legal = '<a class="partner-link" href="https://www.thinkinnovsolution.com/" target="_blank" rel="noopener">ThinkInnov Solution Technologies Pvt. Ltd.</a>';
@@ -30,7 +30,7 @@ window.localizePage = function localizePage(jp) {
   jp.plm.description = "スタートアップから大企業まで使えるPLMです。既存の工程を理解し、小さい企業にも実用的にします。";
   jp.plm.title = "誰でも使えるPLM";
   jp.plm.kicker = "";
-  jp.plm.tagline = "小さなスタートアップからグローバル企業まで使える、スマートなPLMツールです。";
+  jp.plm.tagline = "小さなスタートアップから<span class=\"mob-break\"></span>グローバル企業まで使える、<span class=\"mob-break\"></span>スマートなPLMツールです。";
   jp.plm.heroSubtitle = "私たちは、製品ライフサイクル管理（PLM）は、中小企業、小規模事業者、大企業を含む、あらゆる規模の企業が使えるべきだと考えています。";
   jp.plm.intro = "従来、PLMは大企業向けの仕組みと見られてきました。ThinkInnov-NexGenは、既存の工程を理解したうえで、より小さい企業にも手の届く実用的なものにします。";
   jp.plm.sections[0].title = "PLMの導入形態";
@@ -91,7 +91,7 @@ window.localizePage = function localizePage(jp) {
   jp.services.description = "PLMとデジタルエンジニアリングのコンサルティング、導入、継続支援です。";
   jp.services.title = "サービス";
   jp.services.kicker = "コンサルティングから定着まで";
-  jp.services.intro = "スタートアップから大企業まで、適切なソフトウェアの選定、導入、定着を支援します。";
+  jp.services.intro = "スタートアップから大企業まで、<span class=\"mob-break\"></span>適切な<span class=\"ja-keep\">ソフトウェア</span>の選定、<span class=\"mob-break\"></span>導入、定着を支援します。";
   jp.services.sections[0].title = "サービス";
   jp.services.sections[0].text = "";
   jp.services.sections[0].services = [
@@ -103,7 +103,7 @@ window.localizePage = function localizePage(jp) {
   jp["digital-transformation"].description = "製品データ成熟度モデルと、つながる製品データによるデジタルトランスフォーメーションです。";
   jp["digital-transformation"].title = "デジタルトランスフォーメーション";
   jp["digital-transformation"].kicker = "デジタルを進める";
-  jp["digital-transformation"].intro = "製品データ成熟度モデルによる戦略とロードマップ、つながる製品データ基盤でデジタルトランスフォーメーションを支えます。";
+  jp["digital-transformation"].intro = "製品データ成熟度モデルによる<span class=\"mob-break\"></span>戦略と<span class=\"ja-keep\">ロードマップ</span>、<span class=\"mob-break\"></span>つながる製品データ基盤で<span class=\"mob-break\"></span><span class=\"ja-keep\">デジタルトランスフォーメーション</span><span class=\"mob-break\"></span>を支えます。";
   jp["digital-transformation"].sections[0].title = "製品データ成熟度モデル";
   jp["digital-transformation"].sections[0].text = "PDMMは、企業が管理する製品データの成熟度を定義し、PLMの戦略とロードマップづくりを助けます。";
   jp["digital-transformation"].sections[0].cards = [
@@ -122,7 +122,7 @@ window.localizePage = function localizePage(jp) {
   jp.products.description = "東京のThinkInnov-NexGenが扱うSiemens Designcenter NX、Solid Edge、Simcenter、Capital、Teamcenter、Tecnomatix、Mendixです。";
   jp.products.title = "製品";
   jp.products.kicker = "";
-  jp.products.intro = "設計、シミュレーション、ライフサイクル管理、製造、ローコードのためのSiemens製品です。";
+  jp.products.intro = "設計、<span class=\"ja-keep\">シミュレーション</span>、<span class=\"mob-break\"></span><span class=\"ja-keep\">ライフサイクル管理</span>、製造、<span class=\"mob-break\"></span>ローコードのための<span class=\"mob-break\"></span>Siemens製品です。";
   jp.products.sections[0].title = "製品カタログ";
   jp.products.sections[0].cards = [
     ["Designcenter NX", "設計ソリューション"],
@@ -137,14 +137,14 @@ window.localizePage = function localizePage(jp) {
   jp.solutions.description = "CAD、CAM、CAE、PLM、ALM、デジタルツイン、デジタルスレッド、製造、Mendix、SAP、産業サイバーセキュリティです。";
   jp.solutions.title = "ソリューション";
   jp.solutions.kicker = "エンジニアリングの成果";
-  jp.solutions.intro = "各項目は該当するSiemensのページへ移動します。合弁会社の能力としてこのページ内で説明するテーマは、該当する節を開きます。";
+  jp.solutions.intro = "各項目は該当するSiemensのページへ<span class=\"mob-break\"></span>移動します。<span class=\"mob-break\"></span>合弁会社の能力としてこのページ内で<span class=\"mob-break\"></span>説明するテーマは、<span class=\"mob-break\"></span>該当する節を開きます。";
   jp.solutions.sections[0].title = "ソリューション一覧";
   jp.solutions.sections[0].cards = jp.solutions.sections[0].cards.map(([title, body, href]) => [window.jpText[title] || title, window.jpText[body] || body, href]);
 
   jp.industries.description = "自動車、航空宇宙、電子、船舶、消費財、バッテリー、産業機械向けのPLMです。";
   jp.industries.title = "業界";
   jp.industries.kicker = "業界別PLM";
-  jp.industries.intro = "イノベーションとデジタルトランスフォーメーションを支える、業界別のPLMです。";
+  jp.industries.intro = "イノベーションと<span class=\"mob-break\"></span><span class=\"ja-keep\">デジタルトランスフォーメーション</span>を支える、<span class=\"mob-break\"></span>業界別のPLMです。";
   jp.industries.sections[0].title = "業界別PLM";
   const industryTitles = [
     "部品メーカー向けPLM",
@@ -177,7 +177,7 @@ window.localizePage = function localizePage(jp) {
   const brand = jp["behind-the-brand"];
   brand.description = "ThinkInnov-NexGenは、ThinkInnov SolutionsとNEX-GEN Corporationによる2026年設立の日本合弁会社です。長い実績は親会社のものです。";
   brand.title = "ブランドの裏側";
-  brand.intro = `ThinkInnov-NexGen（KK）は、${think}と${nex}による2026年設立の日本合弁会社です。${think}は11年以上、${nex}は12年以上の経験があります。`;
+  brand.intro = `ThinkInnov-NexGen（KK）は、${think}と${nex}による<span class="mob-break"></span>2026年設立の<span class="mob-break"></span><span class="ja-keep">日本合弁会社</span>です。<span class="mob-break"></span>${think}は<span class="ja-keep">11年以上</span>、<span class="mob-break"></span>${nex}は<span class="mob-break"></span><span class="ja-keep">12年以上の経験があります。</span>`;
   brand.sections[0].title = "合弁会社がもたらすもの";
   brand.sections[0].text = "合弁会社は2026年の設立です。長い実績は親会社のものです。";
   brand.sections[0].problems = [
@@ -195,7 +195,7 @@ window.localizePage = function localizePage(jp) {
 
   jp.careers.description = "日本のThinkInnov-NexGenの採用です。具体的な募集は近日中に発表します。興味をお寄せください。";
   jp.careers.title = "採用情報";
-  jp.careers.bannerLine = "未来を築く。次のかたちをつくる。アイデアを知的なエンジニアリングソリューションに変えるチームの一員になりませんか。";
+  jp.careers.bannerLine = "未来を築く。<span class=\"mob-break\"></span>次のかたちをつくる。<span class=\"mob-break\"></span>アイデアを知的な<span class=\"mob-break\"></span>エンジニアリングソリューションに変える<span class=\"mob-break\"></span>チームの一員になりませんか。";
   jp.careers.intro = "ThinkInnov-NexGen（KK）は日本の合弁会社として採用します。対象は、両社の能力であるデジタルエンジニアリング、PLM、シミュレーション、製造、ソフトウェア開発、システム連携、定着です。";
   jp.careers.sections[0].title = "日本の合弁会社で働く";
   jp.careers.sections[0].text = "日本企業を支援する役割です。ThinkInnov SolutionsはPLM、製品設計、シミュレーション、製造の経験を、NEX-GEN Corporationは日本でのITコンサルティング、ソフトウェア開発、クラウド、AI、IoT、SAP、ビジネス変革の経験をもたらします。";
